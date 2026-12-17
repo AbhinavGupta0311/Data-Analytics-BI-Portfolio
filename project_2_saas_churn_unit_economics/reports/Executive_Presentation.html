@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Executive Presentation — CloudPulse B2B SaaS Churn &amp; Unit Economics</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: #090d1a; color: #f8fafc; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+    .deck { flex: 1; display: flex; align-items: center; justify-content: center; padding: 28px 48px; }
+    .slide { display: none; width: 100%; max-width: 1120px; background: #111827; border: 1px solid #334155; border-radius: 16px; padding: 38px 44px; min-height: 560px; box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+    .slide.active { display: flex; flex-direction: column; justify-content: space-between; }
+    .tag { font-size: 0.76rem; text-transform: uppercase; letter-spacing: 0.1em; color: #818cf8; font-weight: 700; margin-bottom: 10px; }
+    h1 { font-size: 2.25rem; line-height: 1.18; margin-bottom: 14px; }
+    h2 { font-size: 1.62rem; margin-bottom: 16px; }
+    p, li { font-size: 1.01rem; color: #cbd5e1; line-height: 1.55; }
+    ul { padding-left: 22px; display: grid; gap: 11px; }
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 22px 0; }
+    .kpi { background: #1e293b; border-top: 3px solid #6366f1; border-radius: 10px; padding: 16px; }
+    .kpi .v { font-size: 1.7rem; font-weight: 700; color: #fff; }
+    .kpi .l { font-size: 0.82rem; color: #94a3b8; margin-top: 4px; }
+    .chart-box { text-align: center; margin-top: 10px; }
+    .chart-box img { max-height: 365px; max-width: 100%; border-radius: 8px; border: 1px solid #334155; background: #fff; padding: 6px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .card { background: #1e293b; border-radius: 10px; padding: 18px; border-left: 4px solid #14b8a6; }
+    .card.warn { border-left-color: #f43f5e; }
+    .controls { display: flex; justify-content: space-between; align-items: center; padding: 12px 48px; background: #050811; border-top: 1px solid #1e293b; }
+    button { background: #4f46e5; color: #fff; border: none; padding: 8px 18px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: 0.4; }
+    .foot { font-size: 0.84rem; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <div class="deck">
+    <section class="slide active">
+      <div>
+        <div class="tag">Portfolio Case Study 02 | SaaS Revenue &amp; Retention Deck</div>
+        <h1>CloudPulse B2B SaaS — Churn Drivers, Unit Economics &amp; ARR Protection</h1>
+        <p style="font-size:1.12rem; color:#94a3b8; max-width:840px;">End-to-End Billing, Product Telemetry &amp; Support SLA Analysis Across 2,200 B2B Accounts (Jan 2025 – Nov 2026)</p>
+        <div class="kpi-row">
+          <div class="kpi"><div class="v">$4.63M</div><div class="l">Ending ARR (3.83x)</div></div>
+          <div class="kpi"><div class="v">20.8x</div><div class="l">Enterprise LTV:CAC</div></div>
+          <div class="kpi"><div class="v">5.43%</div><div class="l">Growth Monthly Churn</div></div>
+          <div class="kpi"><div class="v">$363K</div><div class="l">At-Risk ARR (142 Accts)</div></div>
+        </div>
+      </div>
+      <div class="foot">Tools: Python (Pandas, NumPy) &bull; SQLite Views &amp; Window Functions &bull; Excel Financial Model &bull; Interactive BI Dashboard</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">01 | MRR Waterfall &amp; ARR Trajectory</div>
+        <h2>ARR Scaled 3.83x to $4.63M, But Late-2026 Churn Flattened Net Growth</h2>
+        <div class="chart-box"><img src="../assets/charts/01_mrr_waterfall_and_arr.png" alt="MRR Waterfall and ARR" /></div>
+      </div>
+      <div class="foot">Slide 2 / 7 &bull; Nov 2026 Ending MRR: $385,849 across 1,198 active accounts</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">02 | Plan Tier Unit Economics</div>
+        <h2>Enterprise Achieves 20.8x LTV:CAC While Growth Tier Bleeds NRR (94.2%)</h2>
+        <div class="chart-box"><img src="../assets/charts/02_tier_unit_economics.png" alt="Tier Unit Economics" /></div>
+      </div>
+      <div class="foot">Slide 3 / 7 &bull; Enterprise: $49.9K LTV, 2.7m payback | Growth: $3.6K LTV, 5.43% monthly logo churn</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">03 | Product &amp; Support Churn Drivers</div>
+        <h2>Incomplete Onboarding (76.3% Churn) &amp; SLA Breaches (2.2x Hazard)</h2>
+        <div class="chart-box"><img src="../assets/charts/03_churn_drivers_and_sla.png" alt="Churn Drivers and SLA Impact" /></div>
+      </div>
+      <div class="foot">Slide 4 / 7 &bull; Retained accounts average 70.2% seat utilization vs. 59.1% for churned accounts</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">04 | Cohort Logo Survival</div>
+        <h2>Early Drop-Off Stabilizes Around 55–64% Retention by Month 11</h2>
+        <div class="chart-box"><img src="../assets/charts/04_saas_cohort_retention.png" alt="Cohort Retention Heatmap" /></div>
+      </div>
+      <div class="foot">Slide 5 / 7 &bull; Fixing Day-14 onboarding lifts M+1 to M+6 retention curve across Growth &amp; Starter tiers</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">05 | Data Hygiene &amp; Analytical Rigor</div>
+        <h2>Cleaned 23,273 Invoices &amp; Eliminated Survivorship Bias</h2>
+        <div class="two-col" style="margin-top:20px;">
+          <div class="card">
+            <h3 style="color:#2dd4bf; margin-bottom:8px;">Automated ETL &amp; SQL QC</h3>
+            <p>Removed 60 duplicate invoices &amp; 24 duplicate accounts, parsed 140 <code>$</code> MRR strings, quarantined 18 negative-MRR rows, winsorized 20 SLA outliers, and flagged 120 CSAT non-respondents.</p>
+          </div>
+          <div class="card warn">
+            <h3 style="color:#fb7185; margin-bottom:8px;">Account-Month Hazard Modeling</h3>
+            <p>Measured SLA breach impact per active account-month (10.11% vs 4.53% monthly churn) rather than raw cumulative counts, eliminating tenure survivorship bias.</p>
+          </div>
+        </div>
+      </div>
+      <div class="foot">Slide 6 / 7 &bull; 6/6 SQL Data Quality Checks Passed</div>
+    </section>
+
+    <section class="slide">
+      <div>
+        <div class="tag">06 | Action Plan &amp; ARR Save Opportunity</div>
+        <h2>Prioritized Recommendations to Lift NRR Above 100%</h2>
+        <ul style="margin-top:16px;">
+          <li><strong>CS Intervention on 142 Critical/High-Risk Accounts:</strong> Protect <strong>$363,154 At-Risk ARR</strong> via executive health reviews; saving 30% preserves <strong>~$109K ARR</strong>.</li>
+          <li><strong>Mandatory 14-Day Growth Onboarding Gate:</strong> Automate in-app checklists and trigger CSM alerts when seat utilization drops below 40%.</li>
+          <li><strong>Support SLA Routing Overhaul:</strong> Auto-escalate High/Urgent tickets at 2.5 hours to prevent the 4-hour SLA breach cliff (cutting monthly churn hazard from 10.1% toward 4.5%).</li>
+        </ul>
+      </div>
+      <div class="foot">Slide 7 / 7 &bull; Full Watchlist in excel/SaaS_KPI_and_Unit_Economics.xlsx &amp; dashboard/index.html</div>
+    </section>
+  </div>
+
+  <div class="controls">
+    <button id="prevBtn" onclick="go(-1)">&larr; Previous</button>
+    <span id="counter" style="color:#94a3b8; font-size:0.9rem;">Slide 1 of 7</span>
+    <button id="nextBtn" onclick="go(1)">Next &rarr;</button>
+  </div>
+
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let idx = 0;
+function go(d) {
+  slides[idx].classList.remove('active');
+  idx = Math.max(0, Math.min(slides.length - 1, idx + d));
+  slides[idx].classList.add('active');
+  document.getElementById('counter').textContent = `Slide ${idx + 1} of ${slides.length}`;
+  document.getElementById('prevBtn').disabled = idx === 0;
+  document.getElementById('nextBtn').disabled = idx === slides.length - 1;
+}
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === ' ') go(1);
+  if (e.key === 'ArrowLeft') go(-1);
+});
+go(0);
+</script>
+</body>
+</html>

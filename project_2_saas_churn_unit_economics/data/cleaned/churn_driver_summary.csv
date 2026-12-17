@@ -1,0 +1,4 @@
+onboarding_completed,utilization_band,accounts,churned_accounts,cumulative_churn_rate_pct,avg_sla_breaches,avg_csat
+0,Low Utilization (<40%),317,242,76.34,0.51,4.0
+0,Healthy Utilization (>=40%),235,168,71.49,0.52,4.06
+1,Healthy Utilization (>=40%),1648,590,35.8,0.45,4.1

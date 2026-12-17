@@ -1,0 +1,123 @@
+order_id,order_date,customer_id,product_id,sales_channel,region,quantity,unit_price,discount_pct,shipping_cost,delivery_days,order_status,payment_method,quarantine_reason
+ORD-20250071,2026-04-18,CUST-11562,SKU-1014,Web,Europe,1,-15.0,0.064,13.42,2,Completed,PayPal,Non-positive unit_price
+ORD-20250157,2025-10-21,CUST-11049,SKU-1043,Mobile App,Europe,0,106.2,0.098,6.8,2,Completed,Credit Card,Non-positive quantity
+ORD-20250249,2026-11-05,CUST-11728,SKU-1081,Web,Asia-Pacific,0,25.25,0.08,8.69,2,Completed,Apple Pay,Non-positive quantity
+ORD-20250383,2026-10-09,,SKU-1093,Mobile App,North America,1,51.09,0.015,12.55,6,Completed,PayPal,Missing customer_id
+ORD-20250549,2026-06-20,,SKU-1009,Web,North America,1,301.14,0.2,11.0,7,Completed,Credit Card,Missing customer_id
+ORD-20250577,2026-11-19,,SKU-1048,Marketplace,North America,1,93.62,0.106,8.15,6,Completed,Credit Card,Missing customer_id
+ORD-20250764,2026-09-13,,SKU-1004,Web,Asia-Pacific,3,392.54,0.17,6.5,5,Completed,Credit Card,Missing customer_id
+ORD-20250855,2025-10-01,CUST-10169,SKU-1071,Web,North America,-2,82.53,0.147,10.43,4,Completed,Credit Card,Non-positive quantity
+ORD-20250867,2026-09-10,,SKU-1033,Web,Europe,1,132.16,0.076,12.05,6,Completed,Credit Card,Missing customer_id
+ORD-20250888,2026-07-20,,SKU-1017,Marketplace,North America,4,258.28,0.244,11.44,2,Completed,Apple Pay,Missing customer_id
+ORD-20250929,2026-11-16,,SKU-1051,Mobile App,Europe,1,64.56,0.033,7.59,6,Completed,PayPal,Missing customer_id
+ORD-20250987,2026-09-25,,SKU-1042,Mobile App,Asia-Pacific,4,112.6,0.042,12.02,7,Completed,Credit Card,Missing customer_id
+ORD-20251001,2026-08-27,CUST-12189,SKU-1070,Web,Asia-Pacific,1,-15.0,0.031,7.48,2,Completed,PayPal,Non-positive unit_price
+ORD-20251029,2025-10-31,,SKU-1020,Mobile App,North America,4,158.98,0.033,8.6,5,Completed,Credit Card,Missing customer_id
+ORD-20251030,2025-12-22,,SKU-1115,Web,Europe,1,29.63,0.073,12.68,6,Completed,Bank Transfer,Missing customer_id
+ORD-20251114,2026-07-08,,SKU-1110,Marketplace,Asia-Pacific,3,60.72,0.237,8.96,2,Completed,Credit Card,Missing customer_id
+ORD-20251379,2026-11-23,,SKU-1051,Web,Asia-Pacific,3,64.56,0.046,10.28,4,Completed,Credit Card,Missing customer_id
+ORD-20251454,2026-06-11,CUST-11728,SKU-1053,Marketplace,Asia-Pacific,-2,51.8,0.229,10.02,7,Completed,Credit Card,Non-positive quantity
+ORD-20251558,2025-07-08,,SKU-1062,Mobile App,Asia-Pacific,2,94.55,0.091,5.82,3,Completed,Credit Card,Missing customer_id
+ORD-20251627,2026-01-25,CUST-10787,SKU-1029,Mobile App,North America,0,202.95,0.15,10.34,4,Completed,PayPal,Non-positive quantity
+ORD-20251649,2026-04-21,CUST-12326,SKU-1101,Mobile App,North America,-2,21.13,0.077,9.23,6,Completed,Credit Card,Non-positive quantity
+ORD-20251783,2026-10-15,CUST-11187,SKU-1032,Web,Asia-Pacific,-2,191.98,0.042,12.54,7,Completed,Credit Card,Non-positive quantity
+ORD-20251790,2025-01-21,,SKU-1101,Web,North America,2,21.13,0.158,10.27,6,Completed,PayPal,Missing customer_id
+ORD-20252005,2025-06-04,,SKU-1028,Mobile App,North America,1,141.6,0.08,5.65,5,Completed,Credit Card,Missing customer_id
+ORD-20252071,2026-08-19,,SKU-1093,Marketplace,Asia-Pacific,2,51.09,0.135,8.52,6,Completed,Credit Card,Missing customer_id
+ORD-20252103,2026-11-02,CUST-11770,SKU-1078,Web,North America,4,-15.0,0.104,7.72,6,Completed,Credit Card,Non-positive unit_price
+ORD-20252113,2025-10-13,CUST-12381,SKU-1080,Mobile App,North America,1,-15.0,0.077,5.21,7,Completed,PayPal,Non-positive unit_price
+ORD-20252147,2026-01-07,,SKU-1094,Web,North America,1,70.72,0.12,9.36,5,Completed,Bank Transfer,Missing customer_id
+ORD-20252172,2026-05-16,,SKU-1059,Marketplace,North America,1,19.49,0.111,4.84,2,Completed,Apple Pay,Missing customer_id
+ORD-20252279,2026-04-28,,SKU-1114,Web,Latin America,1,63.65,0.131,15.81,6,Completed,Bank Transfer,Missing customer_id
+ORD-20252362,2025-06-08,CUST-12218,SKU-1085,Marketplace,Asia-Pacific,1,-15.0,0.228,11.34,7,Completed,PayPal,Non-positive unit_price
+ORD-20252372,2026-05-07,CUST-10367,SKU-1094,Mobile App,Asia-Pacific,2,-15.0,0.063,9.97,2,Completed,Credit Card,Non-positive unit_price
+ORD-20252426,2025-03-23,,SKU-1081,Marketplace,Asia-Pacific,1,25.25,0.119,9.51,4,Completed,Apple Pay,Missing customer_id
+ORD-20252689,2025-04-27,CUST-10604,SKU-1035,Mobile App,Asia-Pacific,3,-15.0,0.154,10.79,3,Completed,Credit Card,Non-positive unit_price
+ORD-20252857,2026-05-04,,SKU-1012,Web,Latin America,2,296.18,0.073,21.62,6,Completed,Credit Card,Missing customer_id
+ORD-20252872,2026-11-30,CUST-12008,SKU-1116,Mobile App,Europe,1,-15.0,0.108,7.92,5,Completed,Credit Card,Non-positive unit_price
+ORD-20252893,2026-07-19,CUST-12091,SKU-1019,Web,Asia-Pacific,-2,283.02,0.191,9.96,5,Completed,Credit Card,Non-positive quantity
+ORD-20252938,2026-09-21,,SKU-1083,Mobile App,Asia-Pacific,1,50.23,0.085,8.43,7,Completed,Apple Pay,Missing customer_id
+ORD-20252968,2026-10-17,,SKU-1091,Mobile App,North America,2,39.7,0.07,11.76,3,Completed,Apple Pay,Missing customer_id
+ORD-20253071,2026-05-03,,SKU-1059,Mobile App,North America,2,19.49,0.044,4.82,2,Completed,Credit Card,Missing customer_id
+ORD-20253092,2026-06-27,,SKU-1090,Marketplace,Europe,3,28.98,0.148,9.88,5,Completed,Apple Pay,Missing customer_id
+ORD-20253158,2026-10-05,,SKU-1021,Web,North America,3,198.2,0.206,12.66,5,Completed,Credit Card,Missing customer_id
+ORD-20253252,2025-08-28,CUST-12231,SKU-1013,Web,North America,0,162.14,0.083,11.34,6,Returned,Credit Card,Non-positive quantity
+ORD-20253512,2026-03-13,CUST-11408,SKU-1015,Mobile App,Europe,0,119.97,0.09,5.95,5,Completed,Credit Card,Non-positive quantity
+ORD-20253514,2025-10-12,,SKU-1011,Web,Europe,1,93.72,0.067,13.01,5,Completed,Credit Card,Missing customer_id
+ORD-20253578,2026-10-18,,SKU-1077,Web,North America,1,23.21,0.114,8.08,3,Completed,Credit Card,Missing customer_id
+ORD-20253601,2026-10-22,CUST-10630,SKU-1057,Web,Europe,0,111.58,0.121,7.86,6,Completed,Credit Card,Non-positive quantity
+ORD-20253612,2025-03-18,,SKU-1031,Marketplace,Europe,4,108.13,0.208,5.83,2,Returned,Credit Card,Missing customer_id
+ORD-20253630,2025-05-27,,SKU-1053,Web,Asia-Pacific,4,51.8,0.024,5.37,3,Completed,Credit Card,Missing customer_id
+ORD-20253633,2025-10-28,,SKU-1004,Web,North America,1,392.54,0.053,13.34,2,Completed,Credit Card,Missing customer_id
+ORD-20253684,2026-04-09,CUST-10846,SKU-1070,Marketplace,Asia-Pacific,0,42.89,0.143,6.08,7,Completed,Apple Pay,Non-positive quantity
+ORD-20253746,2026-05-16,,SKU-1042,Mobile App,Asia-Pacific,2,112.6,0.157,10.36,7,Completed,Credit Card,Missing customer_id
+ORD-20253761,2026-08-27,,SKU-1118,Mobile App,North America,4,53.27,0.091,12.45,5,Completed,PayPal,Missing customer_id
+ORD-20253949,2025-06-30,,SKU-1120,Mobile App,Latin America,1,60.49,0.142,17.36,10,Completed,PayPal,Missing customer_id
+ORD-20254026,2026-01-06,CUST-10039,SKU-1054,Mobile App,North America,0,57.98,0.036,10.8,5,Completed,Credit Card,Non-positive quantity
+ORD-20254150,2026-05-31,,SKU-1025,Mobile App,Europe,1,41.66,0.008,13.27,6,Completed,PayPal,Missing customer_id
+ORD-20254298,2025-04-14,,SKU-1091,Mobile App,Europe,2,39.7,0.024,6.25,5,Completed,Credit Card,Missing customer_id
+ORD-20254496,2025-10-23,,SKU-1097,Web,North America,1,57.17,0.012,5.44,5,Completed,Credit Card,Missing customer_id
+ORD-20254559,2026-07-25,CUST-10959,SKU-1036,Web,Latin America,-2,101.92,0.047,11.24,11,Completed,PayPal,Non-positive quantity
+ORD-20254633,2025-01-03,,SKU-1024,Web,North America,1,197.4,0.082,12.67,2,Completed,PayPal,Missing customer_id
+ORD-20254675,2026-05-17,CUST-10639,SKU-1014,Web,Europe,-2,190.3,0.123,5.19,4,Completed,Credit Card,Non-positive quantity
+ORD-20254716,2026-07-11,,SKU-1094,Web,North America,4,70.72,0.134,10.68,4,Completed,Credit Card,Missing customer_id
+ORD-20254801,2025-12-22,CUST-12015,SKU-1094,Mobile App,North America,0,70.72,0.073,6.54,5,Completed,PayPal,Non-positive quantity
+ORD-20254829,2026-06-24,CUST-10423,SKU-1024,Mobile App,Latin America,1,-15.0,0.164,13.16,5,Completed,Credit Card,Non-positive unit_price
+ORD-20255101,2025-08-06,CUST-10379,SKU-1099,Mobile App,Europe,0,60.87,0.047,5.78,4,Completed,Credit Card,Non-positive quantity
+ORD-20255298,2026-07-31,,SKU-1023,Marketplace,Latin America,4,253.89,0.175,14.43,11,Completed,PayPal,Missing customer_id
+ORD-20255341,2026-10-09,,SKU-1109,Web,North America,1,57.43,0.118,9.67,4,Completed,PayPal,Missing customer_id
+ORD-20255378,2026-07-11,CUST-10659,SKU-1085,Web,Europe,-2,77.89,0.025,9.03,2,Completed,Apple Pay,Non-positive quantity
+ORD-20255439,2026-09-09,CUST-11558,SKU-1082,Marketplace,North America,1,-15.0,0.131,5.67,4,Completed,Bank Transfer,Non-positive unit_price
+ORD-20255714,2026-11-19,,SKU-1048,Marketplace,Asia-Pacific,2,93.62,0.112,12.29,4,Completed,Credit Card,Missing customer_id
+ORD-20255783,2026-06-05,CUST-11726,SKU-1008,Web,Asia-Pacific,2,-15.0,0.172,9.1,4,Completed,Credit Card,Non-positive unit_price
+ORD-20256286,2025-04-30,,SKU-1014,Web,Europe,1,190.3,0.1,11.6,2,Completed,Apple Pay,Missing customer_id
+ORD-20256405,2026-06-27,,SKU-1014,Mobile App,Europe,2,190.3,0.148,5.3,3,Completed,Credit Card,Missing customer_id
+ORD-20256434,2025-09-01,,SKU-1052,Marketplace,Asia-Pacific,2,98.1,0.191,9.57,2,Returned,Apple Pay,Missing customer_id
+ORD-20256438,2026-07-12,,SKU-1030,Marketplace,Latin America,4,74.19,0.225,21.99,13,Completed,Apple Pay,Missing customer_id
+ORD-20256439,2026-06-21,CUST-11303,SKU-1065,Mobile App,Europe,0,116.95,0.06,10.74,3,Completed,PayPal,Non-positive quantity
+ORD-20256543,2026-07-23,CUST-10560,SKU-1040,Web,Asia-Pacific,-2,114.23,0.137,5.6,2,Completed,Credit Card,Non-positive quantity
+ORD-20256686,2026-11-04,CUST-10199,SKU-1091,Marketplace,Europe,1,-15.0,0.197,9.27,5,Completed,Apple Pay,Non-positive unit_price
+ORD-20256913,2025-11-21,CUST-10348,SKU-1049,Mobile App,Europe,1,-15.0,0.116,10.85,4,Completed,PayPal,Non-positive unit_price
+ORD-20256915,2026-06-21,CUST-11123,SKU-1028,Web,Asia-Pacific,-2,141.6,0.154,8.41,4,Completed,PayPal,Non-positive quantity
+ORD-20256917,2026-10-14,,SKU-1003,Mobile App,Asia-Pacific,3,93.04,0.196,12.9,2,Returned,Apple Pay,Missing customer_id
+ORD-20256962,2026-11-26,CUST-12381,SKU-1059,Web,North America,-2,19.49,0.119,4.73,5,Completed,PayPal,Non-positive quantity
+ORD-20257026,2026-03-26,CUST-11150,SKU-1009,Web,North America,0,301.14,0.218,12.94,3,Completed,PayPal,Non-positive quantity
+ORD-20257548,2026-06-24,CUST-12306,SKU-1004,Mobile App,Europe,0,392.54,0.121,9.67,2,Completed,Credit Card,Non-positive quantity
+ORD-20257553,2025-11-16,CUST-12221,SKU-1083,Mobile App,Europe,0,50.23,0.147,4.61,7,Completed,PayPal,Non-positive quantity
+ORD-20257562,2025-12-31,CUST-10014,SKU-1075,Mobile App,Latin America,1,-15.0,0.054,11.19,13,Completed,Credit Card,Non-positive unit_price
+ORD-20257892,2026-10-14,CUST-11275,SKU-1021,Web,North America,0,198.2,0.153,9.65,2,Completed,PayPal,Non-positive quantity
+ORD-20257955,2026-10-22,CUST-10242,SKU-1063,Marketplace,Latin America,3,-15.0,0.172,18.98,7,Completed,Apple Pay,Non-positive unit_price
+ORD-20258065,2026-04-27,CUST-11059,SKU-1097,Web,North America,3,-15.0,0.088,10.52,4,Completed,PayPal,Non-positive unit_price
+ORD-20258183,2025-08-18,,SKU-1086,Web,North America,1,68.9,0.015,9.41,4,Completed,Credit Card,Missing customer_id
+ORD-20258257,2026-11-22,,SKU-1052,Web,Europe,4,98.1,0.16,8.62,2,Completed,Credit Card,Missing customer_id
+ORD-20258330,2026-08-21,,SKU-1085,Mobile App,Europe,2,77.89,0.041,11.58,3,Completed,PayPal,Missing customer_id
+ORD-20258388,2026-01-23,CUST-10013,SKU-1044,Mobile App,Asia-Pacific,-2,190.79,0.004,5.45,6,Completed,PayPal,Non-positive quantity
+ORD-20258415,2026-10-14,CUST-10580,SKU-1070,Web,North America,-2,42.89,0.117,11.55,3,Completed,Credit Card,Non-positive quantity
+ORD-20258495,2025-09-17,CUST-10167,SKU-1027,Marketplace,Asia-Pacific,0,107.54,0.151,9.86,5,Completed,PayPal,Non-positive quantity
+ORD-20258614,2025-10-24,CUST-11435,SKU-1106,Web,Europe,3,-15.0,0.122,7.98,2,Completed,Bank Transfer,Non-positive unit_price
+ORD-20258619,2026-05-09,CUST-11526,SKU-1030,Web,Asia-Pacific,-2,74.19,0.156,8.53,6,Completed,Bank Transfer,Non-positive quantity
+ORD-20258751,2026-10-27,CUST-11973,SKU-1049,Web,North America,0,119.96,0.131,9.19,7,Completed,PayPal,Non-positive quantity
+ORD-20258777,2026-01-05,CUST-12330,SKU-1120,Marketplace,Europe,0,60.49,0.138,12.35,6,Completed,Apple Pay,Non-positive quantity
+ORD-20258805,2026-10-23,,SKU-1006,Web,North America,4,355.36,0.086,10.37,3,Completed,Credit Card,Missing customer_id
+ORD-20259183,2026-10-18,,SKU-1082,Mobile App,Latin America,2,53.7,0.095,20.98,12,Completed,Credit Card,Missing customer_id
+ORD-20259223,2025-10-26,CUST-10946,SKU-1106,Marketplace,North America,0,31.69,0.118,11.82,3,Completed,Credit Card,Non-positive quantity
+ORD-20259334,2026-05-04,,SKU-1115,Web,Latin America,1,29.63,0.03,19.91,6,Completed,Bank Transfer,Missing customer_id
+ORD-20259443,2026-05-07,CUST-10092,SKU-1106,Web,Latin America,3,-15.0,0.044,20.59,8,Completed,Credit Card,Non-positive unit_price
+ORD-20259501,2026-02-18,,SKU-1101,Mobile App,Asia-Pacific,1,21.13,0.157,12.06,3,Completed,PayPal,Missing customer_id
+ORD-20259530,2026-04-30,CUST-12292,SKU-1013,Marketplace,Asia-Pacific,1,-15.0,0.17,5.16,5,Returned,Credit Card,Non-positive unit_price
+ORD-20259698,2026-02-18,,SKU-1031,Mobile App,North America,1,108.13,0.144,11.9,2,Returned,Credit Card,Missing customer_id
+ORD-20260383,2025-02-17,,SKU-1087,Mobile App,North America,1,51.13,0.086,10.65,2,Completed,Credit Card,Missing customer_id
+ORD-20260553,2026-11-19,,SKU-1100,Web,Latin America,1,26.47,0.041,11.41,8,Completed,Credit Card,Missing customer_id
+ORD-20260653,2025-09-19,CUST-10559,SKU-1034,Marketplace,Latin America,2,-15.0,0.244,20.89,10,Completed,Apple Pay,Non-positive unit_price
+ORD-20260757,2025-09-25,,SKU-1001,Web,Asia-Pacific,1,209.58,0.068,7.56,6,Completed,Apple Pay,Missing customer_id
+ORD-20261324,2025-09-05,CUST-10760,SKU-1087,Mobile App,Asia-Pacific,0,51.13,0.075,13.23,4,Completed,Apple Pay,Non-positive quantity
+ORD-20261413,2026-09-22,,SKU-1103,Mobile App,Asia-Pacific,3,41.99,0.005,13.22,4,Completed,PayPal,Missing customer_id
+ORD-20261600,2025-07-03,,SKU-1106,Mobile App,Europe,2,31.69,0.08,8.01,2,Completed,PayPal,Missing customer_id
+ORD-20261658,2025-11-06,,SKU-1069,Web,North America,2,29.68,0.009,10.15,5,Completed,Credit Card,Missing customer_id
+ORD-20261867,2025-12-09,CUST-10071,SKU-1076,Mobile App,Latin America,1,-15.0,0.029,12.26,13,Completed,Bank Transfer,Non-positive unit_price
+ORD-20262246,2026-03-07,CUST-12335,SKU-1038,Mobile App,Europe,1,-15.0,0.06,13.15,7,Completed,Credit Card,Non-positive unit_price
+ORD-20262306,2026-08-27,CUST-11777,SKU-1104,Mobile App,North America,-2,17.78,0.108,8.0,6,Completed,Credit Card,Non-positive quantity
+ORD-20262318,2025-11-04,,SKU-1081,Web,Asia-Pacific,4,25.25,0.055,7.76,4,Completed,PayPal,Missing customer_id
+ORD-20262413,2025-03-17,,SKU-1073,Web,Europe,1,30.09,0.055,10.88,5,Returned,Apple Pay,Missing customer_id
+ORD-20262453,2025-10-06,,SKU-1120,Web,Asia-Pacific,1,60.49,0.122,9.8,6,Completed,Credit Card,Missing customer_id
+ORD-20262464,2025-12-25,,SKU-1102,Web,Latin America,1,40.29,0.111,14.87,13,Completed,Apple Pay,Missing customer_id

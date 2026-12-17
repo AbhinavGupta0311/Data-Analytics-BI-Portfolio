@@ -1,0 +1,1201 @@
+account_id,company_name,signup_date,plan_tier,industry,acquisition_channel,country,licensed_seats,cac_usd,onboarding_completed,latest_month,latest_mrr,pre_churn_or_current_mrr,is_churned,avg_seat_utilization,avg_monthly_logins,total_reports_exported,total_tickets,sla_breaches,avg_csat,churn_risk_score,risk_tier,at_risk_arr
+ACC-32151,ClientCorp 32151,2026-04-07,Growth,HealthTech,Inbound Content,United Kingdom,15,502.51,0,2026-11,262.79,202.5,0,0.2417,63.1,116,6,3,3.83,100,Critical,3153.48
+ACC-30105,ClientCorp 30105,2025-03-17,Growth,FinTech,Product-Led,Germany,16,482.07,0,2026-11,206.85,206.85,0,0.3304,80.9,483,5,2,3.4,100,Critical,2482.2
+ACC-31026,ClientCorp 31026,2025-10-20,Starter,E-Commerce,Paid Search,United States,4,226.23,0,2026-11,74.92,74.92,0,0.3036,20.7,74,7,2,4.0,100,Critical,899.04
+ACC-31237,ClientCorp 31237,2025-08-19,Starter,FinTech,Paid Search,United States,4,206.89,0,2026-11,56.79,56.79,0,0.3281,16.4,80,5,2,3.4,100,Critical,681.48
+ACC-30043,ClientCorp 30043,2025-12-23,Starter,HealthTech,Outbound Sales,Germany,5,256.32,0,2026-11,43.68,43.68,0,0.2333,19.0,70,6,2,3.67,100,Critical,524.16
+ACC-31746,ClientCorp 31746,2025-02-07,Starter,FinTech,Partner Referral,United States,3,130.12,0,2026-11,29.0,29.0,0,0.3485,14.8,85,16,5,3.88,100,Critical,348.0
+ACC-32082,ClientCorp 32082,2026-08-26,Growth,HealthTech,Product-Led,Canada,19,484.7,0,2026-11,313.03,313.03,0,0.2895,69.5,129,1,1,3.0,85,Critical,3756.36
+ACC-32040,ClientCorp 32040,2026-05-11,Growth,EdTech,Outbound Sales,United States,19,735.57,0,2026-11,306.13,306.13,0,0.3233,89.6,237,1,1,3.0,85,Critical,3673.56
+ACC-31305,ClientCorp 31305,2026-09-03,Growth,E-Commerce,Inbound Content,Germany,19,574.09,0,2026-11,256.0,256.0,0,0.2983,101.0,87,5,1,4.4,85,Critical,3072.0
+ACC-31950,ClientCorp 31950,2026-05-12,Growth,E-Commerce,Inbound Content,Australia,17,488.98,0,2026-11,250.0,250.0,0,0.3193,63.0,191,1,1,3.0,85,Critical,3000.0
+ACC-31937,ClientCorp 31937,2026-03-22,Growth,EdTech,Paid Search,United States,9,732.13,0,2026-11,226.0,226.0,0,0.2592,34.1,93,4,1,3.75,85,Critical,2712.0
+ACC-31130,ClientCorp 31130,2026-06-08,Growth,E-Commerce,Inbound Content,Canada,15,399.43,0,2026-11,219.6,219.6,0,0.2333,53.5,117,3,1,3.67,85,Critical,2635.2
+ACC-31475,ClientCorp 31475,2026-03-07,Growth,E-Commerce,Paid Search,Germany,18,665.58,0,2026-11,193.16,193.16,0,0.3086,87.9,219,3,1,3.33,85,Critical,2317.92
+ACC-30517,ClientCorp 30517,2025-08-18,Growth,EdTech,Paid Search,United States,14,680.8,0,2026-11,167.5,167.5,0,0.2411,46.9,264,7,1,4.14,85,Critical,2010.0
+ACC-31496,ClientCorp 31496,2026-07-11,Starter,HealthTech,Outbound Sales,United Kingdom,5,199.39,0,2026-11,64.0,64.0,0,0.24,15.6,21,1,1,3.0,85,Critical,768.0
+ACC-30957,ClientCorp 30957,2026-07-06,Starter,E-Commerce,Outbound Sales,United Kingdom,5,226.83,0,2026-11,46.94,52.87,0,0.28,18.2,31,3,1,4.0,85,Critical,563.28
+ACC-30471,ClientCorp 30471,2025-01-08,Starter,E-Commerce,Partner Referral,United States,3,123.06,0,2026-11,40.85,40.85,0,0.3333,13.4,78,4,1,4.25,85,Critical,490.2
+ACC-31323,ClientCorp 31323,2026-01-18,Starter,E-Commerce,Inbound Content,Germany,4,126.15,0,2026-11,37.73,37.73,0,0.3182,17.6,51,2,1,3.5,85,Critical,452.76
+ACC-31025,ClientCorp 31025,2025-11-28,Starter,E-Commerce,Product-Led,Canada,3,111.75,0,2026-11,34.56,43.04,0,0.3333,15.5,45,4,1,4.0,85,Critical,414.72
+ACC-31517,ClientCorp 31517,2024-09-23,Enterprise,E-Commerce,Outbound Sales,United States,34,3795.97,0,2026-11,924.94,729.09,0,0.4885,234.6,2118,10,3,4.2,80,Critical,11099.28
+ACC-30729,ClientCorp 30729,2025-10-15,Growth,HealthTech,Partner Referral,Australia,17,401.57,0,2026-11,250.0,250.0,0,0.3824,89.4,439,8,2,4.14,80,Critical,3000.0
+ACC-31987,ClientCorp 31987,2026-07-24,Growth,Logistics,Partner Referral,United States,17,549.48,0,2026-11,250.0,250.0,0,0.4235,119.2,160,5,2,3.5,80,Critical,3000.0
+ACC-30461,ClientCorp 30461,2026-03-05,Growth,E-Commerce,Product-Led,India,11,482.48,0,2026-11,232.0,232.0,0,0.3838,68.9,169,6,2,4.17,80,Critical,2784.0
+ACC-30904,ClientCorp 30904,2025-10-10,Growth,FinTech,Partner Referral,Canada,7,444.78,0,2026-11,201.74,201.74,0,0.4694,45.9,183,6,3,3.33,80,Critical,2420.88
+ACC-32124,ClientCorp 32124,2026-02-16,Growth,FinTech,Product-Led,United States,9,458.83,0,2026-11,180.88,180.88,0,0.3666,33.9,147,5,3,3.2,80,Critical,2170.56
+ACC-30326,ClientCorp 30326,2026-05-06,Starter,FinTech,Paid Search,United States,5,171.71,0,2026-11,50.09,50.09,0,0.4857,30.0,77,6,4,3.5,80,Critical,601.08
+ACC-31107,ClientCorp 31107,2025-05-05,Starter,HealthTech,Partner Referral,Germany,4,115.81,0,2026-11,38.25,38.25,0,0.3947,21.0,120,5,2,3.6,80,Critical,459.0
+ACC-30090,ClientCorp 30090,2025-11-27,Starter,HealthTech,Product-Led,Canada,4,146.55,0,2026-11,37.88,37.88,0,0.4423,23.6,87,7,2,4.14,80,Critical,454.56
+ACC-31213,ClientCorp 31213,2026-08-12,Enterprise,HealthTech,Outbound Sales,United States,59,3573.37,0,2026-11,1153.0,1153.0,0,0.2881,242.3,282,1,0,4.0,70,Critical,13836.0
+ACC-31057,ClientCorp 31057,2026-04-22,Enterprise,Logistics,Paid Search,India,54,2991.49,0,2026-11,1123.0,1123.0,0,0.2407,214.8,410,2,0,4.5,70,Critical,13476.0
+ACC-30168,ClientCorp 30168,2026-07-23,Enterprise,EdTech,Partner Referral,United States,53,1714.99,0,2026-11,1117.0,1117.0,0,0.3019,219.4,364,3,0,4.67,70,Critical,13404.0
+ACC-30150,ClientCorp 30150,2026-07-29,Enterprise,FinTech,Inbound Content,United Kingdom,61,1834.25,0,2026-11,956.89,1165.0,0,0.2164,179.8,357,3,0,4.33,70,Critical,11482.68
+ACC-30408,ClientCorp 30408,2026-09-02,Growth,FinTech,Paid Search,United Kingdom,13,730.92,0,2026-11,275.84,238.0,0,0.3333,63.0,33,0,0,,70,Critical,3310.08
+ACC-31366,ClientCorp 31366,2026-09-08,Growth,FinTech,Partner Referral,United States,7,443.35,0,2026-11,259.3,220.0,0,0.2857,22.3,36,1,0,5.0,70,Critical,3111.6
+ACC-31161,ClientCorp 31161,2026-08-07,Growth,FinTech,Partner Referral,United States,18,562.32,0,2026-11,253.0,253.0,0,0.3472,86.8,130,0,0,,70,Critical,3036.0
+ACC-31861,ClientCorp 31861,2026-03-30,Growth,HealthTech,Outbound Sales,Canada,17,1016.58,0,2026-11,250.0,250.0,0,0.3072,74.3,221,6,0,4.67,70,Critical,3000.0
+ACC-31248,ClientCorp 31248,2026-08-27,Growth,FinTech,Partner Referral,United Kingdom,11,454.18,0,2026-11,232.0,232.0,0,0.2954,42.8,49,1,0,5.0,70,Critical,2784.0
+ACC-30253,ClientCorp 30253,2026-01-13,Growth,E-Commerce,Paid Search,United Kingdom,10,674.99,0,2026-11,229.0,229.0,0,0.2273,26.1,124,1,0,5.0,70,Critical,2748.0
+ACC-31692,ClientCorp 31692,2026-08-10,Growth,FinTech,Paid Search,Germany,10,734.75,0,2026-11,229.0,229.0,0,0.325,50.0,50,2,0,3.5,70,Critical,2748.0
+ACC-30124,ClientCorp 30124,2026-07-17,Growth,EdTech,Inbound Content,Australia,8,519.25,0,2026-11,223.0,223.0,0,0.2,20.8,27,3,0,4.33,70,Critical,2676.0
+ACC-30885,ClientCorp 30885,2026-03-03,Growth,EdTech,Product-Led,United States,8,401.32,0,2026-11,223.0,223.0,0,0.25,30.6,65,0,0,,70,Critical,2676.0
+ACC-32188,ClientCorp 32188,2025-12-02,Growth,E-Commerce,Paid Search,United States,9,775.19,0,2026-11,218.05,218.05,0,0.2222,29.0,117,4,0,4.75,70,Critical,2616.6
+ACC-31757,ClientCorp 31757,2026-05-06,Growth,HealthTech,Product-Led,United States,9,431.73,0,2026-11,202.94,202.94,0,0.2381,27.1,66,0,0,,70,Critical,2435.28
+ACC-30910,ClientCorp 30910,2026-09-10,Growth,HealthTech,Outbound Sales,Germany,9,823.52,0,2026-11,200.9,226.0,0,0.3333,52.3,30,1,0,4.0,70,Critical,2410.8
+ACC-31379,ClientCorp 31379,2026-06-26,Growth,E-Commerce,Outbound Sales,United Kingdom,18,873.83,0,2026-11,192.42,192.42,0,0.25,69.3,104,3,0,4.67,70,Critical,2309.04
+ACC-30875,ClientCorp 30875,2026-07-28,Growth,Logistics,Product-Led,United Kingdom,14,403.6,0,2026-11,190.35,241.0,0,0.1572,23.0,24,1,0,3.0,70,Critical,2284.2
+ACC-30686,ClientCorp 30686,2025-09-26,Growth,EdTech,Outbound Sales,United States,13,890.98,0,2026-11,186.28,147.75,0,0.3385,56.5,310,11,0,4.27,70,Critical,2235.36
+ACC-30323,ClientCorp 30323,2026-05-03,Growth,E-Commerce,Outbound Sales,United Kingdom,6,906.7,0,2026-11,185.7,185.7,0,0.2857,26.4,53,1,0,4.0,70,Critical,2228.4
+ACC-31595,ClientCorp 31595,2026-04-20,Growth,FinTech,Partner Referral,United States,8,397.75,0,2026-11,169.56,169.56,0,0.2656,25.3,75,3,0,3.67,70,Critical,2034.72
+ACC-30840,ClientCorp 30840,2026-05-23,Growth,HealthTech,Outbound Sales,United Kingdom,14,777.99,0,2026-11,164.75,203.7,0,0.2449,43.0,103,2,0,4.5,70,Critical,1977.0
+ACC-30077,ClientCorp 30077,2026-09-04,Starter,FinTech,Outbound Sales,United Kingdom,5,211.15,0,2026-11,64.0,64.0,0,0.2,15.3,14,2,0,4.5,70,Critical,768.0
+ACC-31088,ClientCorp 31088,2026-06-14,Starter,FinTech,Product-Led,United States,5,124.65,0,2026-11,64.0,64.0,0,0.2333,13.7,42,2,0,4.5,70,Critical,768.0
+ACC-31210,ClientCorp 31210,2026-08-11,Starter,HealthTech,Product-Led,United Kingdom,3,111.82,0,2026-11,58.0,58.0,0,0.3333,13.0,24,1,0,5.0,70,Critical,696.0
+ACC-30066,ClientCorp 30066,2025-01-05,Starter,HealthTech,Product-Led,United States,3,139.08,0,2026-11,55.37,55.37,0,0.3333,14.0,103,3,0,4.33,70,Critical,664.44
+ACC-31960,ClientCorp 31960,2026-07-10,Starter,EdTech,Inbound Content,United States,5,143.98,0,2026-11,53.53,64.0,0,0.2,12.8,23,3,0,5.0,70,Critical,642.36
+ACC-31234,ClientCorp 31234,2026-08-24,Starter,E-Commerce,Paid Search,Canada,4,233.51,0,2026-11,52.48,52.48,0,0.25,15.5,17,1,0,5.0,70,Critical,629.76
+ACC-30357,ClientCorp 30357,2025-12-22,Starter,E-Commerce,Product-Led,Canada,5,112.6,0,2026-11,49.09,49.09,0,0.2667,18.0,53,4,0,4.25,70,Critical,589.08
+ACC-31314,ClientCorp 31314,2025-04-09,Starter,Logistics,Product-Led,Australia,3,108.15,0,2026-11,32.84,32.84,0,0.3333,12.5,93,5,0,4.4,70,Critical,394.08
+ACC-30926,ClientCorp 30926,2026-07-20,Enterprise,E-Commerce,Outbound Sales,Canada,30,3848.45,0,2026-11,979.0,979.0,0,0.3533,147.6,227,2,1,3.5,65,Critical,11748.0
+ACC-32146,ClientCorp 32146,2025-11-14,Enterprise,Logistics,Product-Led,Canada,59,1976.34,0,2026-11,939.87,939.87,0,0.4837,393.8,1860,5,1,4.4,65,Critical,11278.44
+ACC-30807,ClientCorp 30807,2025-02-13,Enterprise,E-Commerce,Outbound Sales,India,42,3687.43,0,2026-11,716.64,716.64,0,0.3615,206.9,1374,5,1,4.0,65,Critical,8599.68
+ACC-32020,ClientCorp 32020,2026-05-16,Enterprise,EdTech,Outbound Sales,United States,28,3797.93,0,2026-11,582.55,748.12,0,0.3775,135.3,371,2,1,3.5,65,Critical,6990.6
+ACC-30371,ClientCorp 30371,2025-12-24,Growth,E-Commerce,Outbound Sales,Germany,11,978.2,0,2026-11,282.86,232.0,0,0.4318,56.4,210,2,1,3.5,65,Critical,3394.32
+ACC-30220,ClientCorp 30220,2025-11-18,Growth,E-Commerce,Outbound Sales,United Kingdom,19,916.75,0,2026-11,250.31,250.31,0,0.4616,117.1,605,2,1,4.5,65,Critical,3003.72
+ACC-30404,ClientCorp 30404,2025-11-26,Growth,EdTech,Product-Led,United Kingdom,16,490.37,0,2026-11,247.0,247.0,0,0.4375,94.5,495,1,1,3.0,65,Critical,2964.0
+ACC-31409,ClientCorp 31409,2026-01-30,Growth,HealthTech,Partner Referral,Australia,16,452.75,0,2026-11,243.21,194.62,0,0.4205,86.2,346,4,1,4.5,65,Critical,2918.52
+ACC-30844,ClientCorp 30844,2026-05-20,Growth,E-Commerce,Product-Led,United States,13,582.58,0,2026-11,238.0,238.0,0,0.4066,61.6,169,2,1,4.0,65,Critical,2856.0
+ACC-30814,ClientCorp 30814,2026-01-07,Growth,FinTech,Outbound Sales,United States,19,816.83,0,2026-11,233.63,233.63,0,0.488,142.4,427,5,1,4.0,65,Critical,2803.56
+ACC-30100,ClientCorp 30100,2026-05-13,Growth,Logistics,Outbound Sales,United States,10,885.54,0,2026-11,229.0,229.0,0,0.3857,48.4,94,3,1,4.0,65,Critical,2748.0
+ACC-31426,ClientCorp 31426,2026-09-05,Growth,HealthTech,Paid Search,United States,10,656.91,0,2026-11,229.0,229.0,0,0.5333,49.7,108,2,2,3.0,65,Critical,2748.0
+ACC-30760,ClientCorp 30760,2026-03-24,Growth,Logistics,Product-Led,Australia,19,457.71,0,2026-11,199.13,199.13,0,0.4445,112.4,327,4,1,3.25,65,Critical,2389.56
+ACC-30680,ClientCorp 30680,2026-02-06,Growth,HealthTech,Inbound Content,India,9,545.53,0,2026-11,197.15,197.15,0,0.3889,54.6,148,4,1,4.0,65,Critical,2365.8
+ACC-30286,ClientCorp 30286,2024-12-22,Growth,HealthTech,Inbound Content,India,18,517.18,0,2026-11,174.33,174.33,0,0.5145,135.5,1128,13,2,4.08,65,Critical,2091.96
+ACC-31509,ClientCorp 31509,2026-01-16,Starter,HealthTech,Paid Search,United States,4,200.42,0,2026-11,75.82,75.82,0,0.4773,25.0,112,4,1,4.0,65,Critical,909.84
+ACC-31674,ClientCorp 31674,2026-04-02,Starter,Logistics,Inbound Content,Canada,2,132.59,0,2026-11,64.28,64.28,0,0.5,16.0,30,5,2,3.8,65,Critical,771.36
+ACC-30811,ClientCorp 30811,2026-04-17,Starter,HealthTech,Inbound Content,Canada,5,146.52,0,2026-11,64.0,64.0,0,0.35,24.9,58,2,1,4.0,65,Critical,768.0
+ACC-30877,ClientCorp 30877,2024-11-23,Starter,E-Commerce,Product-Led,Australia,5,123.71,0,2026-11,57.55,57.55,0,0.5217,36.6,298,11,2,4.09,65,Critical,690.6
+ACC-30809,ClientCorp 30809,2024-11-17,Starter,FinTech,Partner Referral,Canada,4,127.76,0,2026-11,53.67,53.67,0,0.4348,25.3,136,5,1,4.2,65,Critical,644.04
+ACC-30911,ClientCorp 30911,2026-03-11,Starter,E-Commerce,Outbound Sales,United States,3,241.2,0,2026-11,52.83,52.83,0,0.3703,14.3,43,1,1,3.0,65,Critical,633.96
+ACC-30993,ClientCorp 30993,2025-10-05,Starter,HealthTech,Inbound Content,United States,4,143.13,0,2026-11,48.95,48.95,0,0.4643,24.5,90,6,1,4.17,65,Critical,587.4
+ACC-30420,ClientCorp 30420,2026-02-18,Starter,EdTech,Outbound Sales,United Kingdom,3,222.27,0,2026-11,42.97,42.97,0,0.4,16.6,40,5,1,4.0,65,Critical,515.64
+ACC-31886,ClientCorp 31886,2025-12-10,Starter,HealthTech,Paid Search,United States,4,187.44,0,2026-11,42.67,42.67,0,0.4167,25.8,78,5,1,4.0,65,Critical,512.04
+ACC-30815,ClientCorp 30815,2025-11-23,Starter,E-Commerce,Paid Search,United States,5,189.57,0,2026-11,37.59,49.12,0,0.4308,31.0,157,4,1,4.25,65,Critical,451.08
+ACC-31050,ClientCorp 31050,2025-11-09,Starter,E-Commerce,Partner Referral,United States,2,146.02,0,2026-11,35.03,35.03,0,0.5,14.5,59,4,2,3.25,65,Critical,420.36
+ACC-31533,ClientCorp 31533,2026-04-18,Enterprise,E-Commerce,Paid Search,Australia,55,2812.06,0,2026-11,1293.22,1293.22,0,0.4864,391.8,1156,0,0,,50,High,15518.64
+ACC-31766,ClientCorp 31766,2025-09-14,Enterprise,EdTech,Paid Search,Germany,56,3181.66,0,2026-11,1135.0,1135.0,0,0.3571,270.1,1548,8,0,4.29,50,High,13620.0
+ACC-32195,ClientCorp 32195,2025-09-29,Enterprise,FinTech,Product-Led,United States,40,1595.54,0,2026-11,531.84,531.84,0,0.4483,272.5,1396,1,0,4.0,50,High,6382.08
+ACC-30507,ClientCorp 30507,2026-07-26,Growth,EdTech,Partner Referral,United Kingdom,19,502.42,0,2026-11,319.64,319.64,0,0.4947,117.2,221,1,0,5.0,50,High,3835.68
+ACC-31936,ClientCorp 31936,2026-07-27,Growth,E-Commerce,Product-Led,United States,12,572.03,0,2026-11,285.1,285.1,0,0.4167,89.4,93,1,0,4.0,50,High,3421.2
+ACC-31384,ClientCorp 31384,2025-10-16,Growth,EdTech,Partner Referral,Germany,17,432.66,0,2026-11,281.14,281.14,0,0.4076,93.1,489,4,0,4.5,50,High,3373.68
+ACC-31521,ClientCorp 31521,2026-08-17,Growth,Logistics,Outbound Sales,United Kingdom,19,974.65,0,2026-11,256.0,256.0,0,0.3685,105.0,105,0,0,,50,High,3072.0
+ACC-31524,ClientCorp 31524,2026-04-06,Growth,HealthTech,Partner Referral,India,18,488.28,0,2026-11,253.0,253.0,0,0.3819,102.1,254,0,0,,50,High,3036.0
+ACC-32189,ClientCorp 32189,2026-07-03,Growth,EdTech,Product-Led,United States,7,571.23,0,2026-11,252.53,252.53,0,0.4,33.4,82,0,0,,50,High,3030.36
+ACC-32026,ClientCorp 32026,2026-09-05,Growth,E-Commerce,Paid Search,Canada,15,737.4,0,2026-11,244.0,244.0,0,0.3778,101.0,94,1,0,4.0,50,High,2928.0
+ACC-30310,ClientCorp 30310,2026-08-19,Growth,E-Commerce,Partner Referral,Canada,14,490.9,0,2026-11,241.0,241.0,0,0.375,82.3,104,0,0,,50,High,2892.0
+ACC-31705,ClientCorp 31705,2026-08-25,Growth,FinTech,Product-Led,India,14,435.37,0,2026-11,241.0,241.0,0,0.4465,73.3,116,0,0,,50,High,2892.0
+ACC-31888,ClientCorp 31888,2026-05-10,Growth,HealthTech,Product-Led,Germany,12,430.77,0,2026-11,235.0,235.0,0,0.5,82.9,151,4,1,3.75,50,High,2820.0
+ACC-30074,ClientCorp 30074,2026-04-11,Growth,E-Commerce,Product-Led,Germany,9,545.62,0,2026-11,226.0,226.0,0,0.3889,46.9,153,0,0,,50,High,2712.0
+ACC-31512,ClientCorp 31512,2026-07-29,Growth,Logistics,Inbound Content,Germany,8,561.95,0,2026-11,223.0,223.0,0,0.35,42.4,35,0,0,,50,High,2676.0
+ACC-32048,ClientCorp 32048,2026-08-29,Growth,EdTech,Product-Led,United States,7,466.46,0,2026-11,220.0,220.0,0,0.3929,49.3,56,0,0,,50,High,2640.0
+ACC-31989,ClientCorp 31989,2025-12-19,Growth,HealthTech,Outbound Sales,United States,19,802.52,0,2026-11,210.95,210.95,0,0.3728,112.0,469,5,0,4.5,50,High,2531.4
+ACC-30365,ClientCorp 30365,2026-02-22,Growth,FinTech,Paid Search,Germany,12,659.71,0,2026-11,202.5,202.5,0,0.3583,61.8,203,8,0,4.25,50,High,2430.0
+ACC-31140,ClientCorp 31140,2026-01-03,Growth,EdTech,Paid Search,United States,17,755.74,0,2026-11,194.12,194.12,0,0.4706,99.4,374,5,0,4.4,50,High,2329.44
+ACC-31768,ClientCorp 31768,2026-08-23,Growth,EdTech,Product-Led,United States,8,459.8,0,2026-11,178.67,178.67,0,0.375,40.5,43,0,0,,50,High,2144.04
+ACC-30333,ClientCorp 30333,2026-02-27,Growth,E-Commerce,Outbound Sales,United Kingdom,17,1006.97,0,2026-11,161.93,161.93,0,0.3823,95.6,271,2,0,4.5,50,High,1943.16
+ACC-30905,ClientCorp 30905,2024-11-30,Growth,HealthTech,Paid Search,United Kingdom,17,667.16,0,2026-11,158.02,158.02,0,0.3632,91.7,636,2,0,5.0,50,High,1896.24
+ACC-31605,ClientCorp 31605,2025-11-06,Starter,E-Commerce,Outbound Sales,United States,4,228.58,0,2026-11,78.29,78.29,0,0.5385,29.7,106,5,1,3.6,50,High,939.48
+ACC-31866,ClientCorp 31866,2026-04-09,Starter,FinTech,Inbound Content,United States,4,152.94,0,2026-11,75.81,75.81,0,0.5313,29.9,77,3,1,3.67,50,High,909.72
+ACC-31707,ClientCorp 31707,2025-08-24,Starter,FinTech,Inbound Content,United Kingdom,3,155.87,0,2026-11,73.8,73.8,0,0.4375,16.0,105,4,0,4.25,50,High,885.6
+ACC-30546,ClientCorp 30546,2026-03-13,Starter,HealthTech,Paid Search,Germany,5,209.32,0,2026-11,70.06,70.06,0,0.4222,32.8,73,3,0,4.0,50,High,840.72
+ACC-31152,ClientCorp 31152,2025-05-21,Starter,EdTech,Product-Led,Canada,5,130.98,0,2026-11,64.0,64.0,0,0.5053,31.9,231,10,1,4.1,50,High,768.0
+ACC-32014,ClientCorp 32014,2026-05-27,Starter,E-Commerce,Partner Referral,Germany,5,140.93,0,2026-11,64.0,64.0,0,0.4286,23.1,77,1,0,5.0,50,High,768.0
+ACC-30916,ClientCorp 30916,2026-08-03,Starter,FinTech,Product-Led,Germany,4,156.49,0,2026-11,61.0,61.0,0,0.4375,18.5,25,0,0,,50,High,732.0
+ACC-31383,ClientCorp 31383,2026-04-16,Starter,E-Commerce,Inbound Content,United States,4,129.47,0,2026-11,61.0,61.0,0,0.4375,23.1,77,2,0,4.0,50,High,732.0
+ACC-31471,ClientCorp 31471,2025-04-11,Starter,HealthTech,Product-Led,United States,3,113.45,0,2026-11,58.91,48.99,0,0.3833,16.3,105,3,0,5.0,50,High,706.92
+ACC-32047,ClientCorp 32047,2026-05-05,Starter,EdTech,Inbound Content,United States,3,153.73,0,2026-11,58.0,58.0,0,0.5238,22.1,34,3,1,3.33,50,High,696.0
+ACC-30252,ClientCorp 30252,2025-11-24,Starter,EdTech,Outbound Sales,Germany,2,225.86,0,2026-11,57.16,57.16,0,0.5,15.1,55,6,1,4.17,50,High,685.92
+ACC-31915,ClientCorp 31915,2026-07-10,Starter,E-Commerce,Partner Referral,Germany,2,125.92,0,2026-11,55.0,55.0,0,0.5,8.6,17,1,1,3.0,50,High,660.0
+ACC-31908,ClientCorp 31908,2026-03-26,Starter,HealthTech,Paid Search,United States,4,190.75,0,2026-11,53.92,53.92,0,0.3611,16.6,38,7,0,4.5,50,High,647.04
+ACC-30237,ClientCorp 30237,2026-06-07,Starter,HealthTech,Inbound Content,United Kingdom,5,134.9,0,2026-11,52.14,52.14,0,0.4,31.8,42,3,0,5.0,50,High,625.68
+ACC-31860,ClientCorp 31860,2025-03-25,Starter,HealthTech,Paid Search,United States,3,189.94,0,2026-11,51.4,51.4,0,0.4127,16.4,116,4,0,4.25,50,High,616.8
+ACC-31115,ClientCorp 31115,2025-11-04,Growth,HealthTech,Partner Referral,United States,15,414.11,0,2026-11,315.88,315.88,0,0.5231,98.9,428,3,0,4.33,35,High,3790.56
+ACC-31798,ClientCorp 31798,2026-05-13,Growth,EdTech,Outbound Sales,Canada,12,725.53,0,2026-11,263.34,263.34,0,0.5119,76.6,184,4,0,4.0,35,High,3160.08
+ACC-31868,ClientCorp 31868,2026-08-14,Growth,E-Commerce,Inbound Content,United States,17,545.01,0,2026-11,250.0,250.0,0,0.5294,126.5,169,2,0,4.5,35,High,3000.0
+ACC-31351,ClientCorp 31351,2026-06-21,Growth,E-Commerce,Outbound Sales,United States,10,984.28,0,2026-11,204.66,204.66,0,0.5333,80.8,141,2,0,5.0,35,High,2455.92
+ACC-30641,ClientCorp 30641,2026-08-15,Growth,FinTech,Outbound Sales,United States,6,964.45,0,2026-11,153.12,186.87,0,0.5,39.8,73,2,0,4.5,35,High,1837.44
+ACC-32037,ClientCorp 32037,2025-11-19,Starter,HealthTech,Paid Search,Germany,2,219.34,0,2026-11,61.66,61.66,0,0.5,12.1,53,4,0,4.0,35,High,739.92
+ACC-31182,ClientCorp 31182,2026-06-17,Starter,HealthTech,Inbound Content,Australia,4,106.28,0,2026-11,61.0,61.0,0,0.5,28.7,51,0,0,,35,High,732.0
+ACC-32183,ClientCorp 32183,2025-10-25,Starter,EdTech,Outbound Sales,Canada,5,204.11,0,2026-11,56.92,56.92,0,0.5429,40.6,202,4,0,5.0,35,High,683.04
+ACC-30142,ClientCorp 30142,2026-09-10,Starter,HealthTech,Outbound Sales,Canada,2,209.28,0,2026-11,55.0,55.0,0,0.5,16.0,14,0,0,,35,High,660.0
+ACC-30337,ClientCorp 30337,2026-09-04,Starter,Logistics,Outbound Sales,United States,2,266.55,0,2026-11,55.0,55.0,0,0.5,8.7,14,0,0,,35,High,660.0
+ACC-30407,ClientCorp 30407,2026-08-25,Starter,HealthTech,Outbound Sales,United States,2,189.24,0,2026-11,55.0,55.0,0,0.5,17.5,17,0,0,,35,High,660.0
+ACC-30497,ClientCorp 30497,2026-05-05,Starter,EdTech,Paid Search,United States,2,198.26,0,2026-11,55.0,55.0,0,0.5,12.4,26,4,0,5.0,35,High,660.0
+ACC-30972,ClientCorp 30972,2026-03-26,Starter,E-Commerce,Paid Search,Australia,2,179.98,0,2026-11,55.0,55.0,0,0.5,14.1,42,4,0,4.5,35,High,660.0
+ACC-31168,ClientCorp 31168,2026-08-16,Starter,HealthTech,Inbound Content,Australia,2,140.87,0,2026-11,55.0,55.0,0,0.5,13.3,21,0,0,,35,High,660.0
+ACC-30505,ClientCorp 30505,2026-02-05,Starter,Logistics,Paid Search,United Kingdom,2,192.71,0,2026-11,47.31,47.31,0,0.5,12.1,36,5,0,4.8,35,High,567.72
+ACC-30938,ClientCorp 30938,2026-07-16,Starter,FinTech,Paid Search,Australia,2,169.96,0,2026-11,47.31,47.31,0,0.5,13.6,24,5,0,4.8,35,High,567.72
+ACC-30793,ClientCorp 30793,2025-07-15,Starter,HealthTech,Paid Search,United States,2,240.02,0,2026-11,45.96,45.96,0,0.5,13.8,69,5,0,4.4,35,High,551.52
+ACC-32157,ClientCorp 32157,2025-11-07,Starter,Logistics,Product-Led,United States,2,124.17,0,2026-11,45.69,45.69,0,0.5,12.8,52,3,0,4.33,35,High,548.28
+ACC-30705,ClientCorp 30705,2026-08-13,Starter,HealthTech,Inbound Content,Germany,2,111.1,0,2026-11,44.64,55.0,0,0.5,13.5,20,0,0,,35,High,535.68
+ACC-31173,ClientCorp 31173,2026-06-15,Starter,EdTech,Inbound Content,Canada,2,114.67,0,2026-11,44.18,44.18,0,0.5,14.7,33,1,0,3.0,35,High,530.16
+ACC-30511,ClientCorp 30511,2026-03-22,Starter,EdTech,Product-Led,United Kingdom,2,105.59,0,2026-11,36.41,36.41,0,0.5,11.8,29,1,0,4.0,35,High,436.92
+ACC-30463,ClientCorp 30463,2025-01-22,Enterprise,FinTech,Inbound Content,United States,20,1963.85,1,2026-11,1347.51,1347.51,0,0.663,212.2,1531,6,2,3.83,30,Watch,16170.12
+ACC-30388,ClientCorp 30388,2025-03-13,Enterprise,Logistics,Product-Led,United Kingdom,43,1642.23,1,2026-11,1234.6,1234.6,0,0.9014,555.0,3639,4,2,3.75,30,Watch,14815.2
+ACC-30578,ClientCorp 30578,2025-04-02,Enterprise,HealthTech,Product-Led,Canada,38,2002.04,1,2026-11,1211.65,1080.3,0,0.7829,428.8,3199,5,2,3.8,30,Watch,14539.8
+ACC-30810,ClientCorp 30810,2025-08-02,Enterprise,E-Commerce,Product-Led,United States,22,2187.68,1,2026-11,1192.84,1192.84,0,0.6818,205.1,1113,3,2,4.0,30,Watch,14314.08
+ACC-31346,ClientCorp 31346,2026-08-01,Enterprise,HealthTech,Outbound Sales,United States,22,3847.61,1,2026-11,1118.68,931.0,0,0.7387,329.3,281,4,2,3.25,30,Watch,13424.16
+ACC-30541,ClientCorp 30541,2025-12-22,Enterprise,EdTech,Outbound Sales,United Kingdom,62,3483.89,1,2026-11,1058.93,1058.93,0,0.7675,604.7,2876,5,2,3.6,30,Watch,12707.16
+ACC-31343,ClientCorp 31343,2025-01-22,Enterprise,Logistics,Inbound Content,India,45,1549.54,1,2026-11,1053.88,1053.88,0,0.628,427.9,2805,4,2,3.0,30,Watch,12646.56
+ACC-30449,ClientCorp 30449,2025-02-26,Enterprise,FinTech,Paid Search,United States,57,2703.57,1,2026-11,1045.47,1045.47,0,0.7376,557.0,4646,4,3,3.5,30,Watch,12545.64
+ACC-30048,ClientCorp 30048,2024-10-03,Enterprise,FinTech,Paid Search,United Kingdom,24,2985.09,1,2026-11,1019.68,1019.68,0,0.904,280.0,2272,4,2,4.5,30,Watch,12236.16
+ACC-30049,ClientCorp 30049,2024-12-20,Enterprise,Logistics,Paid Search,United States,60,3256.69,1,2026-11,958.52,958.52,0,0.6145,481.3,4052,10,2,3.9,30,Watch,11502.24
+ACC-30572,ClientCorp 30572,2024-12-01,Enterprise,EdTech,Product-Led,United Kingdom,39,1824.64,1,2026-11,947.92,947.92,0,0.6076,350.0,2461,8,2,4.13,30,Watch,11375.04
+ACC-30132,ClientCorp 30132,2024-09-01,Enterprise,E-Commerce,Partner Referral,Germany,41,1825.7,1,2026-11,921.16,921.16,0,0.6935,472.3,3640,12,2,4.17,30,Watch,11053.92
+ACC-31594,ClientCorp 31594,2025-08-18,Enterprise,E-Commerce,Paid Search,United States,24,2916.27,1,2026-11,782.46,782.46,0,0.7214,229.2,1132,8,4,3.13,30,Watch,9389.52
+ACC-31038,ClientCorp 31038,2025-06-09,Enterprise,E-Commerce,Paid Search,India,29,3358.71,1,2026-11,740.94,740.94,0,0.8238,366.1,1904,10,3,4.22,30,Watch,8891.28
+ACC-30082,ClientCorp 30082,2025-03-18,Enterprise,EdTech,Inbound Content,Germany,24,1565.78,1,2026-11,657.93,657.93,0,0.879,290.6,2109,8,2,4.0,30,Watch,7895.16
+ACC-31606,ClientCorp 31606,2025-08-12,Growth,FinTech,Product-Led,United Kingdom,19,586.67,1,2026-11,477.36,477.36,0,0.8092,218.7,1224,2,2,3.5,30,Watch,5728.32
+ACC-31196,ClientCorp 31196,2026-01-02,Growth,Logistics,Outbound Sales,Australia,19,956.6,1,2026-11,437.95,437.95,0,0.8086,195.3,760,7,3,4.17,30,Watch,5255.4
+ACC-32066,ClientCorp 32066,2025-07-02,Growth,HealthTech,Paid Search,India,8,773.34,1,2026-11,384.95,305.91,0,0.9118,101.5,609,4,2,3.75,30,Watch,4619.4
+ACC-30170,ClientCorp 30170,2025-01-15,Growth,EdTech,Outbound Sales,United States,17,954.45,1,2026-11,379.25,379.25,0,0.7622,176.7,1612,5,2,4.2,30,Watch,4551.0
+ACC-30980,ClientCorp 30980,2025-06-21,Growth,Logistics,Inbound Content,United States,18,565.71,1,2026-11,367.08,367.08,0,0.7994,195.2,984,6,3,4.4,30,Watch,4404.96
+ACC-31726,ClientCorp 31726,2025-01-20,Growth,E-Commerce,Outbound Sales,United States,15,811.73,1,2026-11,336.18,336.18,0,0.8522,182.7,1445,2,2,3.5,30,Watch,4034.16
+ACC-32130,ClientCorp 32130,2024-11-05,Growth,E-Commerce,Product-Led,Australia,17,444.85,1,2026-11,319.48,319.48,0,0.6701,162.3,1054,8,2,4.0,30,Watch,3833.76
+ACC-32113,ClientCorp 32113,2024-10-17,Growth,FinTech,Paid Search,United States,17,839.0,1,2026-11,318.17,318.17,0,0.867,189.0,1520,6,3,3.83,30,Watch,3818.04
+ACC-32030,ClientCorp 32030,2026-04-23,Growth,E-Commerce,Inbound Content,Canada,19,400.74,1,2026-11,311.48,311.48,0,0.8224,188.4,393,3,2,3.67,30,Watch,3737.76
+ACC-31818,ClientCorp 31818,2026-05-26,Growth,Logistics,Product-Led,United States,13,438.31,1,2026-11,308.09,308.09,0,0.7583,148.0,257,2,2,2.5,30,Watch,3697.08
+ACC-30510,ClientCorp 30510,2024-10-18,Growth,FinTech,Outbound Sales,United States,18,1007.88,1,2026-11,307.02,307.02,0,0.715,179.2,1506,13,3,4.15,30,Watch,3684.24
+ACC-31378,ClientCorp 31378,2026-03-22,Growth,E-Commerce,Partner Referral,Germany,17,505.08,1,2026-11,291.84,291.84,0,0.7778,198.4,514,5,2,4.25,30,Watch,3502.08
+ACC-31347,ClientCorp 31347,2025-08-30,Growth,EdTech,Inbound Content,United Kingdom,13,477.85,1,2026-11,272.73,272.73,0,0.8366,156.8,866,2,2,3.5,30,Watch,3272.76
+ACC-31724,ClientCorp 31724,2024-10-20,Growth,EdTech,Product-Led,United States,6,572.12,1,2026-11,271.02,271.02,0,0.7174,62.8,424,10,2,4.1,30,Watch,3252.24
+ACC-30080,ClientCorp 30080,2024-11-09,Growth,HealthTech,Inbound Content,Germany,6,569.01,1,2026-11,261.76,261.76,0,0.8913,73.3,637,9,2,4.13,30,Watch,3141.12
+ACC-30621,ClientCorp 30621,2026-02-19,Growth,FinTech,Paid Search,United Kingdom,10,871.98,1,2026-11,259.52,259.52,0,0.66,93.8,264,3,2,3.0,30,Watch,3114.24
+ACC-31288,ClientCorp 31288,2025-09-06,Growth,HealthTech,Outbound Sales,India,8,849.41,1,2026-11,258.36,258.36,0,0.7167,73.3,341,2,2,4.0,30,Watch,3100.32
+ACC-31597,ClientCorp 31597,2025-07-21,Growth,EdTech,Paid Search,India,14,614.85,1,2026-11,255.32,255.32,0,0.8235,163.9,994,8,2,4.0,30,Watch,3063.84
+ACC-31962,ClientCorp 31962,2026-06-21,Growth,EdTech,Inbound Content,United States,17,528.03,1,2026-11,250.0,250.0,0,0.8628,229.2,390,2,2,2.5,30,Watch,3000.0
+ACC-30747,ClientCorp 30747,2025-02-08,Growth,FinTech,Outbound Sales,United Kingdom,9,790.31,1,2026-11,248.32,248.32,0,0.6718,84.7,533,10,2,4.0,30,Watch,2979.84
+ACC-30652,ClientCorp 30652,2025-10-17,Growth,EdTech,Outbound Sales,United States,14,922.33,1,2026-11,241.0,241.0,0,0.8418,164.1,755,2,2,3.0,30,Watch,2892.0
+ACC-32010,ClientCorp 32010,2026-06-08,Growth,EdTech,Product-Led,United Kingdom,13,415.02,1,2026-11,238.0,238.0,0,0.6667,135.2,213,3,2,3.67,30,Watch,2856.0
+ACC-31090,ClientCorp 31090,2025-09-28,Growth,Logistics,Partner Referral,Canada,11,453.95,1,2026-11,235.03,235.03,0,0.9091,138.8,820,7,2,3.8,30,Watch,2820.36
+ACC-31979,ClientCorp 31979,2026-06-30,Growth,Logistics,Outbound Sales,United Kingdom,12,786.36,1,2026-11,235.0,235.0,0,0.8333,107.2,325,2,2,3.0,30,Watch,2820.0
+ACC-31162,ClientCorp 31162,2025-12-14,Growth,FinTech,Paid Search,United States,11,653.99,1,2026-11,232.27,232.27,0,0.8258,124.6,407,2,2,3.5,30,Watch,2787.24
+ACC-30989,ClientCorp 30989,2026-06-01,Growth,EdTech,Product-Led,United Kingdom,18,587.46,1,2026-11,222.77,222.77,0,0.6204,170.5,338,2,2,3.0,30,Watch,2673.24
+ACC-31702,ClientCorp 31702,2024-10-19,Growth,FinTech,Inbound Content,Canada,7,421.44,1,2026-11,220.0,220.0,0,0.8385,84.1,580,8,3,4.0,30,Watch,2640.0
+ACC-31719,ClientCorp 31719,2025-12-04,Growth,Logistics,Partner Referral,Germany,14,502.86,1,2026-11,217.84,217.84,0,0.625,112.9,439,5,2,4.0,30,Watch,2614.08
+ACC-30624,ClientCorp 30624,2025-05-11,Growth,FinTech,Paid Search,United Kingdom,9,712.93,1,2026-11,197.47,197.47,0,0.8655,104.4,744,8,2,4.57,30,Watch,2369.64
+ACC-31077,ClientCorp 31077,2026-05-26,Growth,HealthTech,Product-Led,United States,15,486.1,1,2026-11,197.45,197.45,0,0.6191,145.0,229,5,3,3.4,30,Watch,2369.4
+ACC-30186,ClientCorp 30186,2025-12-07,Growth,E-Commerce,Inbound Content,United States,14,584.97,1,2026-11,182.98,182.98,0,0.6607,111.0,534,3,2,3.67,30,Watch,2195.76
+ACC-31852,ClientCorp 31852,2025-05-02,Growth,HealthTech,Inbound Content,United States,15,544.69,1,2026-11,177.58,177.58,0,0.621,135.8,843,3,2,3.0,30,Watch,2130.96
+ACC-30440,ClientCorp 30440,2025-05-26,Growth,E-Commerce,Paid Search,Canada,12,735.49,1,2026-11,176.43,176.43,0,0.5833,106.7,604,4,2,3.5,30,Watch,2117.16
+ACC-31149,ClientCorp 31149,2026-04-07,Growth,Logistics,Product-Led,United Kingdom,10,531.1,1,2026-11,138.9,179.81,0,0.6375,91.9,241,4,2,4.0,30,Watch,1666.8
+ACC-30601,ClientCorp 30601,2025-03-18,Growth,HealthTech,Paid Search,United Kingdom,14,822.01,1,2026-11,138.4,177.98,0,0.6157,104.0,901,4,3,3.25,30,Watch,1660.8
+ACC-30261,ClientCorp 30261,2024-11-13,Starter,FinTech,Product-Led,Canada,4,134.11,1,2026-11,122.41,96.66,0,0.6739,43.7,261,7,3,4.0,30,Watch,1468.92
+ACC-30200,ClientCorp 30200,2025-04-19,Starter,HealthTech,Product-Led,United States,4,152.77,1,2026-11,121.15,121.15,0,0.8,44.8,308,4,2,3.33,30,Watch,1453.8
+ACC-30467,ClientCorp 30467,2024-09-13,Starter,Logistics,Outbound Sales,United States,5,223.69,1,2026-11,120.88,120.88,0,0.8696,59.5,464,8,4,3.88,30,Watch,1450.56
+ACC-32109,ClientCorp 32109,2025-03-13,Starter,EdTech,Partner Referral,Canada,4,141.02,1,2026-11,113.67,113.67,0,0.9167,56.2,380,10,3,4.1,30,Watch,1364.04
+ACC-31527,ClientCorp 31527,2025-03-28,Starter,HealthTech,Inbound Content,Australia,4,113.84,1,2026-11,96.06,96.06,0,0.9405,55.7,427,6,4,3.67,30,Watch,1152.72
+ACC-32004,ClientCorp 32004,2024-12-16,Starter,Logistics,Outbound Sales,Canada,5,231.03,1,2026-11,95.1,95.1,0,0.7304,44.7,417,5,2,3.8,30,Watch,1141.2
+ACC-31545,ClientCorp 31545,2026-05-10,Starter,E-Commerce,Inbound Content,United Kingdom,5,139.95,1,2026-11,88.81,88.81,0,0.8286,52.6,130,4,2,3.5,30,Watch,1065.72
+ACC-30387,ClientCorp 30387,2026-04-03,Starter,E-Commerce,Inbound Content,United States,5,113.13,1,2026-11,82.49,82.49,0,0.65,45.9,123,6,3,3.4,30,Watch,989.88
+ACC-30364,ClientCorp 30364,2025-09-02,Starter,EdTech,Partner Referral,India,2,140.41,1,2026-11,80.08,80.08,0,0.9667,24.7,91,6,2,4.0,30,Watch,960.96
+ACC-31783,ClientCorp 31783,2025-05-26,Starter,Logistics,Inbound Content,United Kingdom,4,132.8,1,2026-11,79.25,79.25,0,0.7895,42.4,312,4,3,2.75,30,Watch,951.0
+ACC-30591,ClientCorp 30591,2024-12-02,Starter,FinTech,Paid Search,Germany,5,222.01,1,2026-11,78.42,78.42,0,0.7913,53.9,415,5,2,3.6,30,Watch,941.04
+ACC-30004,ClientCorp 30004,2025-01-28,Starter,Logistics,Paid Search,United States,4,197.83,1,2026-11,77.48,77.48,0,0.837,47.6,348,5,2,4.2,30,Watch,929.76
+ACC-30550,ClientCorp 30550,2024-12-20,Starter,EdTech,Partner Referral,India,2,108.77,1,2026-11,75.56,75.56,0,0.913,27.5,215,7,3,3.86,30,Watch,906.72
+ACC-30724,ClientCorp 30724,2025-04-13,Starter,FinTech,Product-Led,United States,5,145.06,1,2026-11,75.45,75.45,0,0.85,61.4,411,6,2,3.5,30,Watch,905.4
+ACC-30501,ClientCorp 30501,2024-10-10,Starter,E-Commerce,Partner Referral,United States,5,122.9,1,2026-11,73.7,73.7,0,0.8696,59.9,456,5,3,3.2,30,Watch,884.4
+ACC-30841,ClientCorp 30841,2025-06-03,Starter,HealthTech,Paid Search,Australia,2,184.37,1,2026-11,70.97,70.97,0,0.9722,29.1,161,6,2,4.17,30,Watch,851.64
+ACC-30927,ClientCorp 30927,2025-03-25,Starter,E-Commerce,Outbound Sales,Australia,5,231.93,1,2026-11,70.96,70.96,0,0.619,44.1,333,8,2,4.5,30,Watch,851.52
+ACC-32167,ClientCorp 32167,2025-09-02,Starter,E-Commerce,Product-Led,United States,5,126.63,1,2026-11,68.64,68.64,0,0.84,53.2,350,5,4,3.2,30,Watch,823.68
+ACC-30644,ClientCorp 30644,2025-02-09,Starter,HealthTech,Partner Referral,Australia,2,128.74,1,2026-11,68.2,68.2,0,0.8182,19.1,163,4,2,4.25,30,Watch,818.4
+ACC-30034,ClientCorp 30034,2025-11-22,Starter,E-Commerce,Outbound Sales,United States,5,258.38,1,2026-11,64.0,64.0,0,0.8923,56.1,267,3,2,4.0,30,Watch,768.0
+ACC-30267,ClientCorp 30267,2026-06-30,Starter,FinTech,Product-Led,Canada,5,150.59,1,2026-11,64.0,64.0,0,0.6333,50.5,76,4,2,4.25,30,Watch,768.0
+ACC-30280,ClientCorp 30280,2025-10-06,Starter,FinTech,Inbound Content,United States,5,111.91,1,2026-11,64.0,64.0,0,0.6143,46.5,186,3,2,3.33,30,Watch,768.0
+ACC-31232,ClientCorp 31232,2025-04-27,Starter,HealthTech,Outbound Sales,India,5,210.37,1,2026-11,64.0,64.0,0,0.75,53.2,313,5,2,4.2,30,Watch,768.0
+ACC-31767,ClientCorp 31767,2024-11-24,Starter,HealthTech,Outbound Sales,India,5,239.51,1,2026-11,64.0,64.0,0,0.8957,61.1,447,9,2,4.29,30,Watch,768.0
+ACC-31573,ClientCorp 31573,2025-09-03,Starter,FinTech,Inbound Content,United States,5,129.69,1,2026-11,63.33,63.33,0,0.72,50.1,250,9,2,3.89,30,Watch,759.96
+ACC-30255,ClientCorp 30255,2026-06-27,Starter,EdTech,Outbound Sales,United States,2,235.46,1,2026-11,62.63,62.63,0,0.9167,24.7,65,3,3,3.0,30,Watch,751.56
+ACC-30983,ClientCorp 30983,2024-12-31,Starter,HealthTech,Inbound Content,Canada,5,138.51,1,2026-11,61.84,54.1,0,0.6261,40.7,344,5,2,3.6,30,Watch,742.08
+ACC-30772,ClientCorp 30772,2025-07-20,Starter,EdTech,Product-Led,United States,4,111.78,1,2026-11,61.0,61.0,0,0.5882,33.8,161,8,2,4.0,30,Watch,732.0
+ACC-31717,ClientCorp 31717,2024-10-20,Starter,EdTech,Outbound Sales,Canada,5,248.64,1,2026-11,59.88,59.88,0,0.7304,52.8,373,7,2,4.29,30,Watch,718.56
+ACC-31139,ClientCorp 31139,2025-03-02,Starter,E-Commerce,Paid Search,United States,5,198.38,1,2026-11,58.21,74.79,0,0.7619,51.5,377,6,3,4.0,30,Watch,698.52
+ACC-31645,ClientCorp 31645,2025-08-27,Starter,EdTech,Partner Referral,United Kingdom,4,112.59,1,2026-11,56.97,56.97,0,0.9688,53.1,276,4,3,3.25,30,Watch,683.64
+ACC-30978,ClientCorp 30978,2025-03-21,Starter,Logistics,Outbound Sales,United States,3,198.25,1,2026-11,56.02,56.02,0,0.6826,27.2,180,8,3,3.63,30,Watch,672.24
+ACC-31872,ClientCorp 31872,2024-10-25,Starter,E-Commerce,Outbound Sales,Australia,5,253.07,1,2026-11,56.01,56.01,0,0.687,50.7,333,7,2,4.14,30,Watch,672.12
+ACC-31284,ClientCorp 31284,2025-06-25,Starter,FinTech,Inbound Content,United States,2,154.44,1,2026-11,55.0,55.0,0,0.5556,16.4,112,4,3,3.25,30,Watch,660.0
+ACC-31993,ClientCorp 31993,2025-07-23,Starter,E-Commerce,Paid Search,United States,5,193.83,1,2026-11,54.69,54.69,0,0.6,38.6,188,3,2,2.67,30,Watch,656.28
+ACC-32119,ClientCorp 32119,2025-04-14,Starter,Logistics,Inbound Content,United States,3,126.95,1,2026-11,54.55,54.55,0,0.7167,25.3,207,7,3,4.14,30,Watch,654.6
+ACC-31386,ClientCorp 31386,2025-01-04,Starter,Logistics,Inbound Content,Australia,3,109.42,1,2026-11,52.07,52.07,0,0.8551,38.7,275,8,2,3.88,30,Watch,624.84
+ACC-31150,ClientCorp 31150,2025-06-15,Starter,EdTech,Paid Search,United States,3,236.08,1,2026-11,51.2,51.2,0,0.6297,25.1,141,6,2,3.83,30,Watch,614.4
+ACC-31843,ClientCorp 31843,2024-12-19,Starter,HealthTech,Product-Led,United States,5,109.14,1,2026-11,49.05,49.05,0,0.6522,47.3,333,9,2,4.22,30,Watch,588.6
+ACC-31298,ClientCorp 31298,2025-01-27,Starter,Logistics,Inbound Content,United States,3,144.0,1,2026-11,48.99,48.99,0,0.6667,26.9,181,5,2,3.8,30,Watch,587.88
+ACC-31531,ClientCorp 31531,2025-10-15,Starter,E-Commerce,Product-Led,United States,3,128.92,1,2026-11,48.73,58.0,0,0.6667,23.9,113,5,2,4.2,30,Watch,584.76
+ACC-30081,ClientCorp 30081,2024-12-01,Starter,Logistics,Product-Led,Canada,2,150.59,1,2026-11,47.5,47.5,0,0.6304,16.5,123,7,2,4.14,30,Watch,570.0
+ACC-31792,ClientCorp 31792,2025-06-29,Starter,HealthTech,Paid Search,United States,5,164.28,1,2026-11,47.18,47.18,0,0.8889,62.2,428,4,2,3.5,30,Watch,566.16
+ACC-30348,ClientCorp 30348,2024-09-19,Starter,FinTech,Inbound Content,United States,4,113.65,1,2026-11,46.49,40.12,0,0.8152,40.7,318,4,2,3.25,30,Watch,557.88
+ACC-31030,ClientCorp 31030,2025-04-12,Starter,E-Commerce,Partner Referral,United States,3,121.65,1,2026-11,44.72,56.14,0,0.6667,27.1,166,8,3,3.75,30,Watch,536.64
+ACC-31659,ClientCorp 31659,2024-10-30,Starter,EdTech,Inbound Content,India,5,151.35,1,2026-11,39.09,51.39,0,0.6174,41.9,302,6,2,4.0,30,Watch,469.08
+ACC-31190,ClientCorp 31190,2025-01-23,Starter,FinTech,Outbound Sales,Canada,4,193.4,1,2026-11,38.05,38.05,0,0.6413,40.2,245,10,3,4.1,30,Watch,456.6
+ACC-31874,ClientCorp 31874,2025-01-14,Starter,Logistics,Product-Led,Australia,2,133.23,1,2026-11,37.95,37.95,0,0.6739,17.4,124,3,2,3.33,30,Watch,455.4
+ACC-30816,ClientCorp 30816,2024-11-30,Starter,E-Commerce,Paid Search,United States,3,202.79,1,2026-11,35.53,31.72,0,0.7971,31.8,261,3,2,4.33,30,Watch,426.36
+ACC-30212,ClientCorp 30212,2024-10-08,Starter,HealthTech,Product-Led,Australia,4,134.79,1,2026-11,29.0,29.0,0,0.6196,33.2,303,7,3,4.29,30,Watch,348.0
+ACC-30342,ClientCorp 30342,2025-08-16,Starter,Logistics,Product-Led,United Kingdom,2,105.69,1,2026-11,29.0,29.0,0,0.5625,15.1,66,3,2,4.0,30,Watch,348.0
+ACC-30399,ClientCorp 30399,2025-07-07,Starter,HealthTech,Inbound Content,United States,4,119.08,1,2026-11,29.0,29.0,0,0.6324,37.6,193,13,2,4.31,30,Watch,348.0
+ACC-32131,ClientCorp 32131,2024-11-29,Starter,EdTech,Product-Led,United States,2,141.28,1,2026-11,29.0,29.0,0,0.5,12.9,110,5,2,4.0,30,Watch,348.0
+ACC-32057,ClientCorp 32057,2025-08-02,Enterprise,Logistics,Inbound Content,India,48,1607.75,1,2026-11,2674.38,2674.38,0,0.8529,610.1,3264,7,1,4.33,15,Watch,32092.56
+ACC-31105,ClientCorp 31105,2025-06-16,Enterprise,HealthTech,Inbound Content,Germany,27,1544.48,1,2026-11,2308.81,1800.99,0,0.716,276.6,1581,7,1,4.29,15,Watch,27705.72
+ACC-31492,ClientCorp 31492,2025-09-25,Enterprise,Logistics,Inbound Content,India,53,2033.74,1,2026-11,2002.67,2002.67,0,0.6629,479.9,2305,4,1,4.0,15,Watch,24032.04
+ACC-31701,ClientCorp 31701,2024-11-13,Enterprise,EdTech,Product-Led,United Kingdom,28,1844.58,1,2026-11,1960.48,1960.48,0,0.9394,387.7,2950,6,1,4.17,15,Watch,23525.76
+ACC-30155,ClientCorp 30155,2025-10-19,Enterprise,Logistics,Paid Search,United States,50,3163.16,1,2026-11,1837.09,1837.09,0,0.6986,526.9,2352,10,1,4.0,15,Watch,22045.08
+ACC-30782,ClientCorp 30782,2025-12-04,Enterprise,EdTech,Inbound Content,Germany,58,2064.16,1,2026-11,1674.65,1674.65,0,0.9282,718.3,3775,3,1,3.0,15,Watch,20095.8
+ACC-31899,ClientCorp 31899,2025-09-04,Enterprise,Logistics,Product-Led,India,55,2075.13,1,2026-11,1575.12,1575.12,0,0.7649,599.1,2865,6,1,4.17,15,Watch,18901.44
+ACC-31058,ClientCorp 31058,2024-09-30,Enterprise,E-Commerce,Paid Search,United States,39,2408.09,1,2026-11,1549.18,1549.18,0,0.6789,374.1,2894,6,1,4.33,15,Watch,18590.16
+ACC-30204,ClientCorp 30204,2025-07-22,Enterprise,FinTech,Product-Led,United States,43,1543.72,1,2026-11,1500.78,1500.78,0,0.6772,388.9,2466,7,1,4.14,15,Watch,18009.36
+ACC-30803,ClientCorp 30803,2025-08-17,Enterprise,E-Commerce,Inbound Content,India,33,1712.76,1,2026-11,1465.97,1465.97,0,0.8542,388.4,2173,2,1,4.0,15,Watch,17591.64
+ACC-30700,ClientCorp 30700,2025-01-28,Enterprise,Logistics,Inbound Content,United States,56,2060.66,1,2026-11,1455.37,1455.37,0,0.8439,646.9,5925,6,1,4.17,15,Watch,17464.44
+ACC-30131,ClientCorp 30131,2026-05-05,Enterprise,HealthTech,Outbound Sales,United States,61,2837.29,1,2026-11,1438.87,1438.87,0,0.7775,663.7,1340,2,1,3.0,15,Watch,17266.44
+ACC-30494,ClientCorp 30494,2026-01-24,Enterprise,HealthTech,Paid Search,India,32,2509.33,1,2026-11,1422.4,1112.43,0,0.8778,376.2,1519,2,1,3.5,15,Watch,17068.8
+ACC-30439,ClientCorp 30439,2025-02-27,Enterprise,EdTech,Paid Search,United Kingdom,20,3348.4,1,2026-11,1391.67,1391.67,0,0.8864,239.6,1917,5,1,4.4,15,Watch,16700.04
+ACC-30932,ClientCorp 30932,2025-10-04,Enterprise,FinTech,Paid Search,United States,39,3005.78,1,2026-11,1389.29,1157.41,0,0.8901,454.1,2062,5,1,4.0,15,Watch,16671.48
+ACC-30975,ClientCorp 30975,2026-08-13,Enterprise,FinTech,Inbound Content,Canada,57,1980.79,1,2026-11,1372.98,1141.0,0,0.6886,510.3,661,2,1,3.5,15,Watch,16475.76
+ACC-30008,ClientCorp 30008,2025-10-13,Enterprise,E-Commerce,Partner Referral,United States,63,2230.58,1,2026-11,1333.08,1333.08,0,0.915,794.1,3417,1,1,4.0,15,Watch,15996.96
+ACC-30087,ClientCorp 30087,2025-12-10,Enterprise,E-Commerce,Partner Referral,United Kingdom,63,1954.99,1,2026-11,1323.02,1177.0,0,0.7791,683.1,2743,5,1,4.2,15,Watch,15876.24
+ACC-31063,ClientCorp 31063,2026-05-21,Enterprise,FinTech,Paid Search,Australia,48,2655.96,1,2026-11,1277.02,1277.02,0,0.5833,486.7,595,2,1,4.0,15,Watch,15324.24
+ACC-31765,ClientCorp 31765,2025-06-09,Enterprise,EdTech,Partner Referral,Canada,34,2012.27,1,2026-11,1272.02,1272.02,0,0.768,366.3,2606,5,1,4.2,15,Watch,15264.24
+ACC-31416,ClientCorp 31416,2026-06-06,Enterprise,HealthTech,Paid Search,United States,52,2824.86,1,2026-11,1258.22,1111.0,0,0.8205,639.3,1152,1,1,3.0,15,Watch,15098.64
+ACC-30588,ClientCorp 30588,2025-02-26,Enterprise,E-Commerce,Paid Search,United States,41,2949.25,1,2026-11,1257.2,1257.2,0,0.816,458.5,3379,9,1,4.22,15,Watch,15086.4
+ACC-31935,ClientCorp 31935,2026-02-01,Enterprise,E-Commerce,Outbound Sales,Canada,32,2669.64,1,2026-11,1254.85,1254.85,0,0.9282,436.8,1092,4,1,4.0,15,Watch,15058.2
+ACC-31000,ClientCorp 31000,2025-08-11,Enterprise,FinTech,Partner Referral,Germany,22,1680.5,1,2026-11,1234.61,1234.61,0,0.7727,235.3,1204,4,1,4.25,15,Watch,14815.32
+ACC-31585,ClientCorp 31585,2025-04-04,Enterprise,EdTech,Inbound Content,India,58,1755.54,1,2026-11,1229.99,1229.99,0,0.6164,578.1,3196,6,1,4.17,15,Watch,14759.88
+ACC-30334,ClientCorp 30334,2025-04-12,Enterprise,FinTech,Product-Led,Canada,43,1823.38,1,2026-11,1161.62,1161.62,0,0.7232,450.4,2902,10,1,4.4,15,Watch,13939.44
+ACC-30127,ClientCorp 30127,2025-01-03,Enterprise,E-Commerce,Inbound Content,United States,63,1861.48,1,2026-11,1159.27,1159.27,0,0.8337,766.7,6349,5,1,4.2,15,Watch,13911.24
+ACC-32050,ClientCorp 32050,2026-05-17,Enterprise,Logistics,Outbound Sales,United Kingdom,60,3862.6,1,2026-11,1159.0,1159.0,0,0.6119,604.3,1272,2,1,3.5,15,Watch,13908.0
+ACC-31435,ClientCorp 31435,2026-05-26,Enterprise,Logistics,Inbound Content,United States,33,1796.52,1,2026-11,1155.57,1155.57,0,0.6494,264.6,735,1,1,2.0,15,Watch,13866.84
+ACC-31760,ClientCorp 31760,2026-09-10,Enterprise,FinTech,Outbound Sales,United States,59,3374.92,1,2026-11,1153.0,1153.0,0,0.6215,581.3,471,2,1,5.0,15,Watch,13836.0
+ACC-32007,ClientCorp 32007,2026-01-22,Enterprise,HealthTech,Partner Referral,India,59,1551.47,1,2026-11,1137.21,1137.21,0,0.8259,544.6,2479,4,1,4.0,15,Watch,13646.52
+ACC-31699,ClientCorp 31699,2026-03-31,Enterprise,HealthTech,Inbound Content,India,49,2065.78,1,2026-11,1093.0,1093.0,0,0.5556,408.3,1282,1,1,2.0,15,Watch,13116.0
+ACC-31828,ClientCorp 31828,2025-06-12,Enterprise,E-Commerce,Outbound Sales,United Kingdom,51,3243.91,1,2026-11,1065.6,1065.6,0,0.7418,470.3,3057,4,1,3.75,15,Watch,12787.2
+ACC-30198,ClientCorp 30198,2025-01-16,Enterprise,FinTech,Outbound Sales,United States,31,3725.04,1,2026-11,1028.33,1028.33,0,0.7391,326.4,2839,9,1,4.22,15,Watch,12339.96
+ACC-32115,ClientCorp 32115,2024-12-22,Enterprise,FinTech,Outbound Sales,India,26,3184.0,1,2026-11,1026.2,1026.2,0,0.7542,273.0,2076,3,1,4.0,15,Watch,12314.4
+ACC-30859,ClientCorp 30859,2024-10-03,Enterprise,EdTech,Paid Search,United States,51,3372.91,1,2026-11,1012.06,854.9,0,0.7374,538.4,3449,11,1,3.91,15,Watch,12144.72
+ACC-31926,ClientCorp 31926,2025-08-12,Enterprise,EdTech,Partner Referral,Canada,62,2098.49,1,2026-11,1004.78,1004.78,0,0.6351,534.9,3307,4,1,4.5,15,Watch,12057.36
+ACC-30789,ClientCorp 30789,2025-12-11,Enterprise,Logistics,Outbound Sales,United States,25,3481.11,1,2026-11,997.39,997.39,0,0.7667,259.8,1121,4,1,4.5,15,Watch,11968.68
+ACC-32042,ClientCorp 32042,2026-07-23,Enterprise,E-Commerce,Inbound Content,Germany,33,1934.54,1,2026-11,997.0,997.0,0,0.7576,304.4,510,2,1,4.5,15,Watch,11964.0
+ACC-31040,ClientCorp 31040,2025-10-20,Enterprise,E-Commerce,Inbound Content,United States,45,1627.56,1,2026-11,991.92,991.92,0,0.7921,501.4,2339,2,1,4.5,15,Watch,11903.04
+ACC-31036,ClientCorp 31036,2026-05-10,Enterprise,E-Commerce,Outbound Sales,United Kingdom,55,3718.47,1,2026-11,963.82,963.82,0,0.7896,576.1,1264,5,1,4.0,15,Watch,11565.84
+ACC-32128,ClientCorp 32128,2026-04-03,Enterprise,EdTech,Inbound Content,Canada,25,2281.9,1,2026-11,949.0,949.0,0,0.62,261.0,457,4,1,4.0,15,Watch,11388.0
+ACC-30188,ClientCorp 30188,2026-07-30,Enterprise,E-Commerce,Product-Led,United States,23,1834.18,1,2026-11,937.0,937.0,0,0.6783,164.8,466,2,1,4.0,15,Watch,11244.0
+ACC-30283,ClientCorp 30283,2025-06-25,Enterprise,E-Commerce,Product-Led,United States,59,1932.98,1,2026-11,933.6,933.6,0,0.7674,652.4,3909,2,1,3.5,15,Watch,11203.2
+ACC-30318,ClientCorp 30318,2026-04-27,Enterprise,E-Commerce,Outbound Sales,India,61,3735.36,1,2026-11,924.13,924.13,0,0.625,478.9,1503,4,1,4.0,15,Watch,11089.56
+ACC-30796,ClientCorp 30796,2026-02-28,Enterprise,E-Commerce,Partner Referral,United States,52,2213.25,1,2026-11,878.53,1137.47,0,0.6904,517.2,1268,5,1,4.2,15,Watch,10542.36
+ACC-30278,ClientCorp 30278,2025-09-26,Enterprise,HealthTech,Paid Search,Australia,33,3268.27,1,2026-11,856.36,856.36,0,0.7818,329.2,1810,6,1,4.25,15,Watch,10276.32
+ACC-31111,ClientCorp 31111,2026-05-21,Enterprise,FinTech,Outbound Sales,United Kingdom,45,2783.07,1,2026-11,850.41,850.41,0,0.7524,470.3,1305,5,1,4.5,15,Watch,10204.92
+ACC-30671,ClientCorp 30671,2025-11-26,Enterprise,E-Commerce,Product-Led,Germany,22,1540.36,1,2026-11,814.83,814.83,0,0.8811,318.5,929,2,1,4.0,15,Watch,9777.96
+ACC-31579,ClientCorp 31579,2026-01-11,Enterprise,EdTech,Inbound Content,United States,41,1624.98,1,2026-11,804.86,804.86,0,0.6918,386.1,1285,3,1,4.33,15,Watch,9658.32
+ACC-30636,ClientCorp 30636,2026-06-12,Enterprise,HealthTech,Product-Led,India,28,2120.61,1,2026-11,787.19,787.19,0,0.6548,227.0,509,3,1,4.33,15,Watch,9446.28
+ACC-30414,ClientCorp 30414,2026-02-14,Enterprise,EdTech,Product-Led,United States,52,2105.5,1,2026-11,759.17,759.17,0,0.7115,539.8,1498,2,1,4.0,15,Watch,9110.04
+ACC-30713,ClientCorp 30713,2025-08-19,Enterprise,FinTech,Product-Led,Australia,31,1658.68,1,2026-11,755.19,985.0,0,0.5988,260.8,1553,2,1,3.5,15,Watch,9062.28
+ACC-31091,ClientCorp 31091,2026-02-09,Enterprise,EdTech,Partner Referral,Germany,25,2281.15,1,2026-11,682.36,682.36,0,0.544,192.0,560,2,1,3.5,15,Watch,8188.32
+ACC-32000,ClientCorp 32000,2025-07-24,Enterprise,Logistics,Paid Search,United States,64,2590.49,1,2026-11,669.4,788.57,0,0.6434,512.8,3416,1,1,4.0,15,Watch,8032.8
+ACC-30305,ClientCorp 30305,2024-11-17,Enterprise,EdTech,Paid Search,United Kingdom,54,2414.37,1,2026-11,666.22,666.22,0,0.6385,487.3,3254,5,1,4.4,15,Watch,7994.64
+ACC-31285,ClientCorp 31285,2025-06-12,Enterprise,FinTech,Inbound Content,Australia,51,1839.53,1,2026-11,661.18,812.15,0,0.5773,506.2,2476,8,1,4.13,15,Watch,7934.16
+ACC-32117,ClientCorp 32117,2025-09-12,Enterprise,HealthTech,Outbound Sales,United States,39,3454.65,1,2026-11,633.8,633.8,0,0.6684,397.2,1886,3,1,3.67,15,Watch,7605.6
+ACC-31350,ClientCorp 31350,2024-11-21,Growth,E-Commerce,Partner Referral,United States,11,421.14,1,2026-11,611.24,481.17,0,0.8024,130.6,1066,1,1,5.0,15,Watch,7334.88
+ACC-31554,ClientCorp 31554,2025-07-13,Enterprise,EdTech,Product-Led,Germany,43,2013.13,1,2026-11,586.9,586.9,0,0.5841,380.5,1878,4,1,4.25,15,Watch,7042.8
+ACC-30024,ClientCorp 30024,2025-05-11,Enterprise,FinTech,Outbound Sales,United Kingdom,37,3233.22,1,2026-11,549.43,549.43,0,0.7112,380.8,2526,7,1,4.0,15,Watch,6593.16
+ACC-31507,ClientCorp 31507,2024-10-20,Enterprise,E-Commerce,Product-Led,India,29,1630.94,1,2026-11,483.92,642.83,0,0.5697,208.0,1785,4,1,3.75,15,Watch,5807.04
+ACC-31627,ClientCorp 31627,2025-03-17,Growth,HealthTech,Outbound Sales,United States,10,897.16,1,2026-11,430.82,430.82,0,0.8619,116.9,867,8,1,4.38,15,Watch,5169.84
+ACC-31640,ClientCorp 31640,2025-01-20,Growth,HealthTech,Inbound Content,India,11,493.62,1,2026-11,416.96,416.96,0,0.917,137.0,1019,6,1,3.83,15,Watch,5003.52
+ACC-31621,ClientCorp 31621,2024-10-24,Growth,EdTech,Product-Led,Canada,16,448.25,1,2026-11,376.1,376.1,0,0.8179,186.7,1529,7,1,4.29,15,Watch,4513.2
+ACC-32143,ClientCorp 32143,2024-11-16,Growth,E-Commerce,Outbound Sales,India,13,911.36,1,2026-11,352.71,352.71,0,0.8462,143.7,1311,4,1,4.25,15,Watch,4232.52
+ACC-30737,ClientCorp 30737,2024-10-21,Growth,EdTech,Product-Led,United States,8,508.34,1,2026-11,337.91,337.91,0,0.6739,67.0,626,9,1,4.44,15,Watch,4054.92
+ACC-31198,ClientCorp 31198,2025-12-07,Growth,HealthTech,Paid Search,India,19,784.12,1,2026-11,324.03,324.03,0,0.7105,161.3,811,3,1,4.33,15,Watch,3888.36
+ACC-31965,ClientCorp 31965,2024-12-06,Growth,FinTech,Paid Search,Canada,16,715.87,1,2026-11,320.29,320.29,0,0.6549,145.5,1124,4,1,4.0,15,Watch,3843.48
+ACC-31622,ClientCorp 31622,2025-12-02,Growth,Logistics,Outbound Sales,India,15,761.01,1,2026-11,314.65,314.65,0,0.6,134.2,569,5,1,4.4,15,Watch,3775.8
+ACC-32171,ClientCorp 32171,2026-01-24,Growth,EdTech,Inbound Content,United States,19,486.07,1,2026-11,313.48,313.48,0,0.6172,146.2,571,2,1,4.0,15,Watch,3761.76
+ACC-31295,ClientCorp 31295,2024-12-20,Growth,FinTech,Inbound Content,United Kingdom,13,465.19,1,2026-11,303.92,303.92,0,0.7692,145.4,1096,2,1,3.5,15,Watch,3647.04
+ACC-31485,ClientCorp 31485,2025-09-30,Growth,EdTech,Outbound Sales,United States,16,899.76,1,2026-11,302.24,247.0,0,0.7792,156.3,756,3,1,4.0,15,Watch,3626.88
+ACC-30360,ClientCorp 30360,2026-04-22,Growth,HealthTech,Product-Led,United Kingdom,11,452.61,1,2026-11,301.39,301.39,0,0.5909,74.6,204,3,1,4.33,15,Watch,3616.68
+ACC-31947,ClientCorp 31947,2025-12-27,Growth,HealthTech,Paid Search,United States,16,805.31,1,2026-11,299.79,299.79,0,0.6458,128.3,538,5,1,3.8,15,Watch,3597.48
+ACC-31913,ClientCorp 31913,2025-08-09,Growth,E-Commerce,Partner Referral,United States,16,398.94,1,2026-11,297.22,297.22,0,0.7383,173.4,856,4,1,4.25,15,Watch,3566.64
+ACC-30637,ClientCorp 30637,2026-08-09,Growth,HealthTech,Inbound Content,United States,17,454.97,1,2026-11,293.81,250.0,0,0.7647,224.8,153,1,1,4.0,15,Watch,3525.72
+ACC-30363,ClientCorp 30363,2025-05-18,Growth,Logistics,Partner Referral,United Kingdom,16,474.22,1,2026-11,293.77,293.77,0,0.8651,190.5,1153,5,1,4.2,15,Watch,3525.24
+ACC-31498,ClientCorp 31498,2025-11-02,Growth,Logistics,Paid Search,United States,9,826.88,1,2026-11,290.67,290.67,0,0.5898,74.2,354,3,1,4.33,15,Watch,3488.04
+ACC-30060,ClientCorp 30060,2026-05-03,Growth,E-Commerce,Partner Referral,Germany,9,552.75,1,2026-11,269.43,269.43,0,0.7778,93.3,214,2,1,3.5,15,Watch,3233.16
+ACC-30368,ClientCorp 30368,2025-07-11,Growth,EdTech,Paid Search,United States,7,692.55,1,2026-11,258.91,220.0,0,0.6807,64.5,373,4,1,4.25,15,Watch,3106.92
+ACC-31617,ClientCorp 31617,2024-10-28,Growth,E-Commerce,Outbound Sales,United States,10,741.8,1,2026-11,257.12,257.12,0,0.813,116.9,819,8,1,4.13,15,Watch,3085.44
+ACC-30519,ClientCorp 30519,2026-04-15,Growth,EdTech,Outbound Sales,United States,19,836.88,1,2026-11,256.0,256.0,0,0.5921,110.3,406,3,1,3.67,15,Watch,3072.0
+ACC-30882,ClientCorp 30882,2026-07-02,Growth,E-Commerce,Inbound Content,United Kingdom,19,454.23,1,2026-11,256.0,256.0,0,0.7789,188.8,334,4,1,4.33,15,Watch,3072.0
+ACC-30838,ClientCorp 30838,2026-01-18,Growth,Logistics,Product-Led,United Kingdom,14,450.73,1,2026-11,255.12,255.12,0,0.7208,161.1,548,4,1,4.25,15,Watch,3061.44
+ACC-31327,ClientCorp 31327,2025-03-18,Growth,FinTech,Product-Led,United States,14,588.21,1,2026-11,254.27,254.27,0,0.7517,140.6,1205,5,1,4.4,15,Watch,3051.24
+ACC-30269,ClientCorp 30269,2025-11-29,Growth,Logistics,Product-Led,United States,17,493.73,1,2026-11,250.0,250.0,0,0.7828,174.8,805,1,1,2.0,15,Watch,3000.0
+ACC-30315,ClientCorp 30315,2026-03-15,Growth,FinTech,Inbound Content,United Kingdom,17,399.65,1,2026-11,250.0,250.0,0,0.6536,143.7,505,3,1,4.33,15,Watch,3000.0
+ACC-30500,ClientCorp 30500,2026-09-05,Growth,Logistics,Paid Search,India,17,845.89,1,2026-11,250.0,250.0,0,0.7255,184.0,168,2,1,3.5,15,Watch,3000.0
+ACC-30527,ClientCorp 30527,2026-07-22,Growth,EdTech,Outbound Sales,United Kingdom,17,990.3,1,2026-11,250.0,250.0,0,0.8,155.2,173,1,1,3.0,15,Watch,3000.0
+ACC-30664,ClientCorp 30664,2026-02-12,Growth,FinTech,Outbound Sales,Germany,17,788.93,1,2026-11,250.0,250.0,0,0.7765,175.0,651,1,1,4.0,15,Watch,3000.0
+ACC-31720,ClientCorp 31720,2025-04-07,Growth,EdTech,Partner Referral,United States,12,569.1,1,2026-11,247.29,247.29,0,0.6708,119.5,676,8,1,4.38,15,Watch,2967.48
+ACC-31562,ClientCorp 31562,2026-04-23,Growth,FinTech,Product-Led,United States,16,555.19,1,2026-11,247.0,247.0,0,0.8438,197.1,451,3,1,4.0,15,Watch,2964.0
+ACC-31179,ClientCorp 31179,2024-11-24,Growth,EdTech,Paid Search,United States,6,834.67,1,2026-11,246.26,246.26,0,0.942,82.7,549,4,1,3.5,15,Watch,2955.12
+ACC-30649,ClientCorp 30649,2026-06-21,Growth,HealthTech,Outbound Sales,United States,15,957.21,1,2026-11,244.0,244.0,0,0.6556,143.5,297,2,1,3.5,15,Watch,2928.0
+ACC-30714,ClientCorp 30714,2025-10-22,Growth,FinTech,Product-Led,India,16,532.21,1,2026-11,242.48,242.48,0,0.7009,144.1,630,2,1,3.5,15,Watch,2909.76
+ACC-30349,ClientCorp 30349,2025-04-28,Growth,FinTech,Inbound Content,United States,19,472.09,1,2026-11,241.49,241.49,0,0.8789,206.5,1561,3,1,4.0,15,Watch,2897.88
+ACC-30937,ClientCorp 30937,2024-10-25,Growth,E-Commerce,Partner Referral,United Kingdom,6,514.88,1,2026-11,241.3,316.59,0,0.7681,61.9,524,4,1,4.25,15,Watch,2895.6
+ACC-32094,ClientCorp 32094,2026-07-06,Growth,FinTech,Paid Search,Germany,14,821.84,1,2026-11,241.0,241.0,0,0.5714,98.0,199,2,1,4.0,15,Watch,2892.0
+ACC-32114,ClientCorp 32114,2025-10-12,Growth,E-Commerce,Outbound Sales,Canada,13,913.7,1,2026-11,238.0,238.0,0,0.7802,135.4,836,1,1,2.0,15,Watch,2856.0
+ACC-30930,ClientCorp 30930,2026-07-08,Growth,HealthTech,Outbound Sales,United States,12,710.07,1,2026-11,235.0,235.0,0,0.6667,149.8,226,1,1,4.0,15,Watch,2820.0
+ACC-31669,ClientCorp 31669,2026-07-02,Growth,FinTech,Inbound Content,Canada,12,456.45,1,2026-11,235.0,235.0,0,0.65,122.0,164,1,1,4.0,15,Watch,2820.0
+ACC-30397,ClientCorp 30397,2025-03-30,Growth,EdTech,Product-Led,Canada,12,416.87,1,2026-11,233.61,233.61,0,0.7341,130.5,763,6,1,4.5,15,Watch,2803.32
+ACC-31967,ClientCorp 31967,2026-08-13,Growth,E-Commerce,Product-Led,Germany,11,472.57,1,2026-11,232.0,232.0,0,0.7046,124.3,170,1,1,3.0,15,Watch,2784.0
+ACC-32091,ClientCorp 32091,2025-08-11,Growth,FinTech,Outbound Sales,United States,10,858.89,1,2026-11,229.0,229.0,0,0.85,129.1,669,2,1,4.0,15,Watch,2748.0
+ACC-30879,ClientCorp 30879,2025-06-02,Growth,FinTech,Partner Referral,United States,18,458.72,1,2026-11,226.75,258.72,0,0.7346,192.4,950,2,1,3.5,15,Watch,2721.0
+ACC-31684,ClientCorp 31684,2026-05-28,Growth,HealthTech,Partner Referral,United States,9,418.4,1,2026-11,226.0,226.0,0,0.8095,124.0,285,1,1,4.0,15,Watch,2712.0
+ACC-32046,ClientCorp 32046,2026-07-22,Growth,E-Commerce,Product-Led,Australia,8,550.91,1,2026-11,223.0,223.0,0,0.825,81.2,172,1,1,3.0,15,Watch,2676.0
+ACC-32086,ClientCorp 32086,2024-11-27,Growth,FinTech,Paid Search,United Kingdom,7,687.52,1,2026-11,220.0,220.0,0,0.6646,65.6,493,3,1,4.0,15,Watch,2640.0
+ACC-30072,ClientCorp 30072,2026-03-20,Growth,HealthTech,Paid Search,United States,6,907.52,1,2026-11,217.0,217.0,0,0.8518,66.6,203,2,1,3.5,15,Watch,2604.0
+ACC-30728,ClientCorp 30728,2026-02-06,Growth,EdTech,Product-Led,United States,6,536.71,1,2026-11,217.0,217.0,0,0.75,60.7,238,6,1,4.17,15,Watch,2604.0
+ACC-30763,ClientCorp 30763,2026-05-23,Growth,HealthTech,Outbound Sales,Canada,6,825.96,1,2026-11,217.0,217.0,0,0.7381,44.4,194,2,1,4.0,15,Watch,2604.0
+ACC-31663,ClientCorp 31663,2026-06-16,Growth,EdTech,Partner Referral,United States,14,539.99,1,2026-11,212.61,212.61,0,0.6429,115.3,175,1,1,4.0,15,Watch,2551.32
+ACC-31172,ClientCorp 31172,2025-03-29,Growth,E-Commerce,Paid Search,Germany,16,697.82,1,2026-11,212.29,212.29,0,0.6905,161.4,1079,2,1,3.5,15,Watch,2547.48
+ACC-31999,ClientCorp 31999,2026-07-13,Growth,E-Commerce,Inbound Content,United States,17,454.73,1,2026-11,209.3,250.0,0,0.9294,260.0,393,1,1,3.0,15,Watch,2511.6
+ACC-30106,ClientCorp 30106,2025-03-28,Growth,Logistics,Product-Led,United States,9,485.02,1,2026-11,204.84,204.84,0,0.6614,78.4,506,4,1,3.75,15,Watch,2458.08
+ACC-31630,ClientCorp 31630,2025-12-06,Growth,EdTech,Inbound Content,United States,17,570.69,1,2026-11,202.44,250.0,0,0.6324,133.8,595,4,1,4.0,15,Watch,2429.28
+ACC-30346,ClientCorp 30346,2025-12-28,Growth,EdTech,Paid Search,India,19,704.95,1,2026-11,200.61,200.61,0,0.7105,197.4,782,3,1,4.0,15,Watch,2407.32
+ACC-31291,ClientCorp 31291,2026-03-27,Growth,FinTech,Inbound Content,United Kingdom,10,542.6,1,2026-11,198.52,198.52,0,0.6556,88.9,259,4,1,4.33,15,Watch,2382.24
+ACC-31120,ClientCorp 31120,2026-08-22,Growth,Logistics,Partner Referral,United Kingdom,8,460.93,1,2026-11,198.34,198.34,0,0.8125,79.8,82,2,1,3.0,15,Watch,2380.08
+ACC-30738,ClientCorp 30738,2024-12-13,Growth,E-Commerce,Product-Led,United States,13,408.24,1,2026-11,195.79,195.79,0,0.6221,112.8,951,8,1,4.25,15,Watch,2349.48
+ACC-31564,ClientCorp 31564,2026-02-15,Growth,FinTech,Inbound Content,Australia,13,512.6,1,2026-11,192.94,192.94,0,0.6308,97.2,407,4,1,3.75,15,Watch,2315.28
+ACC-31356,ClientCorp 31356,2024-11-27,Growth,E-Commerce,Inbound Content,United States,18,584.21,1,2026-11,192.81,192.81,0,0.7681,193.0,1336,1,1,3.0,15,Watch,2313.72
+ACC-30344,ClientCorp 30344,2026-06-06,Growth,EdTech,Outbound Sales,United Kingdom,18,759.65,1,2026-11,192.69,243.92,0,0.5371,128.7,255,4,1,4.25,15,Watch,2312.28
+ACC-31054,ClientCorp 31054,2025-06-21,Growth,HealthTech,Paid Search,United States,6,791.19,1,2026-11,192.07,164.7,0,0.5741,50.1,303,5,1,3.8,15,Watch,2304.84
+ACC-31470,ClientCorp 31470,2026-08-13,Growth,HealthTech,Paid Search,United States,10,839.94,1,2026-11,191.56,229.0,0,0.65,117.8,141,1,1,4.0,15,Watch,2298.72
+ACC-30482,ClientCorp 30482,2026-02-03,Growth,EdTech,Product-Led,United Kingdom,18,450.93,1,2026-11,191.13,191.13,0,0.6445,176.1,706,3,1,4.67,15,Watch,2293.56
+ACC-30558,ClientCorp 30558,2025-12-27,Growth,FinTech,Inbound Content,United States,14,465.81,1,2026-11,185.97,185.97,0,0.7381,149.8,543,5,1,4.4,15,Watch,2231.64
+ACC-32165,ClientCorp 32165,2024-12-15,Growth,FinTech,Outbound Sales,United States,8,815.33,1,2026-11,181.41,181.41,0,0.6522,77.7,514,9,1,4.22,15,Watch,2176.92
+ACC-31616,ClientCorp 31616,2025-07-15,Growth,E-Commerce,Partner Referral,United States,9,494.6,1,2026-11,175.49,175.49,0,0.7451,86.1,651,2,1,3.0,15,Watch,2105.88
+ACC-30343,ClientCorp 30343,2025-02-22,Growth,FinTech,Inbound Content,United States,16,446.46,1,2026-11,174.44,174.44,0,0.6932,159.5,1182,6,1,3.67,15,Watch,2093.28
+ACC-31540,ClientCorp 31540,2024-11-09,Growth,EdTech,Outbound Sales,United States,14,952.19,1,2026-11,173.82,173.82,0,0.7609,145.3,1020,3,1,3.67,15,Watch,2085.84
+ACC-31664,ClientCorp 31664,2024-11-03,Growth,FinTech,Partner Referral,United States,8,529.72,1,2026-11,172.34,172.34,0,0.6739,79.5,582,2,1,2.0,15,Watch,2068.08
+ACC-31453,ClientCorp 31453,2025-05-27,Growth,FinTech,Paid Search,India,11,735.31,1,2026-11,171.3,133.93,0,0.6029,92.9,583,5,1,3.8,15,Watch,2055.6
+ACC-31520,ClientCorp 31520,2025-06-30,Growth,Logistics,Outbound Sales,United States,9,945.7,1,2026-11,166.55,166.55,0,0.5926,76.2,499,3,1,3.33,15,Watch,1998.6
+ACC-30953,ClientCorp 30953,2025-11-25,Growth,EdTech,Product-Led,United States,10,489.35,1,2026-11,159.32,159.32,0,0.6846,83.1,398,3,1,3.67,15,Watch,1911.84
+ACC-31476,ClientCorp 31476,2025-03-16,Starter,Logistics,Product-Led,India,5,145.44,1,2026-11,154.38,154.38,0,0.8571,53.3,429,2,1,3.5,15,Watch,1852.56
+ACC-30767,ClientCorp 30767,2025-02-05,Growth,E-Commerce,Inbound Content,United Kingdom,12,427.64,1,2026-11,145.9,145.9,0,0.8636,126.2,1002,2,1,4.0,15,Watch,1750.8
+ACC-30855,ClientCorp 30855,2025-01-07,Starter,Logistics,Outbound Sales,United States,5,251.75,1,2026-11,140.01,112.61,0,0.9217,57.5,566,3,1,3.33,15,Watch,1680.12
+ACC-31487,ClientCorp 31487,2025-08-11,Starter,HealthTech,Product-Led,United States,4,155.25,1,2026-11,137.59,116.02,0,0.7656,38.6,236,3,1,4.0,15,Watch,1651.08
+ACC-30114,ClientCorp 30114,2024-09-08,Growth,HealthTech,Partner Referral,Canada,12,522.2,1,2026-11,134.22,134.22,0,0.7391,119.4,920,6,1,4.6,15,Watch,1610.64
+ACC-31245,ClientCorp 31245,2025-08-29,Starter,EdTech,Product-Led,United Kingdom,5,110.73,1,2026-11,134.13,113.5,0,0.725,44.3,277,4,1,4.0,15,Watch,1609.56
+ACC-31771,ClientCorp 31771,2024-12-13,Growth,EdTech,Partner Referral,United States,6,494.81,1,2026-11,125.34,125.34,0,0.7391,63.6,531,10,1,4.4,15,Watch,1504.08
+ACC-31089,ClientCorp 31089,2025-03-27,Growth,Logistics,Product-Led,United States,6,545.67,1,2026-11,121.58,121.58,0,0.6587,51.2,377,6,1,4.33,15,Watch,1458.96
+ACC-30179,ClientCorp 30179,2025-10-24,Starter,HealthTech,Partner Referral,United Kingdom,3,150.77,1,2026-11,120.99,120.99,0,0.7143,27.3,128,3,1,3.67,15,Watch,1451.88
+ACC-30309,ClientCorp 30309,2025-02-01,Starter,EdTech,Inbound Content,Canada,4,144.04,1,2026-11,120.99,120.99,0,0.8068,45.9,371,6,1,4.17,15,Watch,1451.88
+ACC-31998,ClientCorp 31998,2025-12-09,Starter,Logistics,Product-Led,Canada,5,148.85,1,2026-11,119.84,119.84,0,0.85,52.0,233,1,1,2.0,15,Watch,1438.08
+ACC-31211,ClientCorp 31211,2025-04-05,Growth,EdTech,Partner Referral,United States,7,550.95,1,2026-11,119.14,119.14,0,0.7,66.8,478,5,1,3.8,15,Watch,1429.68
+ACC-30303,ClientCorp 30303,2025-09-17,Starter,EdTech,Paid Search,Canada,4,197.57,1,2026-11,114.59,98.91,0,0.85,53.8,264,3,1,4.0,15,Watch,1375.08
+ACC-30058,ClientCorp 30058,2025-01-15,Starter,FinTech,Outbound Sales,United States,3,219.02,1,2026-11,107.9,107.9,0,0.9565,39.6,374,4,1,4.25,15,Watch,1294.8
+ACC-30083,ClientCorp 30083,2025-08-01,Starter,E-Commerce,Outbound Sales,Australia,5,269.82,1,2026-11,93.77,73.5,0,0.625,45.4,243,2,1,3.5,15,Watch,1125.24
+ACC-31615,ClientCorp 31615,2025-02-23,Starter,EdTech,Outbound Sales,United States,5,245.93,1,2026-11,92.81,82.81,0,0.8273,57.8,371,5,1,4.0,15,Watch,1113.72
+ACC-31677,ClientCorp 31677,2025-01-25,Starter,FinTech,Outbound Sales,United States,5,186.45,1,2026-11,91.44,91.44,0,0.7391,58.8,396,6,1,4.0,15,Watch,1097.28
+ACC-30842,ClientCorp 30842,2025-06-09,Starter,Logistics,Outbound Sales,United States,3,222.85,1,2026-11,91.41,91.41,0,0.7593,31.2,175,9,1,4.0,15,Watch,1096.92
+ACC-31633,ClientCorp 31633,2026-04-18,Starter,HealthTech,Partner Referral,United Kingdom,5,118.12,1,2026-11,90.05,90.05,0,0.9,62.9,127,5,1,4.2,15,Watch,1080.6
+ACC-30984,ClientCorp 30984,2025-02-10,Starter,E-Commerce,Inbound Content,Canada,4,122.62,1,2026-11,89.93,89.93,0,0.7386,43.3,316,5,1,3.8,15,Watch,1079.16
+ACC-30557,ClientCorp 30557,2024-09-07,Starter,Logistics,Product-Led,United Kingdom,5,113.76,1,2026-11,89.54,74.9,0,0.8522,52.5,446,5,1,4.2,15,Watch,1074.48
+ACC-30400,ClientCorp 30400,2026-01-06,Starter,Logistics,Inbound Content,United Kingdom,4,131.23,1,2026-11,88.34,88.34,0,0.7045,41.5,152,4,1,4.0,15,Watch,1060.08
+ACC-32058,ClientCorp 32058,2025-04-30,Starter,FinTech,Partner Referral,United States,5,128.74,1,2026-11,81.59,81.59,0,0.71,45.4,316,4,1,4.0,15,Watch,979.08
+ACC-31450,ClientCorp 31450,2024-09-30,Starter,FinTech,Paid Search,United States,2,194.79,1,2026-11,79.46,79.46,0,0.6522,19.1,131,6,1,4.6,15,Watch,953.52
+ACC-30447,ClientCorp 30447,2026-05-26,Starter,HealthTech,Product-Led,United States,5,111.84,1,2026-11,79.26,79.26,0,0.8286,48.1,153,2,1,3.5,15,Watch,951.12
+ACC-31095,ClientCorp 31095,2025-03-27,Starter,E-Commerce,Product-Led,Canada,4,147.93,1,2026-11,78.7,78.7,0,0.6548,33.1,265,2,1,4.0,15,Watch,944.4
+ACC-31157,ClientCorp 31157,2025-07-18,Starter,E-Commerce,Paid Search,United States,5,229.73,1,2026-11,78.7,78.7,0,0.7176,43.9,336,3,1,4.67,15,Watch,944.4
+ACC-31055,ClientCorp 31055,2025-07-08,Starter,E-Commerce,Product-Led,United Kingdom,4,151.38,1,2026-11,76.28,61.0,0,0.8971,51.4,234,4,1,4.0,15,Watch,915.36
+ACC-30561,ClientCorp 30561,2025-05-26,Starter,FinTech,Outbound Sales,Australia,5,213.63,1,2026-11,75.4,75.4,0,0.8632,66.0,449,2,1,3.5,15,Watch,904.8
+ACC-30990,ClientCorp 30990,2025-05-13,Starter,FinTech,Product-Led,United States,2,138.83,1,2026-11,74.47,74.47,0,0.7368,21.6,117,2,1,3.5,15,Watch,893.64
+ACC-30935,ClientCorp 30935,2024-11-08,Starter,HealthTech,Paid Search,United States,3,211.15,1,2026-11,74.05,86.73,0,0.6957,27.8,242,2,1,4.0,15,Watch,888.6
+ACC-32129,ClientCorp 32129,2025-01-26,Starter,EdTech,Outbound Sales,India,5,196.35,1,2026-11,74.0,74.0,0,0.8609,66.6,490,7,1,4.14,15,Watch,888.0
+ACC-30313,ClientCorp 30313,2026-02-10,Starter,EdTech,Product-Led,United Kingdom,2,148.62,1,2026-10,73.45,64.93,0,0.9,25.2,100,5,1,4.4,15,Watch,881.4
+ACC-32176,ClientCorp 32176,2025-04-28,Starter,EdTech,Inbound Content,United States,4,127.68,1,2026-11,72.7,72.7,0,0.7125,38.1,291,7,1,4.29,15,Watch,872.4
+ACC-30177,ClientCorp 30177,2026-04-02,Starter,EdTech,Partner Referral,United States,5,107.76,1,2026-11,71.92,71.92,0,0.7,59.8,126,1,1,3.0,15,Watch,863.04
+ACC-31294,ClientCorp 31294,2025-03-31,Starter,FinTech,Product-Led,United Kingdom,3,128.61,1,2026-11,71.83,71.83,0,0.9048,37.6,226,4,1,4.0,15,Watch,861.96
+ACC-30434,ClientCorp 30434,2024-09-20,Starter,FinTech,Paid Search,United States,4,226.43,1,2026-11,70.87,70.87,0,0.8261,49.3,313,6,1,4.17,15,Watch,850.44
+ACC-30813,ClientCorp 30813,2024-12-10,Starter,Logistics,Product-Led,United States,3,155.46,1,2026-11,70.86,70.86,0,0.9131,38.2,290,2,1,4.5,15,Watch,850.32
+ACC-31132,ClientCorp 31132,2026-08-04,Starter,FinTech,Product-Led,United States,3,123.97,1,2026-11,70.56,58.0,0,0.8334,33.0,60,1,1,3.0,15,Watch,846.72
+ACC-30817,ClientCorp 30817,2026-03-29,Starter,Logistics,Partner Referral,United States,3,108.17,1,2026-11,70.23,70.23,0,0.7037,26.0,73,3,1,4.0,15,Watch,842.76
+ACC-31700,ClientCorp 31700,2025-11-24,Starter,EdTech,Partner Referral,United States,2,127.6,1,2026-11,70.02,58.22,0,0.6538,17.2,72,6,1,4.5,15,Watch,840.24
+ACC-30846,ClientCorp 30846,2026-01-31,Starter,FinTech,Outbound Sales,United Kingdom,3,202.27,1,2026-11,69.82,83.78,0,0.7879,32.6,122,3,1,4.0,15,Watch,837.84
+ACC-30710,ClientCorp 30710,2026-06-01,Starter,E-Commerce,Outbound Sales,United States,3,206.11,1,2026-11,69.44,69.44,0,0.7223,28.3,56,4,1,3.5,15,Watch,833.28
+ACC-31403,ClientCorp 31403,2025-08-27,Starter,FinTech,Outbound Sales,United States,2,208.55,1,2026-11,69.24,69.24,0,0.9688,25.3,115,2,1,4.0,15,Watch,830.88
+ACC-30502,ClientCorp 30502,2025-08-30,Starter,Logistics,Outbound Sales,Germany,3,211.34,1,2026-11,68.9,68.9,0,0.7292,30.1,175,5,1,4.2,15,Watch,826.8
+ACC-30385,ClientCorp 30385,2025-03-23,Starter,E-Commerce,Outbound Sales,United Kingdom,4,189.31,1,2026-11,68.59,68.59,0,0.6667,33.5,251,3,1,3.67,15,Watch,823.08
+ACC-32097,ClientCorp 32097,2025-03-08,Starter,EdTech,Outbound Sales,United Kingdom,4,223.33,1,2026-11,67.74,67.74,0,0.7857,45.4,286,3,1,4.0,15,Watch,812.88
+ACC-31776,ClientCorp 31776,2025-01-13,Starter,EdTech,Outbound Sales,United States,3,260.33,1,2026-11,67.34,67.34,0,0.942,41.2,291,4,1,4.0,15,Watch,808.08
+ACC-30598,ClientCorp 30598,2025-10-13,Starter,HealthTech,Product-Led,Canada,5,111.3,1,2026-11,67.15,67.15,0,0.6857,49.4,257,3,1,4.33,15,Watch,805.8
+ACC-30725,ClientCorp 30725,2025-08-29,Starter,E-Commerce,Partner Referral,Germany,3,134.35,1,2026-11,66.95,66.95,0,0.8125,33.7,209,2,1,3.5,15,Watch,803.4
+ACC-31510,ClientCorp 31510,2026-02-24,Starter,HealthTech,Inbound Content,United States,2,147.94,1,2026-11,66.65,66.65,0,0.6,19.3,58,2,1,4.5,15,Watch,799.8
+ACC-31777,ClientCorp 31777,2024-12-17,Starter,E-Commerce,Outbound Sales,United States,2,195.83,1,2026-11,66.59,66.59,0,0.913,27.3,189,5,1,4.5,15,Watch,799.08
+ACC-31204,ClientCorp 31204,2026-03-09,Starter,EdTech,Product-Led,Germany,3,147.46,1,2026-11,66.45,66.45,0,0.8519,31.2,85,1,1,3.0,15,Watch,797.4
+ACC-30191,ClientCorp 30191,2025-04-11,Starter,Logistics,Outbound Sales,United States,2,262.64,1,2026-11,64.43,64.43,0,0.975,23.9,155,4,1,4.25,15,Watch,773.16
+ACC-31834,ClientCorp 31834,2026-07-15,Starter,EdTech,Partner Referral,United States,2,126.93,1,2026-11,64.37,64.37,0,1.0,25.4,38,1,1,3.0,15,Watch,772.44
+ACC-30479,ClientCorp 30479,2026-08-17,Starter,Logistics,Partner Referral,United States,5,116.85,1,2026-11,64.0,64.0,0,0.85,71.5,35,2,1,3.5,15,Watch,768.0
+ACC-31117,ClientCorp 31117,2026-08-27,Starter,HealthTech,Inbound Content,Australia,5,154.32,1,2026-11,64.0,64.0,0,0.7,44.5,82,2,1,4.0,15,Watch,768.0
+ACC-31497,ClientCorp 31497,2025-11-21,Starter,HealthTech,Product-Led,United States,5,106.68,1,2026-11,64.0,64.0,0,0.7846,53.7,255,2,1,4.0,15,Watch,768.0
+ACC-31610,ClientCorp 31610,2026-07-11,Starter,EdTech,Partner Referral,India,5,119.8,1,2026-11,64.0,64.0,0,0.84,60.4,104,1,1,4.0,15,Watch,768.0
+ACC-31381,ClientCorp 31381,2025-12-24,Starter,HealthTech,Product-Led,United States,4,129.45,1,2026-11,63.51,63.51,0,0.9167,48.5,233,2,1,4.0,15,Watch,762.12
+ACC-30666,ClientCorp 30666,2025-03-27,Starter,FinTech,Paid Search,United States,2,212.63,1,2026-11,63.06,63.06,0,0.7857,19.4,141,2,1,4.0,15,Watch,756.72
+ACC-31990,ClientCorp 31990,2026-01-06,Starter,E-Commerce,Product-Led,United States,4,118.61,1,2026-11,63.05,63.05,0,0.5909,29.9,113,2,1,3.5,15,Watch,756.6
+ACC-31921,ClientCorp 31921,2025-01-19,Starter,EdTech,Inbound Content,Canada,4,118.07,1,2026-11,62.91,62.91,0,0.6413,34.8,227,2,1,3.5,15,Watch,754.92
+ACC-30514,ClientCorp 30514,2026-04-12,Starter,FinTech,Product-Led,United States,2,124.69,1,2026-11,62.84,62.84,0,1.0,31.8,62,3,1,4.33,15,Watch,754.08
+ACC-30158,ClientCorp 30158,2025-11-07,Starter,Logistics,Product-Led,United States,4,148.43,1,2026-11,62.1,62.1,0,0.7115,45.9,146,6,1,4.17,15,Watch,745.2
+ACC-32116,ClientCorp 32116,2026-05-01,Starter,EdTech,Outbound Sales,United States,5,207.52,1,2026-11,61.21,54.17,0,0.8286,57.7,126,1,1,3.0,15,Watch,734.52
+ACC-30451,ClientCorp 30451,2026-04-26,Starter,E-Commerce,Inbound Content,Canada,4,123.32,1,2026-11,61.0,61.0,0,0.7813,41.4,85,2,1,3.5,15,Watch,732.0
+ACC-31539,ClientCorp 31539,2026-05-08,Starter,Logistics,Product-Led,United States,4,128.69,1,2026-11,61.0,61.0,0,0.7143,40.6,110,2,1,4.0,15,Watch,732.0
+ACC-31553,ClientCorp 31553,2025-07-18,Starter,HealthTech,Paid Search,United States,4,178.0,1,2026-11,61.0,61.0,0,0.7353,34.8,201,4,1,4.25,15,Watch,732.0
+ACC-31567,ClientCorp 31567,2024-09-01,Starter,HealthTech,Product-Led,United States,5,135.75,1,2026-11,60.08,60.08,0,0.8348,57.6,387,6,1,4.33,15,Watch,720.96
+ACC-30897,ClientCorp 30897,2026-07-15,Starter,E-Commerce,Inbound Content,United States,3,121.81,1,2026-11,59.41,59.41,0,0.8,30.8,46,2,1,4.0,15,Watch,712.92
+ACC-31240,ClientCorp 31240,2025-12-10,Starter,EdTech,Product-Led,Canada,3,142.64,1,2026-11,59.01,59.01,0,0.75,35.3,155,4,1,4.0,15,Watch,708.12
+ACC-31716,ClientCorp 31716,2025-11-12,Starter,FinTech,Outbound Sales,Germany,3,218.89,1,2026-11,58.54,58.54,0,0.7949,34.4,168,1,1,3.0,15,Watch,702.48
+ACC-31735,ClientCorp 31735,2026-04-01,Starter,E-Commerce,Outbound Sales,United Kingdom,5,207.71,1,2026-11,58.02,51.12,0,0.75,43.0,121,3,1,4.5,15,Watch,696.24
+ACC-30023,ClientCorp 30023,2026-05-13,Starter,E-Commerce,Paid Search,United States,3,187.17,1,2026-11,58.0,58.0,0,0.9524,44.1,80,6,1,4.33,15,Watch,696.0
+ACC-30289,ClientCorp 30289,2026-04-19,Starter,E-Commerce,Partner Referral,United States,3,110.52,1,2026-11,58.0,58.0,0,0.9583,36.3,87,4,1,4.0,15,Watch,696.0
+ACC-30606,ClientCorp 30606,2026-03-17,Starter,E-Commerce,Outbound Sales,United States,3,204.05,1,2026-11,58.0,58.0,0,0.6667,31.4,74,1,1,4.0,15,Watch,696.0
+ACC-31519,ClientCorp 31519,2025-06-06,Starter,EdTech,Inbound Content,India,3,108.84,1,2026-11,58.0,58.0,0,0.8519,38.7,220,4,1,4.0,15,Watch,696.0
+ACC-31668,ClientCorp 31668,2026-07-14,Starter,HealthTech,Paid Search,Australia,3,179.66,1,2026-11,58.0,58.0,0,0.6667,20.0,39,2,1,4.0,15,Watch,696.0
+ACC-30311,ClientCorp 30311,2024-10-15,Starter,E-Commerce,Outbound Sales,United Kingdom,2,189.12,1,2026-11,57.18,69.01,0,0.8043,23.2,173,7,1,3.86,15,Watch,686.16
+ACC-31085,ClientCorp 31085,2024-11-12,Starter,Logistics,Outbound Sales,Germany,3,259.5,1,2026-11,57.16,45.63,0,0.6957,27.7,224,3,1,3.33,15,Watch,685.92
+ACC-30960,ClientCorp 30960,2026-05-09,Starter,Logistics,Inbound Content,United States,2,152.36,1,2026-11,55.0,55.0,0,0.5714,18.0,36,3,1,4.0,15,Watch,660.0
+ACC-31789,ClientCorp 31789,2026-07-28,Starter,FinTech,Inbound Content,Germany,2,106.17,1,2026-11,55.0,55.0,0,1.0,29.6,32,3,1,4.33,15,Watch,660.0
+ACC-32166,ClientCorp 32166,2026-01-25,Starter,E-Commerce,Product-Led,United States,2,131.78,1,2026-11,55.0,55.0,0,0.8182,21.8,76,3,1,4.0,15,Watch,660.0
+ACC-30503,ClientCorp 30503,2025-02-17,Starter,FinTech,Product-Led,United States,4,139.48,1,2026-11,54.95,54.95,0,0.7273,39.7,265,2,1,4.5,15,Watch,659.4
+ACC-31059,ClientCorp 31059,2026-03-16,Starter,FinTech,Paid Search,India,5,202.79,1,2026-11,54.14,54.14,0,0.7778,42.6,190,1,1,3.0,15,Watch,649.68
+ACC-31895,ClientCorp 31895,2025-05-18,Starter,E-Commerce,Paid Search,India,3,239.39,1,2026-11,54.12,54.12,0,0.8246,34.4,188,3,1,3.33,15,Watch,649.44
+ACC-30417,ClientCorp 30417,2025-08-06,Starter,HealthTech,Partner Referral,United Kingdom,2,122.27,1,2026-11,54.0,46.37,0,0.6875,17.8,85,2,1,4.5,15,Watch,648.0
+ACC-30965,ClientCorp 30965,2025-10-05,Starter,EdTech,Outbound Sales,United States,4,224.98,1,2026-11,54.0,54.0,0,0.5893,32.7,160,2,1,4.0,15,Watch,648.0
+ACC-30050,ClientCorp 30050,2026-04-01,Starter,EdTech,Paid Search,Germany,2,167.06,1,2026-11,52.97,43.47,0,0.75,21.9,58,1,1,3.0,15,Watch,635.64
+ACC-31261,ClientCorp 31261,2025-06-01,Starter,EdTech,Paid Search,India,4,234.59,1,2026-11,52.46,52.46,0,0.8194,44.3,293,4,1,4.25,15,Watch,629.52
+ACC-31671,ClientCorp 31671,2024-09-10,Starter,E-Commerce,Product-Led,Canada,5,147.29,1,2026-11,51.81,51.81,0,0.6087,44.7,281,4,1,4.25,15,Watch,621.72
+ACC-30721,ClientCorp 30721,2026-05-05,Starter,HealthTech,Inbound Content,India,2,114.83,1,2026-11,51.74,51.74,0,0.7143,17.1,49,1,1,2.0,15,Watch,620.88
+ACC-31342,ClientCorp 31342,2025-09-01,Starter,E-Commerce,Inbound Content,Germany,5,126.38,1,2026-11,51.01,51.01,0,0.8267,59.2,327,3,1,3.67,15,Watch,612.12
+ACC-30915,ClientCorp 30915,2025-04-01,Starter,E-Commerce,Partner Referral,United Kingdom,2,118.97,1,2026-11,49.35,42.05,0,0.9,23.8,150,3,1,4.0,15,Watch,592.2
+ACC-31020,ClientCorp 31020,2024-10-08,Starter,Logistics,Outbound Sales,United Kingdom,4,248.28,1,2026-11,49.16,49.16,0,0.7826,46.5,330,7,1,4.14,15,Watch,589.92
+ACC-32087,ClientCorp 32087,2026-05-23,Starter,E-Commerce,Inbound Content,United States,2,111.44,1,2026-11,49.14,49.14,0,0.9286,22.7,54,3,1,4.0,15,Watch,589.68
+ACC-30009,ClientCorp 30009,2024-10-26,Starter,Logistics,Inbound Content,United Kingdom,2,124.59,1,2026-11,48.17,55.0,0,0.5,14.0,97,4,1,4.0,15,Watch,578.04
+ACC-30520,ClientCorp 30520,2024-09-01,Starter,EdTech,Product-Led,United States,4,143.66,1,2026-11,47.7,47.7,0,0.6848,40.1,336,2,1,3.5,15,Watch,572.4
+ACC-31535,ClientCorp 31535,2025-08-12,Starter,HealthTech,Product-Led,United States,5,120.54,1,2026-11,47.57,47.57,0,0.575,40.0,214,2,1,4.0,15,Watch,570.84
+ACC-30775,ClientCorp 30775,2026-01-24,Starter,EdTech,Partner Referral,United Kingdom,4,156.07,1,2026-11,46.52,46.52,0,0.5909,34.6,125,3,1,4.33,15,Watch,558.24
+ACC-30693,ClientCorp 30693,2026-03-10,Starter,E-Commerce,Inbound Content,India,2,135.22,1,2026-11,45.9,45.9,0,0.6111,17.4,46,1,1,3.0,15,Watch,550.8
+ACC-31224,ClientCorp 31224,2025-03-13,Starter,Logistics,Partner Referral,United States,2,150.63,1,2026-11,45.79,45.79,0,0.6429,19.4,116,6,1,3.83,15,Watch,549.48
+ACC-31750,ClientCorp 31750,2026-02-23,Starter,HealthTech,Partner Referral,United Kingdom,2,132.02,1,2026-11,44.86,44.86,0,0.8,19.8,75,3,1,4.67,15,Watch,538.32
+ACC-31934,ClientCorp 31934,2025-08-09,Starter,HealthTech,Outbound Sales,Germany,2,231.18,1,2026-11,44.76,44.76,0,0.8438,21.2,112,2,1,4.0,15,Watch,537.12
+ACC-31790,ClientCorp 31790,2025-02-07,Starter,Logistics,Paid Search,United States,5,179.71,1,2026-11,44.7,44.7,0,0.5909,42.0,298,2,1,3.0,15,Watch,536.4
+ACC-31325,ClientCorp 31325,2024-10-07,Starter,HealthTech,Partner Referral,Canada,2,122.13,1,2026-11,44.65,44.65,0,0.6087,16.3,126,4,1,3.75,15,Watch,535.8
+ACC-30742,ClientCorp 30742,2025-01-29,Starter,EdTech,Inbound Content,United States,3,137.91,1,2026-11,44.62,44.62,0,0.7102,26.3,227,5,1,4.6,15,Watch,535.44
+ACC-31769,ClientCorp 31769,2025-08-21,Starter,E-Commerce,Partner Referral,United States,3,140.58,1,2026-11,44.06,44.06,0,0.625,28.1,154,4,1,4.5,15,Watch,528.72
+ACC-31203,ClientCorp 31203,2026-02-04,Starter,HealthTech,Paid Search,Australia,4,190.51,1,2026-11,43.93,43.93,0,0.6,32.6,87,3,1,4.33,15,Watch,527.16
+ACC-31867,ClientCorp 31867,2024-09-11,Starter,FinTech,Outbound Sales,United States,4,219.26,1,2026-11,43.28,43.28,0,0.9348,51.6,433,6,1,4.0,15,Watch,519.36
+ACC-30328,ClientCorp 30328,2025-03-03,Starter,FinTech,Inbound Content,India,2,141.58,1,2026-11,42.38,42.38,0,0.5476,13.9,89,3,1,3.33,15,Watch,508.56
+ACC-30078,ClientCorp 30078,2026-01-13,Starter,FinTech,Partner Referral,United States,2,124.54,1,2026-11,41.72,41.72,0,0.6364,19.4,58,3,1,4.0,15,Watch,500.64
+ACC-30579,ClientCorp 30579,2025-12-16,Starter,E-Commerce,Inbound Content,United States,2,147.99,1,2026-11,41.38,41.38,0,0.5,15.0,48,3,1,4.33,15,Watch,496.56
+ACC-30658,ClientCorp 30658,2025-09-09,Starter,E-Commerce,Product-Led,United Kingdom,4,148.09,1,2026-11,41.12,41.12,0,0.7667,43.0,228,4,1,4.0,15,Watch,493.44
+ACC-31779,ClientCorp 31779,2025-10-19,Starter,E-Commerce,Inbound Content,United Kingdom,4,122.78,1,2026-11,40.49,50.64,0,0.7143,36.1,182,3,1,4.33,15,Watch,485.88
+ACC-31308,ClientCorp 31308,2025-06-12,Starter,Logistics,Outbound Sales,United States,4,207.4,1,2026-11,40.27,40.27,0,0.6111,36.5,181,4,1,3.5,15,Watch,483.24
+ACC-31257,ClientCorp 31257,2025-04-21,Starter,HealthTech,Inbound Content,Australia,2,124.29,1,2026-11,39.7,39.7,0,0.9,21.8,192,4,1,4.0,15,Watch,476.4
+ACC-30777,ClientCorp 30777,2025-07-02,Starter,EdTech,Partner Referral,Canada,3,137.22,1,2026-11,39.34,45.85,0,0.6275,25.2,117,2,1,4.0,15,Watch,472.08
+ACC-30484,ClientCorp 30484,2025-08-08,Starter,EdTech,Outbound Sales,United States,4,234.07,1,2026-11,38.85,38.85,0,0.7344,43.7,220,6,1,4.17,15,Watch,466.2
+ACC-31971,ClientCorp 31971,2024-11-18,Starter,Logistics,Outbound Sales,Canada,3,211.83,1,2026-11,38.79,38.79,0,0.6522,24.9,200,3,1,4.0,15,Watch,465.48
+ACC-30190,ClientCorp 30190,2024-10-16,Starter,Logistics,Inbound Content,United Kingdom,4,150.53,1,2026-11,38.78,38.78,0,0.5435,30.8,257,7,1,4.0,15,Watch,465.36
+ACC-30224,ClientCorp 30224,2025-11-30,Starter,E-Commerce,Partner Referral,Australia,3,131.17,1,2026-11,38.23,38.23,0,0.6411,26.0,117,1,1,2.0,15,Watch,458.76
+ACC-31488,ClientCorp 31488,2024-10-10,Starter,HealthTech,Outbound Sales,United States,2,208.87,1,2026-11,37.5,47.78,0,0.9783,27.6,211,4,1,4.5,15,Watch,450.0
+ACC-30446,ClientCorp 30446,2024-09-13,Starter,HealthTech,Paid Search,Canada,2,202.79,1,2026-11,36.59,36.59,0,0.6087,17.0,130,8,1,4.0,15,Watch,439.08
+ACC-31508,ClientCorp 31508,2025-03-04,Starter,Logistics,Partner Referral,United States,2,126.43,1,2026-11,36.48,36.48,0,0.8571,23.9,176,2,1,4.0,15,Watch,437.76
+ACC-30398,ClientCorp 30398,2025-10-25,Starter,FinTech,Outbound Sales,Germany,2,219.31,1,2026-11,35.12,35.12,0,0.7857,21.9,92,3,1,3.67,15,Watch,421.44
+ACC-31688,ClientCorp 31688,2025-10-25,Starter,EdTech,Paid Search,United Kingdom,3,218.06,1,2026-11,30.46,30.46,0,0.8095,34.1,135,1,1,3.0,15,Watch,365.52
+ACC-30040,ClientCorp 30040,2024-10-21,Starter,EdTech,Paid Search,Canada,5,238.62,1,2026-11,29.57,29.57,0,0.5826,40.0,297,10,1,4.22,15,Watch,354.84
+ACC-30669,ClientCorp 30669,2024-11-06,Starter,FinTech,Inbound Content,India,5,145.26,1,2026-11,29.0,29.0,0,0.6696,39.4,395,5,1,4.6,15,Watch,348.0
+ACC-31031,ClientCorp 31031,2025-05-08,Enterprise,E-Commerce,Product-Led,United States,58,2260.39,1,2026-11,2537.86,2537.86,0,0.8875,616.3,4593,6,0,4.33,0,Healthy,30454.32
+ACC-31051,ClientCorp 31051,2025-04-22,Enterprise,HealthTech,Inbound Content,India,43,1960.45,1,2026-11,2166.23,2166.23,0,0.8698,560.6,2960,4,0,4.5,0,Healthy,25994.76
+ACC-31194,ClientCorp 31194,2025-09-23,Enterprise,HealthTech,Inbound Content,Canada,54,1647.3,1,2026-11,2060.99,2060.99,0,0.7123,566.3,2312,2,0,4.5,0,Healthy,24731.88
+ACC-30654,ClientCorp 30654,2025-08-05,Enterprise,HealthTech,Inbound Content,United States,39,1619.95,1,2026-11,1909.58,1519.05,0,0.899,448.4,2534,9,0,4.33,0,Healthy,22914.96
+ACC-30389,ClientCorp 30389,2025-06-07,Enterprise,E-Commerce,Paid Search,Canada,54,3182.97,1,2026-11,1877.96,1877.96,0,0.7778,567.4,3465,4,0,4.0,0,Healthy,22535.52
+ACC-31239,ClientCorp 31239,2025-01-16,Enterprise,E-Commerce,Partner Referral,United Kingdom,44,2223.68,1,2026-11,1865.97,1865.97,0,0.8587,570.4,4074,9,0,4.22,0,Healthy,22391.64
+ACC-30615,ClientCorp 30615,2024-12-20,Enterprise,FinTech,Outbound Sales,United States,52,3373.4,1,2026-11,1795.85,1394.73,0,0.7684,615.0,4213,5,0,4.5,0,Healthy,21550.2
+ACC-31805,ClientCorp 31805,2025-07-04,Enterprise,FinTech,Inbound Content,Australia,26,1652.27,1,2026-11,1653.99,1653.99,0,0.9118,340.2,1880,3,0,4.0,0,Healthy,19847.88
+ACC-31964,ClientCorp 31964,2026-06-28,Enterprise,HealthTech,Inbound Content,United States,54,2174.47,1,2026-11,1628.46,1628.46,0,0.9043,661.2,1563,1,0,4.0,0,Healthy,19541.52
+ACC-30865,ClientCorp 30865,2024-09-29,Enterprise,HealthTech,Product-Led,United States,35,1826.19,1,2026-11,1583.44,1583.44,0,0.7292,372.7,3066,6,0,3.83,0,Healthy,19001.28
+ACC-32067,ClientCorp 32067,2025-10-31,Enterprise,E-Commerce,Partner Referral,Canada,60,1622.74,1,2026-11,1480.63,1159.0,0,0.9119,760.6,3599,1,0,4.0,0,Healthy,17767.56
+ACC-30928,ClientCorp 30928,2026-07-12,Enterprise,HealthTech,Partner Referral,Germany,57,2159.82,1,2026-11,1478.93,1478.93,0,0.7509,511.2,1000,2,0,4.0,0,Healthy,17747.16
+ACC-32103,ClientCorp 32103,2024-10-26,Enterprise,E-Commerce,Inbound Content,United Kingdom,37,2195.41,1,2026-11,1452.3,1218.81,0,0.8672,442.4,3313,5,0,4.0,0,Healthy,17427.6
+ACC-30896,ClientCorp 30896,2025-11-03,Enterprise,Logistics,Product-Led,Germany,57,2134.7,1,2026-11,1451.43,1451.43,0,0.6599,610.2,1999,2,0,4.5,0,Healthy,17417.16
+ACC-32096,ClientCorp 32096,2025-02-05,Enterprise,EdTech,Product-Led,United States,51,1657.03,1,2026-11,1437.9,1127.25,0,0.7638,554.4,4099,2,0,5.0,0,Healthy,17254.8
+ACC-31649,ClientCorp 31649,2025-03-25,Enterprise,FinTech,Inbound Content,United States,41,1927.82,1,2026-11,1428.17,1428.17,0,0.8989,537.7,3776,4,0,4.75,0,Healthy,17138.04
+ACC-31290,ClientCorp 31290,2025-08-09,Enterprise,HealthTech,Outbound Sales,United States,64,3174.31,1,2026-11,1415.13,1415.13,0,0.71,607.5,3301,3,0,4.33,0,Healthy,16981.56
+ACC-32034,ClientCorp 32034,2026-03-18,Enterprise,EdTech,Product-Led,Australia,55,1621.56,1,2026-11,1392.07,1129.0,0,0.8747,516.0,2006,0,0,,0,Healthy,16704.84
+ACC-30037,ClientCorp 30037,2025-04-14,Enterprise,EdTech,Paid Search,Canada,21,3097.35,1,2026-11,1375.86,1375.86,0,0.8786,258.8,1285,2,0,4.5,0,Healthy,16510.32
+ACC-31129,ClientCorp 31129,2026-04-14,Enterprise,FinTech,Paid Search,India,44,3331.33,1,2026-11,1361.96,1361.96,0,0.8665,513.3,1728,5,0,4.2,0,Healthy,16343.52
+ACC-31708,ClientCorp 31708,2026-05-05,Enterprise,FinTech,Inbound Content,United States,48,2042.41,1,2026-11,1347.86,1347.86,0,0.8601,574.9,1328,0,0,,0,Healthy,16174.32
+ACC-30504,ClientCorp 30504,2024-12-31,Enterprise,HealthTech,Partner Referral,United States,33,2260.65,1,2026-11,1346.8,1346.8,0,0.7826,349.1,3054,5,0,4.4,0,Healthy,16161.6
+ACC-30151,ClientCorp 30151,2025-05-22,Enterprise,FinTech,Outbound Sales,Germany,26,2744.91,1,2026-11,1342.51,1342.51,0,0.7631,294.6,1569,5,0,4.6,0,Healthy,16110.12
+ACC-31812,ClientCorp 31812,2026-08-10,Enterprise,EdTech,Inbound Content,United States,20,1786.5,1,2026-11,1321.03,1158.3,0,0.7875,221.0,272,0,0,,0,Healthy,15852.36
+ACC-30361,ClientCorp 30361,2026-01-25,Enterprise,HealthTech,Partner Referral,India,50,1756.48,1,2026-11,1287.84,1287.84,0,0.8145,537.7,1667,2,0,5.0,0,Healthy,15454.08
+ACC-30456,ClientCorp 30456,2026-04-29,Enterprise,FinTech,Product-Led,United States,50,2103.58,1,2026-11,1287.55,1287.55,0,0.73,558.9,1105,0,0,,0,Healthy,15450.6
+ACC-31894,ClientCorp 31894,2025-05-12,Enterprise,FinTech,Product-Led,United Kingdom,28,1675.79,1,2026-11,1285.91,1285.91,0,0.7688,291.2,2154,1,0,5.0,0,Healthy,15430.92
+ACC-30015,ClientCorp 30015,2026-05-23,Enterprise,EdTech,Inbound Content,United States,33,1587.48,1,2026-11,1281.92,1281.92,0,0.7792,311.7,886,0,0,,0,Healthy,15383.04
+ACC-31975,ClientCorp 31975,2026-03-21,Enterprise,EdTech,Inbound Content,United States,43,1624.15,1,2026-11,1274.16,1274.16,0,0.7054,400.9,1230,0,0,,0,Healthy,15289.92
+ACC-31949,ClientCorp 31949,2026-05-13,Enterprise,HealthTech,Product-Led,United Kingdom,39,2263.0,1,2026-11,1261.41,1033.0,0,0.8938,417.9,1129,0,0,,0,Healthy,15136.92
+ACC-31431,ClientCorp 31431,2025-07-08,Enterprise,FinTech,Product-Led,United States,64,1990.82,1,2026-11,1255.79,1421.75,0,0.6636,607.7,3470,2,0,4.0,0,Healthy,15069.48
+ACC-31758,ClientCorp 31758,2026-08-11,Enterprise,HealthTech,Inbound Content,Germany,40,2141.41,1,2026-11,1252.12,1039.0,0,0.6625,496.0,469,1,0,5.0,0,Healthy,15025.44
+ACC-30711,ClientCorp 30711,2025-07-15,Enterprise,Logistics,Inbound Content,United States,58,1569.09,1,2026-11,1247.48,1247.48,0,0.6917,578.6,3222,5,0,4.4,0,Healthy,14969.76
+ACC-30294,ClientCorp 30294,2026-07-13,Enterprise,E-Commerce,Product-Led,Germany,31,1891.56,1,2026-11,1243.69,1243.69,0,0.8645,339.0,765,0,0,,0,Healthy,14924.28
+ACC-31341,ClientCorp 31341,2026-07-08,Enterprise,Logistics,Paid Search,United States,30,2734.96,1,2026-11,1221.61,1221.61,0,0.86,283.2,715,1,0,,0,Healthy,14659.32
+ACC-32059,ClientCorp 32059,2025-03-09,Enterprise,EdTech,Inbound Content,United Kingdom,54,1879.38,1,2026-11,1220.93,1220.93,0,0.6182,523.7,3181,6,0,4.5,0,Healthy,14651.16
+ACC-30225,ClientCorp 30225,2025-10-02,Enterprise,FinTech,Outbound Sales,United Kingdom,41,3749.34,1,2026-11,1220.06,1220.06,0,0.8206,498.2,1906,4,0,4.0,0,Healthy,14640.72
+ACC-32031,ClientCorp 32031,2026-03-19,Enterprise,E-Commerce,Product-Led,Canada,27,1616.07,1,2026-11,1214.27,1358.06,0,0.8272,346.3,972,0,0,,0,Healthy,14571.24
+ACC-30843,ClientCorp 30843,2026-05-03,Enterprise,Logistics,Product-Led,Australia,36,1655.25,1,2026-11,1195.32,1195.32,0,0.754,337.1,1245,0,0,,0,Healthy,14343.84
+ACC-31548,ClientCorp 31548,2026-03-30,Enterprise,EdTech,Inbound Content,United States,27,2044.13,1,2026-11,1186.29,1186.29,0,0.7613,270.6,879,1,0,4.0,0,Healthy,14235.48
+ACC-31691,ClientCorp 31691,2025-07-28,Enterprise,E-Commerce,Outbound Sales,Canada,50,2679.02,1,2026-11,1180.66,936.45,0,0.8624,612.4,3615,2,0,4.5,0,Healthy,14167.92
+ACC-31931,ClientCorp 31931,2025-11-13,Enterprise,HealthTech,Inbound Content,United States,25,2159.54,1,2026-11,1178.36,1178.36,0,0.6277,234.6,1112,3,0,4.33,0,Healthy,14140.32
+ACC-30536,ClientCorp 30536,2026-08-30,Enterprise,Logistics,Partner Referral,United States,63,2037.69,1,2026-11,1177.0,1177.0,0,0.6587,647.3,815,0,0,,0,Healthy,14124.0
+ACC-31552,ClientCorp 31552,2026-07-13,Enterprise,E-Commerce,Product-Led,United States,50,2265.0,1,2026-11,1175.11,988.22,0,0.676,574.0,660,1,0,5.0,0,Healthy,14101.32
+ACC-31478,ClientCorp 31478,2026-07-28,Enterprise,EdTech,Outbound Sales,United Kingdom,56,3050.13,1,2026-11,1165.25,1165.25,0,0.8393,551.6,1186,0,0,,0,Healthy,13983.0
+ACC-31877,ClientCorp 31877,2026-04-26,Enterprise,HealthTech,Paid Search,Germany,61,3184.38,1,2026-11,1165.0,1165.0,0,0.5799,509.6,1528,5,0,4.8,0,Healthy,13980.0
+ACC-31823,ClientCorp 31823,2025-09-02,Enterprise,E-Commerce,Product-Led,India,60,1548.66,1,2026-11,1163.01,1163.01,0,0.68,534.0,3136,0,0,,0,Healthy,13956.12
+ACC-30268,ClientCorp 30268,2026-05-13,Enterprise,E-Commerce,Inbound Content,India,41,1600.39,1,2026-11,1152.82,911.25,0,0.6306,300.6,1274,3,0,4.33,0,Healthy,13833.84
+ACC-30319,ClientCorp 30319,2026-08-15,Enterprise,E-Commerce,Partner Referral,United States,57,2154.95,1,2026-11,1141.0,1141.0,0,0.5789,525.8,664,0,0,,0,Healthy,13692.0
+ACC-30626,ClientCorp 30626,2026-06-17,Enterprise,HealthTech,Inbound Content,United Kingdom,57,1823.62,1,2026-11,1141.0,1141.0,0,0.886,657.8,1400,1,0,4.0,0,Healthy,13692.0
+ACC-30744,ClientCorp 30744,2026-05-23,Enterprise,EdTech,Product-Led,United States,57,1817.35,1,2026-11,1141.0,1141.0,0,0.6742,529.7,1317,4,0,4.67,0,Healthy,13692.0
+ACC-31133,ClientCorp 31133,2025-09-05,Enterprise,Logistics,Outbound Sales,Australia,57,2933.43,1,2026-11,1141.0,1141.0,0,0.9076,806.9,3885,0,0,,0,Healthy,13692.0
+ACC-30038,ClientCorp 30038,2026-07-13,Enterprise,Logistics,Outbound Sales,India,56,3342.33,1,2026-11,1135.0,1135.0,0,0.8107,636.6,1088,1,0,4.0,0,Healthy,13620.0
+ACC-31081,ClientCorp 31081,2026-07-06,Enterprise,E-Commerce,Inbound Content,United States,56,1756.75,1,2026-11,1135.0,1135.0,0,0.5714,448.4,786,2,0,4.0,0,Healthy,13620.0
+ACC-30878,ClientCorp 30878,2025-05-14,Enterprise,HealthTech,Inbound Content,Canada,55,2085.75,1,2026-11,1129.0,1129.0,0,0.7187,571.7,3403,1,0,5.0,0,Healthy,13548.0
+ACC-31946,ClientCorp 31946,2026-03-03,Enterprise,HealthTech,Inbound Content,United States,55,2150.63,1,2026-11,1129.0,1129.0,0,0.8828,726.8,2420,2,0,4.0,0,Healthy,13548.0
+ACC-31264,ClientCorp 31264,2025-12-16,Enterprise,HealthTech,Inbound Content,United States,32,2145.52,1,2026-11,1127.81,1127.81,0,0.8594,372.2,1980,2,0,4.0,0,Healthy,13533.72
+ACC-30251,ClientCorp 30251,2025-12-21,Enterprise,HealthTech,Inbound Content,Germany,54,1800.78,1,2026-11,1123.0,1123.0,0,0.8117,543.3,2914,7,0,4.0,0,Healthy,13476.0
+ACC-30998,ClientCorp 30998,2025-04-17,Enterprise,FinTech,Partner Referral,United States,54,2214.5,1,2026-11,1123.0,1123.0,0,0.8898,617.8,4915,9,0,4.33,0,Healthy,13476.0
+ACC-31336,ClientCorp 31336,2026-01-05,Enterprise,E-Commerce,Partner Referral,United Kingdom,54,2243.9,1,2026-11,1123.0,1123.0,0,0.8249,559.1,2571,0,0,,0,Healthy,13476.0
+ACC-30936,ClientCorp 30936,2025-11-04,Enterprise,EdTech,Paid Search,United States,24,3000.78,1,2026-11,1121.51,1121.51,0,0.859,272.3,1375,3,0,5.0,0,Healthy,13458.12
+ACC-30830,ClientCorp 30830,2026-06-08,Enterprise,HealthTech,Outbound Sales,United States,53,3839.81,1,2026-11,1117.0,1117.0,0,0.7799,552.3,1150,0,0,,0,Healthy,13404.0
+ACC-30696,ClientCorp 30696,2025-06-20,Enterprise,EdTech,Paid Search,Germany,52,2616.22,1,2026-11,1111.0,1111.0,0,0.7671,557.6,3881,6,0,4.83,0,Healthy,13332.0
+ACC-31711,ClientCorp 31711,2026-06-29,Enterprise,EdTech,Outbound Sales,United States,52,3680.68,1,2026-11,1111.0,1111.0,0,0.9263,821.8,1753,2,0,4.5,0,Healthy,13332.0
+ACC-32174,ClientCorp 32174,2026-09-06,Enterprise,EdTech,Paid Search,United States,52,2466.78,1,2026-11,1111.0,1111.0,0,0.7051,564.3,629,2,0,4.0,0,Healthy,13332.0
+ACC-30302,ClientCorp 30302,2026-02-23,Enterprise,E-Commerce,Product-Led,United States,52,1575.94,1,2026-11,1108.56,1108.56,0,0.8404,745.7,1450,1,0,5.0,0,Healthy,13302.72
+ACC-32013,ClientCorp 32013,2026-01-31,Enterprise,EdTech,Inbound Content,United Kingdom,22,2100.37,1,2026-11,1104.09,1104.09,0,0.8678,275.7,931,3,0,4.0,0,Healthy,13249.08
+ACC-31358,ClientCorp 31358,2025-10-25,Enterprise,EdTech,Inbound Content,India,50,1599.64,1,2026-11,1099.0,1099.0,0,0.8786,633.7,2458,5,0,4.2,0,Healthy,13188.0
+ACC-30274,ClientCorp 30274,2025-05-23,Enterprise,FinTech,Outbound Sales,United States,48,3342.33,1,2026-11,1097.86,1097.86,0,0.7379,581.4,3876,2,0,4.0,0,Healthy,13174.32
+ACC-30218,ClientCorp 30218,2026-08-20,Enterprise,Logistics,Inbound Content,United States,49,1702.95,1,2026-11,1093.0,1093.0,0,0.6123,354.8,591,1,0,4.0,0,Healthy,13116.0
+ACC-32061,ClientCorp 32061,2026-03-22,Enterprise,E-Commerce,Inbound Content,Germany,49,2048.43,1,2026-11,1093.0,1093.0,0,0.7211,382.3,1596,3,0,4.67,0,Healthy,13116.0
+ACC-31565,ClientCorp 31565,2026-04-04,Enterprise,Logistics,Outbound Sales,United States,48,2983.86,1,2026-11,1086.8,837.4,0,0.6484,445.3,1020,2,0,4.5,0,Healthy,13041.6
+ACC-30954,ClientCorp 30954,2026-04-08,Enterprise,FinTech,Partner Referral,United States,47,1547.5,1,2026-11,1081.0,1081.0,0,0.8723,635.0,1424,1,0,4.0,0,Healthy,12972.0
+ACC-30182,ClientCorp 30182,2025-08-29,Enterprise,FinTech,Inbound Content,United States,58,1755.07,1,2026-11,1080.39,1315.03,0,0.8448,702.0,3819,1,0,3.0,0,Healthy,12964.68
+ACC-31569,ClientCorp 31569,2026-02-06,Enterprise,E-Commerce,Paid Search,United States,46,3357.52,1,2026-11,1075.0,1075.0,0,0.637,412.5,1040,0,0,,0,Healthy,12900.0
+ACC-31904,ClientCorp 31904,2026-07-22,Enterprise,EdTech,Paid Search,Canada,46,3441.98,1,2026-11,1075.0,1075.0,0,0.6565,343.6,902,1,0,5.0,0,Healthy,12900.0
+ACC-31263,ClientCorp 31263,2025-12-06,Enterprise,HealthTech,Paid Search,United States,45,2638.12,1,2026-11,1069.0,1069.0,0,0.7963,584.3,2108,5,0,4.6,0,Healthy,12828.0
+ACC-30164,ClientCorp 30164,2026-04-13,Enterprise,HealthTech,Product-Led,United States,44,1713.82,1,2026-11,1063.0,1063.0,0,0.7159,467.3,1404,4,0,5.0,0,Healthy,12756.0
+ACC-30858,ClientCorp 30858,2026-06-14,Enterprise,FinTech,Paid Search,United Kingdom,43,2729.77,1,2026-11,1057.0,1057.0,0,0.7597,639.8,894,1,0,4.0,0,Healthy,12684.0
+ACC-30887,ClientCorp 30887,2025-01-17,Enterprise,FinTech,Product-Led,United States,41,1940.99,1,2026-04,1045.0,1045.0,0,0.868,540.6,2708,4,0,3.75,0,Healthy,12540.0
+ACC-30351,ClientCorp 30351,2026-03-12,Enterprise,E-Commerce,Product-Led,United States,40,1580.46,1,2026-11,1039.0,1039.0,0,0.6861,393.8,1345,0,0,,0,Healthy,12468.0
+ACC-31683,ClientCorp 31683,2024-09-23,Enterprise,E-Commerce,Outbound Sales,United States,39,3884.68,1,2026-11,1033.0,1033.0,0,0.8751,514.3,3618,9,0,4.25,0,Healthy,12396.0
+ACC-30382,ClientCorp 30382,2025-02-15,Enterprise,Logistics,Paid Search,United States,36,2853.9,1,2026-11,1032.12,1032.12,0,0.7349,361.5,3049,6,0,4.0,0,Healthy,12385.44
+ACC-31745,ClientCorp 31745,2025-09-21,Enterprise,Logistics,Product-Led,Germany,37,1938.07,1,2026-11,1029.73,1029.73,0,0.7712,371.7,1893,1,0,5.0,0,Healthy,12356.76
+ACC-30073,ClientCorp 30073,2026-08-11,Enterprise,HealthTech,Outbound Sales,United Kingdom,38,3113.16,1,2026-11,1027.0,1027.0,0,0.5855,361.3,435,0,0,,0,Healthy,12324.0
+ACC-30209,ClientCorp 30209,2026-07-08,Enterprise,EdTech,Partner Referral,Canada,38,2136.83,1,2026-11,1027.0,1027.0,0,0.8421,410.8,1027,4,0,4.0,0,Healthy,12324.0
+ACC-31889,ClientCorp 31889,2026-01-30,Enterprise,EdTech,Outbound Sales,United States,58,2710.44,1,2026-11,1025.24,1025.24,0,0.7148,573.1,2645,0,0,,0,Healthy,12302.88
+ACC-30531,ClientCorp 30531,2026-06-02,Enterprise,E-Commerce,Outbound Sales,Germany,37,2928.3,1,2026-11,1021.0,1021.0,0,0.8739,492.0,878,0,0,,0,Healthy,12252.0
+ACC-30824,ClientCorp 30824,2026-07-05,Enterprise,E-Commerce,Paid Search,Germany,37,2813.33,1,2026-11,1021.0,1021.0,0,0.6108,263.0,593,1,0,4.0,0,Healthy,12252.0
+ACC-31096,ClientCorp 31096,2026-08-30,Enterprise,E-Commerce,Outbound Sales,United Kingdom,37,3298.3,1,2026-11,1021.0,1021.0,0,0.6351,294.8,330,0,0,,0,Healthy,12252.0
+ACC-31344,ClientCorp 31344,2026-02-23,Enterprise,E-Commerce,Outbound Sales,United States,64,3116.4,1,2026-11,1020.75,1020.75,0,0.9234,878.6,2837,2,0,4.5,0,Healthy,12249.0
+ACC-31656,ClientCorp 31656,2026-01-26,Enterprise,HealthTech,Paid Search,Canada,33,3053.24,1,2026-11,1017.11,1149.84,0,0.6639,281.1,938,1,0,5.0,0,Healthy,12205.32
+ACC-30121,ClientCorp 30121,2026-03-05,Enterprise,EdTech,Outbound Sales,Germany,63,3797.22,1,2026-11,1010.34,1010.34,0,0.9189,845.3,2060,1,0,4.0,0,Healthy,12124.08
+ACC-31969,ClientCorp 31969,2025-03-09,Enterprise,Logistics,Partner Referral,Canada,41,1635.06,1,2026-11,1009.17,1009.17,0,0.7526,406.1,2975,3,0,4.67,0,Healthy,12110.04
+ACC-31996,ClientCorp 31996,2026-09-08,Enterprise,Logistics,Outbound Sales,United States,34,2833.33,1,2026-11,1003.0,1003.0,0,0.5294,203.7,334,0,0,,0,Healthy,12036.0
+ACC-31670,ClientCorp 31670,2024-12-31,Enterprise,Logistics,Outbound Sales,United States,41,3210.82,1,2026-11,997.07,997.07,0,0.7009,393.7,3161,6,0,4.4,0,Healthy,11964.84
+ACC-32018,ClientCorp 32018,2024-09-05,Enterprise,E-Commerce,Paid Search,Germany,64,2456.0,1,2026-11,993.99,1253.29,0,0.7412,692.5,5229,1,0,4.0,0,Healthy,11927.88
+ACC-30282,ClientCorp 30282,2025-12-18,Enterprise,EdTech,Inbound Content,Canada,58,2198.89,1,2026-11,993.19,993.19,0,0.8606,779.7,3282,1,0,4.0,0,Healthy,11918.28
+ACC-31108,ClientCorp 31108,2026-01-26,Enterprise,FinTech,Outbound Sales,United States,38,3169.48,1,2026-11,992.49,992.49,0,0.6316,343.1,1272,1,0,4.0,0,Healthy,11909.88
+ACC-31784,ClientCorp 31784,2025-08-16,Enterprise,Logistics,Outbound Sales,Germany,32,3847.31,1,2026-11,991.0,991.0,0,0.7031,352.3,1588,7,0,4.43,0,Healthy,11892.0
+ACC-31822,ClientCorp 31822,2026-02-27,Enterprise,Logistics,Inbound Content,India,51,1727.58,1,2026-11,990.99,990.99,0,0.6235,513.1,1650,0,0,,0,Healthy,11891.88
+ACC-30749,ClientCorp 30749,2025-10-05,Enterprise,HealthTech,Paid Search,India,30,3054.26,1,2026-11,979.0,979.0,0,0.7262,292.1,1591,5,0,5.0,0,Healthy,11748.0
+ACC-30665,ClientCorp 30665,2026-05-30,Enterprise,EdTech,Product-Led,Germany,30,1929.48,1,2026-11,975.43,1110.91,0,0.7857,283.7,710,0,0,,0,Healthy,11705.16
+ACC-31214,ClientCorp 31214,2026-04-24,Enterprise,Logistics,Product-Led,United States,62,1891.14,1,2026-11,968.96,1171.0,0,0.5403,457.5,1088,2,0,3.5,0,Healthy,11627.52
+ACC-31503,ClientCorp 31503,2026-01-06,Enterprise,E-Commerce,Partner Referral,India,27,2108.48,1,2026-11,961.0,961.0,0,0.5791,210.3,923,3,0,3.67,0,Healthy,11532.0
+ACC-31646,ClientCorp 31646,2025-09-06,Enterprise,E-Commerce,Paid Search,Canada,62,2446.04,1,2026-11,957.42,957.42,0,0.6591,595.1,3273,6,0,4.67,0,Healthy,11489.04
+ACC-31297,ClientCorp 31297,2026-03-11,Enterprise,EdTech,Outbound Sales,Canada,61,3888.93,1,2026-11,944.3,944.3,0,0.6557,593.2,1837,3,0,4.67,0,Healthy,11331.6
+ACC-31574,ClientCorp 31574,2026-04-05,Enterprise,E-Commerce,Product-Led,United States,24,2222.02,1,2026-11,943.0,943.0,0,0.7083,261.1,730,2,0,4.5,0,Healthy,11316.0
+ACC-30088,ClientCorp 30088,2026-03-28,Enterprise,Logistics,Partner Referral,United States,23,1771.67,1,2026-11,937.0,937.0,0,0.7971,215.7,772,1,0,5.0,0,Healthy,11244.0
+ACC-30178,ClientCorp 30178,2026-07-27,Enterprise,Logistics,Product-Led,United States,23,1627.46,1,2026-11,937.0,937.0,0,0.7304,222.4,293,3,0,4.33,0,Healthy,11244.0
+ACC-31922,ClientCorp 31922,2026-05-05,Enterprise,EdTech,Partner Referral,Australia,23,1759.6,1,2026-11,937.0,937.0,0,0.8137,262.3,571,2,0,3.5,0,Healthy,11244.0
+ACC-30529,ClientCorp 30529,2026-03-12,Enterprise,EdTech,Product-Led,United States,62,2180.67,1,2026-11,935.21,935.21,0,0.8835,746.0,1817,1,0,5.0,0,Healthy,11222.52
+ACC-30373,ClientCorp 30373,2026-01-21,Enterprise,Logistics,Product-Led,Canada,41,2139.87,1,2026-11,930.07,930.07,0,0.6386,380.2,1351,0,0,,0,Healthy,11160.84
+ACC-30028,ClientCorp 30028,2025-11-18,Enterprise,EdTech,Paid Search,Germany,21,2573.05,1,2026-11,909.61,909.61,0,0.6154,189.4,786,1,0,3.0,0,Healthy,10915.32
+ACC-30140,ClientCorp 30140,2026-03-15,Enterprise,FinTech,Outbound Sales,United States,53,3130.05,1,2026-11,881.53,881.53,0,0.8302,583.6,1797,2,0,4.5,0,Healthy,10578.36
+ACC-31816,ClientCorp 31816,2026-04-04,Enterprise,EdTech,Inbound Content,United States,50,1987.5,1,2026-11,872.58,872.58,0,0.85,714.5,1558,2,0,4.0,0,Healthy,10470.96
+ACC-31093,ClientCorp 31093,2025-05-08,Enterprise,Logistics,Inbound Content,India,63,1553.28,1,2026-11,870.44,978.4,0,0.6591,571.8,3618,3,0,4.0,0,Healthy,10445.28
+ACC-31791,ClientCorp 31791,2026-06-09,Enterprise,Logistics,Inbound Content,India,47,2093.73,1,2026-11,870.4,870.4,0,0.5603,332.2,606,0,0,,0,Healthy,10444.8
+ACC-32200,ClientCorp 32200,2025-03-27,Enterprise,FinTech,Paid Search,United States,29,3320.06,1,2026-11,866.39,724.67,0,0.7241,281.2,2012,5,0,4.6,0,Healthy,10396.68
+ACC-30661,ClientCorp 30661,2025-12-20,Enterprise,Logistics,Partner Referral,India,57,1932.95,1,2026-11,861.12,1121.2,0,0.6213,528.7,2241,1,0,5.0,0,Healthy,10333.44
+ACC-30403,ClientCorp 30403,2026-04-26,Enterprise,Logistics,Outbound Sales,United States,38,3113.92,1,2026-11,850.75,850.75,0,0.8586,528.5,989,4,0,4.5,0,Healthy,10209.0
+ACC-31838,ClientCorp 31838,2025-08-09,Enterprise,FinTech,Product-Led,Germany,59,2199.08,1,2026-11,844.63,844.63,0,0.6684,493.5,2609,2,0,4.0,0,Healthy,10135.56
+ACC-30854,ClientCorp 30854,2025-03-12,Enterprise,FinTech,Product-Led,Germany,51,2113.15,1,2026-11,842.12,1023.53,0,0.9197,598.1,4540,7,0,4.0,0,Healthy,10105.44
+ACC-32015,ClientCorp 32015,2025-11-20,Enterprise,Logistics,Product-Led,United States,31,1813.54,1,2026-11,833.37,833.37,0,0.6154,263.8,1028,2,0,4.0,0,Healthy,10000.44
+ACC-31712,ClientCorp 31712,2024-12-02,Enterprise,HealthTech,Partner Referral,India,46,1903.75,1,2026-11,822.85,822.85,0,0.6474,455.5,2494,8,0,4.5,0,Healthy,9874.2
+ACC-32127,ClientCorp 32127,2025-06-26,Enterprise,HealthTech,Paid Search,Germany,32,2776.55,1,2026-11,821.16,821.16,0,0.6927,282.9,2244,3,0,4.0,0,Healthy,9853.92
+ACC-31361,ClientCorp 31361,2026-05-06,Enterprise,HealthTech,Product-Led,Germany,39,1910.79,1,2026-11,799.92,1033.0,0,0.5311,281.9,608,3,0,4.0,0,Healthy,9599.04
+ACC-32101,ClientCorp 32101,2026-08-01,Enterprise,Logistics,Inbound Content,India,24,1967.78,1,2026-11,777.81,777.81,0,0.7709,215.3,543,0,0,,0,Healthy,9333.72
+ACC-30719,ClientCorp 30719,2025-01-27,Enterprise,EdTech,Inbound Content,United States,26,1852.42,1,2026-11,768.3,768.3,0,0.8261,305.1,2394,3,0,4.67,0,Healthy,9219.6
+ACC-31603,ClientCorp 31603,2026-08-25,Enterprise,HealthTech,Outbound Sales,Canada,26,3579.79,1,2026-11,766.36,766.36,0,0.8654,410.5,530,1,0,5.0,0,Healthy,9196.32
+ACC-30266,ClientCorp 30266,2026-04-22,Enterprise,HealthTech,Outbound Sales,United States,46,3607.86,1,2026-11,762.04,762.04,0,0.7228,469.1,1548,0,0,,0,Healthy,9144.48
+ACC-30629,ClientCorp 30629,2024-12-27,Enterprise,EdTech,Inbound Content,Australia,55,1834.62,1,2026-11,713.36,713.36,0,0.7542,613.7,4187,9,0,4.25,0,Healthy,8560.32
+ACC-32121,ClientCorp 32121,2026-03-20,Enterprise,HealthTech,Inbound Content,Canada,62,1883.34,1,2026-11,711.69,711.69,0,0.6792,597.1,1612,1,0,5.0,0,Healthy,8540.28
+ACC-32180,ClientCorp 32180,2026-07-13,Enterprise,HealthTech,Outbound Sales,United States,56,3312.31,1,2026-11,703.51,703.51,0,0.6393,375.8,863,2,0,3.5,0,Healthy,8442.12
+ACC-30265,ClientCorp 30265,2026-02-12,Enterprise,FinTech,Product-Led,India,34,1936.47,1,2026-11,696.27,789.49,0,0.5677,294.2,745,4,0,4.5,0,Healthy,8355.24
+ACC-30906,ClientCorp 30906,2024-10-29,Enterprise,EdTech,Product-Led,Canada,26,2077.39,1,2026-11,667.67,667.67,0,0.6472,225.5,1731,9,0,4.44,0,Healthy,8012.04
+ACC-31158,ClientCorp 31158,2024-09-20,Growth,E-Commerce,Outbound Sales,United States,19,748.33,1,2026-11,654.22,654.22,0,0.8535,227.7,1854,6,0,4.0,0,Healthy,7850.64
+ACC-31613,ClientCorp 31613,2026-05-05,Enterprise,Logistics,Inbound Content,United States,47,1915.09,1,2026-11,653.5,830.75,0,0.7781,539.6,1404,1,0,4.0,0,Healthy,7842.0
+ACC-30486,ClientCorp 30486,2025-11-10,Enterprise,Logistics,Inbound Content,Canada,29,2047.07,1,2026-11,642.38,844.05,0,0.7241,283.4,1486,5,0,4.8,0,Healthy,7708.56
+ACC-30683,ClientCorp 30683,2024-12-18,Enterprise,EdTech,Paid Search,United States,46,3038.85,1,2026-11,612.27,612.27,0,0.724,401.3,3691,4,0,4.75,0,Healthy,7347.24
+ACC-30469,ClientCorp 30469,2025-11-24,Enterprise,E-Commerce,Outbound Sales,India,45,3802.4,1,2026-11,586.37,586.37,0,0.7094,432.5,1942,3,0,4.33,0,Healthy,7036.44
+ACC-31797,ClientCorp 31797,2024-12-12,Enterprise,EdTech,Outbound Sales,United States,36,3671.21,1,2026-11,573.43,750.45,0,0.6244,293.0,2389,2,0,4.0,0,Healthy,6881.16
+ACC-31912,ClientCorp 31912,2024-12-04,Enterprise,HealthTech,Inbound Content,India,45,2259.88,1,2026-11,564.32,564.32,0,0.6319,417.4,3032,6,0,4.5,0,Healthy,6771.84
+ACC-31099,ClientCorp 31099,2026-02-21,Growth,E-Commerce,Outbound Sales,United Kingdom,19,984.36,1,2026-11,494.95,494.95,0,0.8052,212.7,581,0,0,,0,Healthy,5939.4
+ACC-31370,ClientCorp 31370,2024-12-01,Growth,E-Commerce,Paid Search,India,19,669.41,1,2026-11,492.09,492.09,0,0.8284,215.8,1747,9,0,4.56,0,Healthy,5905.08
+ACC-32168,ClientCorp 32168,2025-09-01,Enterprise,EdTech,Paid Search,United States,33,3104.97,1,2026-11,463.24,463.24,0,0.6263,303.9,1532,5,0,4.4,0,Healthy,5558.88
+ACC-32182,ClientCorp 32182,2024-11-23,Growth,E-Commerce,Inbound Content,United States,10,459.21,1,2026-11,446.59,446.59,0,0.8826,120.7,930,2,0,4.5,0,Healthy,5359.08
+ACC-32145,ClientCorp 32145,2024-12-04,Growth,EdTech,Inbound Content,United States,6,581.31,1,2026-11,438.45,438.45,0,0.8478,68.2,601,2,0,4.5,0,Healthy,5261.4
+ACC-30002,ClientCorp 30002,2025-11-15,Growth,FinTech,Paid Search,United States,17,830.66,1,2026-11,406.75,406.75,0,0.9186,202.3,1210,4,0,3.75,0,Healthy,4881.0
+ACC-30046,ClientCorp 30046,2025-07-20,Growth,Logistics,Inbound Content,United Kingdom,8,551.59,1,2026-11,385.44,385.44,0,0.9191,111.8,588,2,0,4.0,0,Healthy,4625.28
+ACC-30582,ClientCorp 30582,2024-09-13,Growth,HealthTech,Paid Search,United States,10,822.14,1,2026-11,376.22,376.22,0,0.8261,119.1,899,2,0,4.5,0,Healthy,4514.64
+ACC-30964,ClientCorp 30964,2024-10-04,Growth,E-Commerce,Inbound Content,India,15,554.33,1,2026-11,350.3,350.3,0,0.7449,171.5,1143,3,0,4.33,0,Healthy,4203.6
+ACC-31135,ClientCorp 31135,2024-12-27,Growth,Logistics,Inbound Content,Canada,6,548.25,1,2026-11,348.2,348.2,0,0.7609,60.4,502,5,0,3.8,0,Healthy,4178.4
+ACC-30512,ClientCorp 30512,2025-01-22,Growth,EdTech,Outbound Sales,Canada,17,783.49,1,2026-11,348.09,348.09,0,0.8389,209.1,1469,3,0,4.67,0,Healthy,4177.08
+ACC-30727,ClientCorp 30727,2025-06-27,Growth,Logistics,Product-Led,United States,12,522.49,1,2026-11,347.52,347.52,0,0.8658,159.1,908,2,0,5.0,0,Healthy,4170.24
+ACC-31847,ClientCorp 31847,2024-09-11,Growth,EdTech,Paid Search,United States,19,860.65,1,2026-11,345.01,282.66,0,0.9199,253.4,1741,8,0,4.5,0,Healthy,4140.12
+ACC-30876,ClientCorp 30876,2024-12-07,Growth,E-Commerce,Product-Led,United States,15,480.67,1,2026-11,342.9,342.9,0,0.7072,152.5,1170,2,0,4.0,0,Healthy,4114.8
+ACC-30411,ClientCorp 30411,2025-01-21,Growth,HealthTech,Inbound Content,India,8,458.28,1,2026-11,335.98,335.98,0,0.7174,77.3,584,3,0,4.33,0,Healthy,4031.76
+ACC-32043,ClientCorp 32043,2025-04-23,Growth,EdTech,Inbound Content,United Kingdom,10,408.56,1,2026-11,334.45,334.45,0,0.72,103.3,644,3,0,4.67,0,Healthy,4013.4
+ACC-31785,ClientCorp 31785,2025-09-26,Growth,FinTech,Partner Referral,Australia,6,514.9,1,2026-11,330.62,330.62,0,0.8222,68.3,310,2,0,4.5,0,Healthy,3967.44
+ACC-32038,ClientCorp 32038,2025-05-15,Growth,EdTech,Partner Referral,Canada,14,448.4,1,2026-11,328.28,328.28,0,0.9211,171.8,1200,4,0,4.5,0,Healthy,3939.36
+ACC-31526,ClientCorp 31526,2026-05-21,Growth,FinTech,Paid Search,Germany,19,732.3,1,2026-11,324.76,324.76,0,0.8346,263.3,552,1,0,4.0,0,Healthy,3897.12
+ACC-31661,ClientCorp 31661,2026-05-21,Growth,FinTech,Inbound Content,Germany,18,506.04,1,2026-11,323.22,323.22,0,0.7698,186.6,429,0,0,,0,Healthy,3878.64
+ACC-31884,ClientCorp 31884,2026-03-03,Growth,EdTech,Inbound Content,Canada,6,586.46,1,2026-11,321.59,321.59,0,0.8333,73.9,250,2,0,5.0,0,Healthy,3859.08
+ACC-30687,ClientCorp 30687,2025-04-14,Growth,EdTech,Inbound Content,United Kingdom,12,409.05,1,2026-11,318.75,318.75,0,0.8125,116.2,1018,3,0,4.67,0,Healthy,3825.0
+ACC-31220,ClientCorp 31220,2025-09-27,Growth,EdTech,Inbound Content,United States,7,571.35,1,2026-11,317.89,317.89,0,0.8476,78.5,525,1,0,5.0,0,Healthy,3814.68
+ACC-30922,ClientCorp 30922,2025-09-29,Growth,E-Commerce,Outbound Sales,United States,18,774.53,1,2026-11,317.82,317.82,0,0.8518,200.8,1005,2,0,4.0,0,Healthy,3813.84
+ACC-31388,ClientCorp 31388,2026-04-13,Growth,Logistics,Inbound Content,United States,18,552.82,1,2026-11,316.82,316.82,0,0.8819,229.4,525,0,0,,0,Healthy,3801.84
+ACC-30126,ClientCorp 30126,2025-03-06,Growth,EdTech,Paid Search,United States,17,774.5,1,2026-11,315.35,315.35,0,0.6835,154.7,1115,1,0,3.0,0,Healthy,3784.2
+ACC-30573,ClientCorp 30573,2025-12-03,Growth,FinTech,Outbound Sales,United States,9,1013.58,1,2026-11,313.5,313.5,0,0.7963,96.6,406,2,0,5.0,0,Healthy,3762.0
+ACC-31547,ClientCorp 31547,2025-05-22,Growth,E-Commerce,Product-Led,India,16,432.41,1,2026-11,311.26,311.26,0,0.8816,202.8,1234,3,0,4.67,0,Healthy,3735.12
+ACC-30576,ClientCorp 30576,2026-05-23,Growth,E-Commerce,Partner Referral,United States,18,468.41,1,2026-11,311.17,311.17,0,0.7064,170.9,440,0,0,,0,Healthy,3734.04
+ACC-30345,ClientCorp 30345,2025-08-12,Growth,EdTech,Inbound Content,Australia,13,407.83,1,2026-11,310.33,310.33,0,0.6635,112.4,579,2,0,5.0,0,Healthy,3723.96
+ACC-31623,ClientCorp 31623,2025-11-02,Growth,Logistics,Inbound Content,United Kingdom,8,444.02,1,2026-11,309.44,262.49,0,0.75,81.9,284,1,0,4.0,0,Healthy,3713.28
+ACC-31352,ClientCorp 31352,2025-11-05,Growth,EdTech,Paid Search,United States,17,778.58,1,2026-11,308.84,308.84,0,0.6018,110.0,619,2,0,4.0,0,Healthy,3706.08
+ACC-31391,ClientCorp 31391,2025-08-19,Growth,Logistics,Partner Referral,Germany,12,562.42,1,2026-11,302.14,302.14,0,0.7969,111.8,693,3,0,3.67,0,Healthy,3625.68
+ACC-30908,ClientCorp 30908,2025-12-23,Growth,EdTech,Partner Referral,United States,6,545.87,1,2026-11,299.37,299.37,0,0.7084,58.3,215,0,0,,0,Healthy,3592.44
+ACC-31199,ClientCorp 31199,2025-07-27,Growth,FinTech,Partner Referral,United Kingdom,16,566.73,1,2026-11,299.22,299.22,0,0.8676,188.8,1115,4,0,4.25,0,Healthy,3590.64
+ACC-30012,ClientCorp 30012,2026-07-28,Growth,FinTech,Outbound Sales,United States,11,920.28,1,2026-11,297.44,297.44,0,0.9091,144.8,221,0,0,,0,Healthy,3569.28
+ACC-31299,ClientCorp 31299,2026-05-02,Growth,FinTech,Partner Referral,India,18,398.37,1,2026-11,297.08,297.08,0,0.6825,176.4,435,2,0,4.0,0,Healthy,3564.96
+ACC-30521,ClientCorp 30521,2025-02-19,Growth,Logistics,Partner Referral,Canada,15,408.65,1,2026-11,293.42,293.42,0,0.7303,150.4,1116,1,0,4.0,0,Healthy,3521.04
+ACC-30275,ClientCorp 30275,2024-09-17,Growth,HealthTech,Outbound Sales,Germany,16,995.56,1,2026-11,292.88,292.88,0,0.6603,154.7,1166,3,0,4.33,0,Healthy,3514.56
+ACC-31392,ClientCorp 31392,2025-10-16,Growth,FinTech,Outbound Sales,United States,11,976.15,1,2026-11,291.87,291.87,0,0.9091,109.9,661,2,0,3.5,0,Healthy,3502.44
+ACC-31469,ClientCorp 31469,2025-12-06,Growth,EdTech,Inbound Content,United Kingdom,13,511.36,1,2026-11,291.65,238.0,0,0.8205,177.7,774,1,0,4.0,0,Healthy,3499.8
+ACC-30356,ClientCorp 30356,2026-05-20,Growth,E-Commerce,Outbound Sales,Australia,8,803.35,1,2026-11,288.77,288.77,0,0.8571,98.0,218,1,0,4.0,0,Healthy,3465.24
+ACC-30766,ClientCorp 30766,2026-04-20,Growth,EdTech,Inbound Content,United Kingdom,11,430.29,1,2026-11,288.5,288.5,0,0.8523,112.8,365,0,0,,0,Healthy,3462.0
+ACC-31542,ClientCorp 31542,2025-03-31,Growth,EdTech,Partner Referral,United States,11,454.03,1,2026-11,284.55,284.55,0,0.6624,96.6,817,2,0,4.0,0,Healthy,3414.6
+ACC-31583,ClientCorp 31583,2025-12-05,Growth,EdTech,Outbound Sales,United States,14,1010.08,1,2026-11,284.06,284.06,0,0.8155,126.7,604,0,0,,0,Healthy,3408.72
+ACC-30509,ClientCorp 30509,2025-09-17,Growth,E-Commerce,Partner Referral,Canada,14,561.02,1,2026-11,283.43,283.43,0,0.8524,164.4,580,2,0,3.5,0,Healthy,3401.16
+ACC-30567,ClientCorp 30567,2026-05-03,Growth,HealthTech,Product-Led,Australia,11,478.68,1,2026-11,282.82,282.82,0,0.7403,121.0,295,0,0,,0,Healthy,3393.84
+ACC-31410,ClientCorp 31410,2026-06-08,Growth,E-Commerce,Paid Search,Germany,14,737.86,1,2026-11,281.71,241.0,0,0.9048,179.8,310,3,0,4.0,0,Healthy,3380.52
+ACC-31365,ClientCorp 31365,2026-03-25,Growth,HealthTech,Paid Search,United States,7,758.53,1,2026-11,280.08,280.08,0,0.9206,100.4,287,2,0,4.5,0,Healthy,3360.96
+ACC-31317,ClientCorp 31317,2024-09-12,Growth,E-Commerce,Inbound Content,Australia,14,586.98,1,2026-11,279.43,279.43,0,0.8478,158.2,1150,6,0,4.2,0,Healthy,3353.16
+ACC-31787,ClientCorp 31787,2026-02-15,Growth,HealthTech,Paid Search,United States,14,878.72,1,2026-11,275.59,275.59,0,0.7072,125.9,326,3,0,5.0,0,Healthy,3307.08
+ACC-31319,ClientCorp 31319,2026-08-29,Growth,HealthTech,Product-Led,United States,7,401.53,1,2026-11,274.92,274.92,0,0.9643,85.5,121,0,0,,0,Healthy,3299.04
+ACC-31402,ClientCorp 31402,2026-05-09,Growth,HealthTech,Partner Referral,United States,7,505.3,1,2026-11,274.33,274.33,0,0.7347,54.6,147,4,0,4.75,0,Healthy,3291.96
+ACC-30462,ClientCorp 30462,2026-02-08,Growth,FinTech,Paid Search,United Kingdom,13,752.24,1,2026-11,274.3,274.3,0,0.7462,127.4,409,0,0,,0,Healthy,3291.6
+ACC-31441,ClientCorp 31441,2026-06-26,Growth,E-Commerce,Partner Referral,Canada,9,457.67,1,2026-11,273.62,273.62,0,0.7037,91.5,174,0,0,,0,Healthy,3283.44
+ACC-31002,ClientCorp 31002,2026-08-10,Growth,Logistics,Paid Search,United States,14,891.11,1,2026-11,270.0,270.0,0,0.8214,192.0,244,1,0,4.0,0,Healthy,3240.0
+ACC-31678,ClientCorp 31678,2024-12-19,Growth,EdTech,Partner Referral,Canada,6,481.47,1,2026-11,269.43,269.43,0,0.9203,79.8,560,0,0,,0,Healthy,3233.16
+ACC-30757,ClientCorp 30757,2026-08-20,Growth,FinTech,Paid Search,United States,13,830.55,1,2026-11,269.36,269.36,0,0.8462,124.8,194,0,0,,0,Healthy,3232.32
+ACC-32065,ClientCorp 32065,2026-07-08,Growth,Logistics,Inbound Content,Germany,10,571.25,1,2026-11,268.4,268.4,0,0.86,117.6,216,0,0,,0,Healthy,3220.8
+ACC-30994,ClientCorp 30994,2025-06-10,Growth,FinTech,Inbound Content,Germany,12,457.02,1,2026-11,267.68,267.68,0,0.6759,113.0,554,4,0,4.33,0,Healthy,3212.16
+ACC-31395,ClientCorp 31395,2026-03-01,Growth,E-Commerce,Paid Search,United States,10,623.03,1,2026-11,267.3,267.3,0,0.6667,71.8,290,1,0,5.0,0,Healthy,3207.6
+ACC-30244,ClientCorp 30244,2026-04-20,Growth,E-Commerce,Partner Referral,United States,6,569.76,1,2026-11,262.36,262.36,0,0.875,68.1,159,0,0,,0,Healthy,3148.32
+ACC-30022,ClientCorp 30022,2026-01-12,Growth,FinTech,Paid Search,United States,11,761.72,1,2026-11,260.55,260.55,0,0.876,129.1,373,3,0,4.0,0,Healthy,3126.6
+ACC-30347,ClientCorp 30347,2025-07-08,Growth,HealthTech,Outbound Sales,United Kingdom,19,782.85,1,2026-11,256.0,256.0,0,0.7306,223.9,1062,3,0,4.33,0,Healthy,3072.0
+ACC-31167,ClientCorp 31167,2026-08-29,Growth,E-Commerce,Paid Search,United Kingdom,19,728.53,1,2026-11,256.0,256.0,0,0.5658,193.0,209,2,0,4.5,0,Healthy,3072.0
+ACC-31201,ClientCorp 31201,2026-07-10,Growth,HealthTech,Partner Referral,United States,19,432.48,1,2026-11,256.0,256.0,0,0.9158,237.8,360,0,0,,0,Healthy,3072.0
+ACC-31591,ClientCorp 31591,2026-06-13,Growth,E-Commerce,Inbound Content,United Kingdom,19,515.85,1,2026-11,256.0,256.0,0,0.693,175.8,311,0,0,,0,Healthy,3072.0
+ACC-32112,ClientCorp 32112,2026-08-02,Growth,EdTech,Paid Search,Canada,19,773.34,1,2026-11,256.0,256.0,0,0.6053,166.3,163,0,0,,0,Healthy,3072.0
+ACC-31568,ClientCorp 31568,2026-04-27,Growth,Logistics,Outbound Sales,Germany,8,714.98,1,2026-11,254.73,254.73,0,0.5781,63.5,137,2,0,4.0,0,Healthy,3056.76
+ACC-30513,ClientCorp 30513,2025-10-01,Growth,E-Commerce,Partner Referral,United States,7,575.92,1,2026-11,254.12,254.12,0,0.8061,91.1,450,2,0,4.0,0,Healthy,3049.44
+ACC-31008,ClientCorp 31008,2025-10-14,Growth,FinTech,Product-Led,Germany,12,483.62,1,2026-11,253.58,253.58,0,0.6429,89.5,478,0,0,,0,Healthy,3042.96
+ACC-30495,ClientCorp 30495,2026-06-30,Growth,EdTech,Inbound Content,Canada,18,511.52,1,2026-11,253.0,253.0,0,0.7778,226.8,485,0,0,,0,Healthy,3036.0
+ACC-30616,ClientCorp 30616,2024-11-06,Growth,HealthTech,Paid Search,United States,18,704.26,1,2026-11,253.0,253.0,0,0.6232,161.2,1088,5,0,4.4,0,Healthy,3036.0
+ACC-31490,ClientCorp 31490,2026-06-26,Growth,HealthTech,Product-Led,Germany,18,563.2,1,2026-11,253.0,253.0,0,0.6852,204.8,404,2,0,4.0,0,Healthy,3036.0
+ACC-31976,ClientCorp 31976,2025-08-28,Growth,Logistics,Paid Search,Canada,18,686.55,1,2026-11,253.0,253.0,0,0.757,182.1,891,2,0,4.0,0,Healthy,3036.0
+ACC-30075,ClientCorp 30075,2026-03-19,Growth,Logistics,Product-Led,Australia,19,456.1,1,2026-11,252.49,290.55,0,0.8655,220.0,658,0,0,,0,Healthy,3029.88
+ACC-31529,ClientCorp 31529,2026-03-09,Growth,Logistics,Outbound Sales,United Kingdom,15,802.69,1,2026-11,250.38,250.38,0,0.9407,209.8,569,1,0,5.0,0,Healthy,3004.56
+ACC-30362,ClientCorp 30362,2026-07-13,Growth,HealthTech,Inbound Content,India,17,524.68,1,2026-11,250.0,250.0,0,0.9294,248.2,410,0,0,,0,Healthy,3000.0
+ACC-30759,ClientCorp 30759,2026-03-27,Growth,EdTech,Inbound Content,United States,17,433.77,1,2026-11,250.0,250.0,0,0.8693,205.3,597,0,0,,0,Healthy,3000.0
+ACC-30827,ClientCorp 30827,2026-09-07,Growth,Logistics,Outbound Sales,United States,17,1012.36,1,2026-11,250.0,250.0,0,0.7843,168.7,149,0,0,,0,Healthy,3000.0
+ACC-31076,ClientCorp 31076,2026-05-30,Growth,HealthTech,Paid Search,Canada,17,825.11,1,2026-11,250.0,250.0,0,0.6471,131.7,371,2,0,4.0,0,Healthy,3000.0
+ACC-31385,ClientCorp 31385,2026-08-29,Growth,FinTech,Product-Led,United States,17,527.3,1,2026-11,250.0,250.0,0,0.853,267.0,193,1,0,5.0,0,Healthy,3000.0
+ACC-31851,ClientCorp 31851,2026-07-13,Growth,EdTech,Inbound Content,Canada,17,535.87,1,2026-11,250.0,250.0,0,0.8118,182.8,383,0,0,,0,Healthy,3000.0
+ACC-31041,ClientCorp 31041,2025-10-13,Growth,Logistics,Partner Referral,United States,7,562.9,1,2026-11,248.23,248.23,0,0.7347,76.2,329,1,0,5.0,0,Healthy,2978.76
+ACC-31879,ClientCorp 31879,2025-07-19,Growth,FinTech,Product-Led,Canada,10,504.21,1,2026-11,247.84,247.84,0,0.8294,120.1,651,2,0,4.0,0,Healthy,2974.08
+ACC-30097,ClientCorp 30097,2026-08-30,Growth,EdTech,Inbound Content,Canada,16,404.24,1,2026-11,247.0,247.0,0,0.6094,154.5,178,1,0,5.0,0,Healthy,2964.0
+ACC-30300,ClientCorp 30300,2026-06-22,Growth,FinTech,Inbound Content,United Kingdom,16,430.42,1,2026-11,247.0,247.0,0,0.7813,186.7,438,1,0,4.0,0,Healthy,2964.0
+ACC-30633,ClientCorp 30633,2026-09-01,Growth,E-Commerce,Product-Led,United Kingdom,16,400.33,1,2026-11,247.0,247.0,0,0.6875,143.0,211,1,0,4.0,0,Healthy,2964.0
+ACC-30734,ClientCorp 30734,2026-06-03,Growth,HealthTech,Product-Led,United Kingdom,16,420.1,1,2026-11,247.0,247.0,0,0.9479,241.2,505,0,0,,0,Healthy,2964.0
+ACC-31997,ClientCorp 31997,2024-11-14,Growth,EdTech,Outbound Sales,India,16,690.94,1,2026-11,247.0,247.0,0,0.6033,137.9,988,4,0,4.5,0,Healthy,2964.0
+ACC-32008,ClientCorp 32008,2026-05-07,Growth,Logistics,Inbound Content,United Kingdom,16,416.13,1,2026-11,247.0,247.0,0,0.7679,165.3,466,2,0,3.0,0,Healthy,2964.0
+ACC-30130,ClientCorp 30130,2026-07-07,Growth,FinTech,Outbound Sales,United States,15,980.8,1,2026-11,244.0,244.0,0,0.8533,233.2,377,2,0,5.0,0,Healthy,2928.0
+ACC-30227,ClientCorp 30227,2026-06-08,Growth,E-Commerce,Outbound Sales,United States,15,721.45,1,2026-11,244.0,244.0,0,0.6778,150.2,327,2,0,4.0,0,Healthy,2928.0
+ACC-31650,ClientCorp 31650,2026-06-05,Growth,FinTech,Paid Search,United States,15,835.11,1,2026-11,244.0,244.0,0,0.6,121.3,250,0,0,,0,Healthy,2928.0
+ACC-31269,ClientCorp 31269,2025-08-18,Growth,HealthTech,Product-Led,United States,8,579.13,1,2026-11,243.89,243.89,0,0.75,91.2,385,2,0,4.5,0,Healthy,2926.68
+ACC-30171,ClientCorp 30171,2025-10-26,Growth,EdTech,Paid Search,Australia,14,873.77,1,2026-11,241.0,241.0,0,0.6684,133.1,541,4,0,4.0,0,Healthy,2892.0
+ACC-30761,ClientCorp 30761,2026-09-08,Growth,FinTech,Inbound Content,United States,14,421.7,1,2026-11,241.0,241.0,0,0.7381,156.3,118,0,0,,0,Healthy,2892.0
+ACC-30820,ClientCorp 30820,2026-09-04,Growth,HealthTech,Paid Search,United Kingdom,14,734.63,1,2026-11,241.0,241.0,0,0.5476,105.0,131,0,0,,0,Healthy,2892.0
+ACC-30020,ClientCorp 30020,2026-08-19,Growth,HealthTech,Partner Referral,Germany,13,421.12,1,2026-11,238.0,238.0,0,0.5962,112.0,176,1,0,4.0,0,Healthy,2856.0
+ACC-30458,ClientCorp 30458,2026-04-04,Growth,EdTech,Product-Led,United States,13,586.47,1,2026-11,238.0,238.0,0,0.577,109.0,255,1,0,4.0,0,Healthy,2856.0
+ACC-30826,ClientCorp 30826,2026-05-06,Growth,HealthTech,Outbound Sales,United States,13,826.56,1,2026-11,238.0,238.0,0,0.8682,152.4,448,0,0,,0,Healthy,2856.0
+ACC-30929,ClientCorp 30929,2026-07-28,Growth,EdTech,Inbound Content,United States,13,578.6,1,2026-11,238.0,238.0,0,0.6,89.4,200,1,0,5.0,0,Healthy,2856.0
+ACC-31865,ClientCorp 31865,2025-10-19,Growth,FinTech,Paid Search,United States,13,785.28,1,2026-11,238.0,238.0,0,0.7527,140.9,589,1,0,4.0,0,Healthy,2856.0
+ACC-31515,ClientCorp 31515,2025-07-11,Growth,FinTech,Outbound Sales,India,17,699.46,1,2026-11,235.55,235.55,0,0.7889,177.7,1162,0,0,,0,Healthy,2826.6
+ACC-30098,ClientCorp 30098,2026-03-25,Growth,EdTech,Paid Search,United States,18,805.57,1,2026-11,235.27,235.27,0,0.7778,159.3,584,1,0,4.0,0,Healthy,2823.24
+ACC-30187,ClientCorp 30187,2026-08-22,Growth,E-Commerce,Inbound Content,India,12,565.89,1,2026-11,235.0,235.0,0,0.6042,127.3,99,0,0,,0,Healthy,2820.0
+ACC-31794,ClientCorp 31794,2026-08-09,Growth,FinTech,Product-Led,Germany,12,580.87,1,2026-11,235.0,235.0,0,0.5833,124.3,157,0,0,,0,Healthy,2820.0
+ACC-30367,ClientCorp 30367,2025-11-16,Growth,FinTech,Inbound Content,India,12,500.34,1,2026-11,233.64,233.64,0,0.7372,111.2,541,1,0,4.0,0,Healthy,2803.68
+ACC-30933,ClientCorp 30933,2025-09-09,Growth,E-Commerce,Outbound Sales,United States,11,699.51,1,2026-11,233.07,233.07,0,0.6243,86.7,529,1,0,5.0,0,Healthy,2796.84
+ACC-32123,ClientCorp 32123,2026-01-19,Growth,E-Commerce,Inbound Content,United States,7,502.68,1,2026-11,232.16,304.64,0,0.8571,83.6,277,2,0,4.0,0,Healthy,2785.92
+ACC-30943,ClientCorp 30943,2026-08-23,Growth,Logistics,Inbound Content,United States,11,587.76,1,2026-11,232.0,232.0,0,0.7955,117.0,180,1,0,4.0,0,Healthy,2784.0
+ACC-31393,ClientCorp 31393,2026-05-16,Growth,EdTech,Paid Search,United States,11,777.16,1,2026-11,232.0,232.0,0,0.8182,121.1,199,4,0,4.5,0,Healthy,2784.0
+ACC-32002,ClientCorp 32002,2025-08-14,Growth,E-Commerce,Outbound Sales,India,11,902.82,1,2026-11,232.0,232.0,0,0.7159,112.3,539,1,0,4.0,0,Healthy,2784.0
+ACC-30092,ClientCorp 30092,2026-05-11,Growth,FinTech,Partner Referral,United States,10,412.83,1,2026-11,229.0,229.0,0,0.7,111.3,204,0,0,,0,Healthy,2748.0
+ACC-30176,ClientCorp 30176,2026-06-06,Growth,Logistics,Partner Referral,United States,10,495.48,1,2026-11,229.0,229.0,0,0.6833,100.8,233,2,0,3.5,0,Healthy,2748.0
+ACC-30202,ClientCorp 30202,2026-05-24,Growth,EdTech,Paid Search,United States,10,893.33,1,2026-11,229.0,229.0,0,0.7,93.6,186,0,0,,0,Healthy,2748.0
+ACC-30412,ClientCorp 30412,2026-02-16,Growth,FinTech,Paid Search,India,10,907.2,1,2026-11,229.0,229.0,0,0.82,117.2,475,1,0,4.0,0,Healthy,2748.0
+ACC-30547,ClientCorp 30547,2026-08-22,Growth,FinTech,Product-Led,United States,10,543.83,1,2026-11,229.0,229.0,0,0.575,106.0,60,0,0,,0,Healthy,2748.0
+ACC-30850,ClientCorp 30850,2026-07-12,Growth,HealthTech,Inbound Content,United States,10,445.94,1,2026-11,229.0,229.0,0,0.66,81.0,157,2,0,4.5,0,Healthy,2748.0
+ACC-30026,ClientCorp 30026,2025-07-24,Growth,E-Commerce,Product-Led,United Kingdom,10,490.14,1,2026-11,227.25,227.25,0,0.8294,98.9,732,0,0,,0,Healthy,2727.0
+ACC-30138,ClientCorp 30138,2026-05-15,Growth,HealthTech,Inbound Content,United Kingdom,9,456.46,1,2026-11,226.0,226.0,0,0.7619,88.3,261,2,0,4.5,0,Healthy,2712.0
+ACC-30433,ClientCorp 30433,2026-02-09,Growth,FinTech,Product-Led,Canada,9,484.86,1,2026-11,226.0,226.0,0,0.8889,109.9,342,2,0,4.5,0,Healthy,2712.0
+ACC-30617,ClientCorp 30617,2026-06-25,Growth,E-Commerce,Product-Led,Australia,9,468.87,1,2026-11,226.0,226.0,0,0.8704,121.2,258,2,0,4.5,0,Healthy,2712.0
+ACC-31304,ClientCorp 31304,2026-04-20,Growth,HealthTech,Inbound Content,United States,9,501.12,1,2026-11,226.0,226.0,0,0.9167,130.3,306,2,0,5.0,0,Healthy,2712.0
+ACC-31848,ClientCorp 31848,2026-03-20,Growth,E-Commerce,Outbound Sales,United States,9,882.81,1,2026-11,226.0,226.0,0,0.6297,87.0,244,0,0,,0,Healthy,2712.0
+ACC-32074,ClientCorp 32074,2026-08-02,Growth,EdTech,Partner Referral,Australia,9,589.41,1,2026-11,226.0,226.0,0,0.75,100.8,171,0,0,,0,Healthy,2712.0
+ACC-31283,ClientCorp 31283,2026-04-01,Growth,E-Commerce,Outbound Sales,United States,19,792.99,1,2026-11,225.11,225.11,0,0.6513,166.4,452,3,0,4.67,0,Healthy,2701.32
+ACC-31486,ClientCorp 31486,2025-08-01,Growth,E-Commerce,Product-Led,United States,19,472.08,1,2026-11,224.34,256.0,0,0.602,162.0,732,3,0,4.0,0,Healthy,2692.08
+ACC-30945,ClientCorp 30945,2025-12-01,Growth,FinTech,Outbound Sales,United States,18,982.41,1,2026-11,223.89,223.89,0,0.6065,140.4,618,0,0,,0,Healthy,2686.68
+ACC-30381,ClientCorp 30381,2025-09-19,Growth,HealthTech,Inbound Content,United States,19,537.83,1,2026-11,223.32,223.32,0,0.6421,140.5,906,6,0,4.5,0,Healthy,2679.84
+ACC-30119,ClientCorp 30119,2026-05-12,Growth,FinTech,Outbound Sales,United Kingdom,8,838.56,1,2026-11,223.0,223.0,0,0.6964,65.1,174,3,0,4.67,0,Healthy,2676.0
+ACC-31929,ClientCorp 31929,2026-05-30,Growth,EdTech,Partner Referral,Germany,8,500.72,1,2026-11,223.0,223.0,0,0.625,78.4,171,0,0,,0,Healthy,2676.0
+ACC-31972,ClientCorp 31972,2025-09-08,Growth,HealthTech,Paid Search,United Kingdom,8,633.54,1,2026-11,223.0,223.0,0,0.55,67.1,260,2,0,4.0,0,Healthy,2676.0
+ACC-32089,ClientCorp 32089,2026-05-24,Growth,HealthTech,Product-Led,India,8,569.91,1,2026-11,223.0,223.0,0,0.625,82.7,212,1,0,4.0,0,Healthy,2676.0
+ACC-30149,ClientCorp 30149,2026-02-18,Growth,E-Commerce,Inbound Content,United States,13,504.82,1,2026-11,221.87,221.87,0,0.8462,174.9,458,1,0,,0,Healthy,2662.44
+ACC-30264,ClientCorp 30264,2026-05-23,Growth,EdTech,Outbound Sales,United Kingdom,7,760.31,1,2026-11,220.0,220.0,0,0.8979,103.3,264,1,0,4.0,0,Healthy,2640.0
+ACC-30317,ClientCorp 30317,2026-08-07,Growth,EdTech,Inbound Content,Australia,7,411.3,1,2026-11,220.0,220.0,0,0.7143,70.8,57,0,0,,0,Healthy,2640.0
+ACC-30856,ClientCorp 30856,2025-04-12,Growth,FinTech,Product-Led,United Kingdom,7,581.28,1,2026-11,220.0,220.0,0,0.8428,84.1,549,4,0,4.5,0,Healthy,2640.0
+ACC-31840,ClientCorp 31840,2026-02-25,Growth,Logistics,Inbound Content,United States,11,435.05,1,2026-11,219.32,219.32,0,0.8364,129.6,384,1,0,5.0,0,Healthy,2631.84
+ACC-30657,ClientCorp 30657,2026-05-24,Growth,E-Commerce,Inbound Content,Canada,17,457.75,1,2026-11,218.97,218.97,0,0.7479,187.3,454,0,0,,0,Healthy,2627.64
+ACC-31819,ClientCorp 31819,2026-06-02,Growth,HealthTech,Outbound Sales,United States,17,990.91,1,2026-11,217.08,250.0,0,0.7451,215.3,316,0,0,,0,Healthy,2604.96
+ACC-30042,ClientCorp 30042,2025-10-21,Growth,Logistics,Outbound Sales,United States,6,968.31,1,2026-11,217.0,217.0,0,0.5953,50.6,298,2,0,4.5,0,Healthy,2604.0
+ACC-30804,ClientCorp 30804,2026-08-14,Growth,EdTech,Paid Search,United States,6,898.41,1,2026-11,217.0,217.0,0,0.7084,59.8,82,1,0,4.0,0,Healthy,2604.0
+ACC-30971,ClientCorp 30971,2026-08-13,Growth,Logistics,Outbound Sales,United States,6,710.32,1,2026-11,217.0,217.0,0,0.625,49.0,66,0,0,,0,Healthy,2604.0
+ACC-31280,ClientCorp 31280,2025-09-30,Growth,E-Commerce,Inbound Content,Germany,6,559.47,1,2026-11,217.0,217.0,0,0.6222,52.9,282,2,0,5.0,0,Healthy,2604.0
+ACC-31331,ClientCorp 31331,2025-01-20,Growth,HealthTech,Product-Led,United Kingdom,6,563.41,1,2026-11,216.69,216.69,0,0.6087,50.3,409,2,0,4.0,0,Healthy,2600.28
+ACC-31537,ClientCorp 31537,2026-05-29,Growth,HealthTech,Outbound Sales,United States,17,969.36,1,2026-11,215.67,215.67,0,0.7479,240.7,433,0,0,,0,Healthy,2588.04
+ACC-30107,ClientCorp 30107,2026-08-28,Growth,E-Commerce,Product-Led,Germany,14,454.16,1,2026-11,213.3,241.0,0,0.7143,131.8,190,0,0,,0,Healthy,2559.6
+ACC-32053,ClientCorp 32053,2026-05-19,Growth,HealthTech,Inbound Content,United Kingdom,6,514.63,1,2026-11,213.26,254.96,0,0.7381,56.9,137,1,0,4.0,0,Healthy,2559.12
+ACC-31070,ClientCorp 31070,2026-03-05,Growth,Logistics,Partner Referral,Canada,15,480.56,1,2026-11,213.0,213.0,0,0.8074,218.4,423,0,0,,0,Healthy,2556.0
+ACC-31311,ClientCorp 31311,2025-11-29,Growth,E-Commerce,Product-Led,India,7,559.97,1,2026-11,212.09,212.09,0,0.7143,64.2,263,3,0,4.33,0,Healthy,2545.08
+ACC-31205,ClientCorp 31205,2026-08-22,Growth,HealthTech,Inbound Content,United States,13,444.5,1,2026-11,212.04,238.0,0,0.6923,117.5,156,0,0,,0,Healthy,2544.48
+ACC-30230,ClientCorp 30230,2026-08-02,Growth,HealthTech,Inbound Content,United States,18,466.66,1,2026-11,204.0,204.0,0,0.5834,158.0,238,0,0,,0,Healthy,2448.0
+ACC-30946,ClientCorp 30946,2026-08-05,Growth,FinTech,Inbound Content,Canada,15,585.71,1,2026-11,203.27,203.27,0,0.6834,171.5,182,0,0,,0,Healthy,2439.24
+ACC-30174,ClientCorp 30174,2025-05-06,Growth,EdTech,Outbound Sales,United Kingdom,17,899.37,1,2026-11,202.63,202.63,0,0.6966,165.4,1089,1,0,4.0,0,Healthy,2431.56
+ACC-30093,ClientCorp 30093,2026-07-20,Growth,EdTech,Inbound Content,Canada,15,403.61,1,2026-11,201.17,201.17,0,0.6,110.6,253,0,0,,0,Healthy,2414.04
+ACC-31235,ClientCorp 31235,2025-11-29,Growth,EdTech,Product-Led,United States,13,451.42,1,2026-11,200.57,200.57,0,0.9053,165.4,679,0,0,,0,Healthy,2406.84
+ACC-31782,ClientCorp 31782,2025-04-14,Growth,E-Commerce,Inbound Content,United States,9,483.25,1,2026-11,199.35,199.35,0,0.9111,97.7,671,2,0,4.5,0,Healthy,2392.2
+ACC-30655,ClientCorp 30655,2026-02-23,Growth,Logistics,Product-Led,India,10,489.62,1,2026-11,198.51,198.51,0,0.6,75.9,282,3,0,4.33,0,Healthy,2382.12
+ACC-32111,ClientCorp 32111,2026-07-08,Growth,FinTech,Product-Led,United Kingdom,9,451.06,1,2026-11,198.49,226.0,0,0.7556,88.6,170,1,0,4.0,0,Healthy,2381.88
+ACC-31228,ClientCorp 31228,2026-04-30,Growth,HealthTech,Product-Led,Canada,18,476.25,1,2026-11,195.06,195.06,0,0.8472,231.1,537,1,0,5.0,0,Healthy,2340.72
+ACC-30684,ClientCorp 30684,2026-08-07,Growth,HealthTech,Paid Search,United Kingdom,7,779.96,1,2026-11,192.18,220.0,0,0.6429,46.3,75,2,0,4.5,0,Healthy,2306.16
+ACC-31836,ClientCorp 31836,2026-04-26,Growth,EdTech,Partner Referral,United States,14,398.89,1,2026-11,192.08,192.08,0,0.6786,152.5,275,4,0,4.0,0,Healthy,2304.96
+ACC-31421,ClientCorp 31421,2025-08-13,Growth,HealthTech,Inbound Content,Australia,16,423.65,1,2026-11,190.83,190.83,0,0.6406,145.4,863,3,0,4.67,0,Healthy,2289.96
+ACC-31436,ClientCorp 31436,2025-07-31,Growth,EdTech,Outbound Sales,United States,17,958.71,1,2026-11,190.3,190.3,0,0.6886,169.2,907,5,0,4.4,0,Healthy,2283.6
+ACC-30802,ClientCorp 30802,2025-10-15,Growth,HealthTech,Outbound Sales,United States,13,737.21,1,2026-11,190.19,190.19,0,0.8187,162.6,721,1,0,4.0,0,Healthy,2282.28
+ACC-30837,ClientCorp 30837,2026-02-15,Growth,HealthTech,Product-Led,United Kingdom,13,568.2,1,2026-11,190.16,190.16,0,0.8923,152.9,645,0,0,,0,Healthy,2281.92
+ACC-31658,ClientCorp 31658,2026-07-31,Growth,FinTech,Inbound Content,United States,10,567.91,1,2026-11,189.69,189.69,0,0.78,99.0,140,0,0,,0,Healthy,2276.28
+ACC-30976,ClientCorp 30976,2025-11-22,Growth,Logistics,Outbound Sales,Australia,9,870.86,1,2026-11,187.3,187.3,0,0.8889,93.2,515,5,0,4.0,0,Healthy,2247.6
+ACC-31855,ClientCorp 31855,2025-05-28,Growth,Logistics,Paid Search,United States,6,843.13,1,2026-11,186.61,186.61,0,0.6755,59.6,307,2,0,5.0,0,Healthy,2239.32
+ACC-30783,ClientCorp 30783,2025-04-17,Growth,E-Commerce,Inbound Content,United Kingdom,14,400.87,1,2026-11,185.27,241.0,0,0.65,140.0,767,4,0,4.25,0,Healthy,2223.24
+ACC-31609,ClientCorp 31609,2026-07-20,Growth,FinTech,Inbound Content,India,9,564.48,1,2026-11,184.56,184.56,0,0.6222,83.6,108,0,0,,0,Healthy,2214.72
+ACC-30689,ClientCorp 30689,2026-03-21,Growth,HealthTech,Inbound Content,Germany,14,549.7,1,2026-11,184.18,184.18,0,0.6667,130.4,489,0,0,,0,Healthy,2210.16
+ACC-32133,ClientCorp 32133,2025-10-30,Growth,EdTech,Partner Referral,India,19,490.0,1,2026-11,183.71,183.71,0,0.5489,123.9,769,1,0,4.0,0,Healthy,2204.52
+ACC-30762,ClientCorp 30762,2025-12-10,Growth,E-Commerce,Paid Search,United States,6,735.68,1,2026-11,183.65,183.65,0,0.625,55.8,210,2,0,5.0,0,Healthy,2203.8
+ACC-31252,ClientCorp 31252,2025-05-14,Growth,HealthTech,Outbound Sales,India,15,938.14,1,2026-11,183.27,183.27,0,0.6842,122.7,1026,1,0,4.0,0,Healthy,2199.24
+ACC-30973,ClientCorp 30973,2026-04-06,Growth,Logistics,Product-Led,United Kingdom,15,402.34,1,2026-11,183.12,183.12,0,0.725,154.4,462,1,0,5.0,0,Healthy,2197.44
+ACC-30172,ClientCorp 30172,2026-06-11,Growth,FinTech,Paid Search,United States,13,743.62,1,2026-11,182.92,182.92,0,0.8077,130.7,330,0,0,,0,Healthy,2195.04
+ACC-30731,ClientCorp 30731,2024-09-15,Starter,E-Commerce,Inbound Content,United States,4,134.74,1,2026-11,182.51,155.3,0,0.8152,40.7,359,4,0,4.75,0,Healthy,2190.12
+ACC-31749,ClientCorp 31749,2025-07-28,Growth,HealthTech,Inbound Content,United States,14,489.25,1,2026-11,180.89,180.89,0,0.7605,150.7,840,5,0,4.6,0,Healthy,2170.68
+ACC-30216,ClientCorp 30216,2025-02-19,Growth,EdTech,Outbound Sales,Germany,8,700.1,1,2026-11,176.68,176.68,0,0.8466,96.0,733,5,0,4.2,0,Healthy,2120.16
+ACC-30801,ClientCorp 30801,2026-08-03,Growth,EdTech,Inbound Content,United States,6,490.45,1,2026-11,174.37,174.37,0,0.6667,67.3,79,0,0,,0,Healthy,2092.44
+ACC-30597,ClientCorp 30597,2024-11-15,Growth,Logistics,Outbound Sales,Germany,7,770.72,1,2026-11,171.46,171.46,0,0.6584,60.3,402,1,0,4.0,0,Healthy,2057.52
+ACC-31900,ClientCorp 31900,2025-04-22,Growth,E-Commerce,Partner Referral,Australia,19,533.4,1,2026-11,169.73,169.73,0,0.6421,181.2,1004,3,0,4.0,0,Healthy,2036.76
+ACC-31673,ClientCorp 31673,2025-08-23,Growth,FinTech,Inbound Content,Australia,11,419.08,1,2026-11,169.36,169.36,0,0.9034,149.5,689,0,0,,0,Healthy,2032.32
+ACC-31778,ClientCorp 31778,2026-08-26,Growth,EdTech,Outbound Sales,United States,6,688.99,1,2026-11,169.26,169.26,0,0.625,42.3,66,2,0,5.0,0,Healthy,2031.12
+ACC-30019,ClientCorp 30019,2026-02-06,Growth,FinTech,Outbound Sales,United States,8,923.46,1,2026-11,167.29,167.29,0,0.5875,73.1,192,1,0,3.0,0,Healthy,2007.48
+ACC-32029,ClientCorp 32029,2026-02-03,Growth,HealthTech,Product-Led,United States,8,534.41,1,2026-11,167.26,167.26,0,0.65,81.4,234,1,0,4.0,0,Healthy,2007.12
+ACC-31071,ClientCorp 31071,2026-02-26,Growth,FinTech,Paid Search,Canada,15,871.55,1,2026-11,163.4,163.4,0,0.82,162.8,657,1,0,5.0,0,Healthy,1960.8
+ACC-30062,ClientCorp 30062,2026-05-02,Growth,Logistics,Inbound Content,United States,8,565.61,1,2026-11,162.5,196.76,0,0.8393,108.0,216,1,0,4.0,0,Healthy,1950.0
+ACC-31079,ClientCorp 31079,2026-02-17,Growth,Logistics,Paid Search,United States,11,757.22,1,2026-11,158.01,204.68,0,0.6819,96.4,396,1,0,4.0,0,Healthy,1896.12
+ACC-31047,ClientCorp 31047,2025-07-02,Growth,EdTech,Paid Search,Canada,12,612.01,1,2026-11,153.96,153.96,0,0.6176,93.5,729,1,0,5.0,0,Healthy,1847.52
+ACC-31796,ClientCorp 31796,2025-05-20,Growth,HealthTech,Outbound Sales,India,14,888.05,1,2026-11,153.94,203.16,0,0.8083,143.0,1056,0,0,,0,Healthy,1847.28
+ACC-31634,ClientCorp 31634,2026-04-14,Growth,EdTech,Outbound Sales,United States,14,984.61,1,2026-11,152.8,152.8,0,0.7143,132.1,433,3,0,4.33,0,Healthy,1833.6
+ACC-30031,ClientCorp 30031,2026-03-05,Growth,FinTech,Inbound Content,United States,12,452.18,1,2026-11,150.06,199.84,0,0.5926,115.4,354,1,0,4.0,0,Healthy,1800.72
+ACC-30103,ClientCorp 30103,2025-04-13,Growth,FinTech,Inbound Content,United States,8,508.54,1,2026-11,149.68,149.68,0,0.7563,79.5,635,1,0,3.0,0,Healthy,1796.16
+ACC-30779,ClientCorp 30779,2025-11-22,Growth,Logistics,Product-Led,United Kingdom,7,578.0,1,2026-11,146.51,146.51,0,0.6484,68.9,281,1,0,5.0,0,Healthy,1758.12
+ACC-31418,ClientCorp 31418,2026-02-01,Growth,Logistics,Product-Led,Canada,18,403.96,1,2026-11,143.08,164.45,0,0.6889,176.1,669,1,0,4.0,0,Healthy,1716.96
+ACC-30284,ClientCorp 30284,2026-04-05,Growth,EdTech,Inbound Content,Australia,6,404.64,1,2026-11,140.83,140.83,0,0.7084,54.4,192,2,0,4.5,0,Healthy,1689.96
+ACC-31586,ClientCorp 31586,2025-06-23,Growth,EdTech,Paid Search,United States,11,825.99,1,2026-11,137.52,182.33,0,0.6819,95.6,581,4,0,4.5,0,Healthy,1650.24
+ACC-31774,ClientCorp 31774,2025-09-13,Starter,FinTech,Partner Referral,United States,5,150.42,1,2026-11,132.76,132.76,0,0.92,69.5,376,3,0,4.5,0,Healthy,1593.12
+ACC-30543,ClientCorp 30543,2026-02-11,Growth,FinTech,Paid Search,United States,14,888.38,1,2026-11,131.95,131.95,0,0.6429,114.6,410,0,0,,0,Healthy,1583.4
+ACC-32118,ClientCorp 32118,2026-03-23,Growth,Logistics,Inbound Content,Australia,8,452.62,1,2026-11,131.94,131.94,0,0.7778,76.6,266,0,0,,0,Healthy,1583.28
+ACC-30967,ClientCorp 30967,2024-09-27,Starter,EdTech,Outbound Sales,India,3,211.62,1,2026-11,130.11,130.11,0,0.6812,31.8,231,3,0,4.67,0,Healthy,1561.32
+ACC-31184,ClientCorp 31184,2025-07-11,Starter,FinTech,Outbound Sales,Germany,5,185.78,1,2026-11,127.95,127.95,0,0.8471,57.8,347,4,0,4.5,0,Healthy,1535.4
+ACC-30277,ClientCorp 30277,2024-11-26,Starter,EdTech,Product-Led,United States,4,142.47,1,2026-11,119.93,119.93,0,0.8696,50.7,383,4,0,4.75,0,Healthy,1439.16
+ACC-30549,ClientCorp 30549,2024-10-12,Growth,E-Commerce,Product-Led,Canada,13,515.89,1,2026-11,117.97,117.97,0,0.6388,117.9,929,0,0,,0,Healthy,1415.64
+ACC-30044,ClientCorp 30044,2024-10-15,Growth,Logistics,Paid Search,United States,19,747.04,1,2026-11,113.78,113.78,0,0.6133,152.1,1075,0,0,,0,Healthy,1365.36
+ACC-31124,ClientCorp 31124,2025-03-26,Starter,HealthTech,Outbound Sales,United States,3,232.65,1,2026-11,110.74,110.74,0,0.7302,29.4,189,2,0,4.5,0,Healthy,1328.88
+ACC-30857,ClientCorp 30857,2025-07-31,Starter,EdTech,Inbound Content,United States,3,147.95,1,2026-11,108.0,108.0,0,0.8824,38.6,249,2,0,4.5,0,Healthy,1296.0
+ACC-30874,ClientCorp 30874,2026-04-08,Starter,FinTech,Product-Led,India,3,131.06,1,2026-11,104.75,89.1,0,0.6667,31.4,74,0,0,,0,Healthy,1257.0
+ACC-30070,ClientCorp 30070,2025-01-21,Starter,E-Commerce,Paid Search,Germany,2,173.26,1,2026-11,101.05,101.05,0,0.9565,28.2,221,4,0,4.5,0,Healthy,1212.6
+ACC-31368,ClientCorp 31368,2026-03-15,Starter,FinTech,Paid Search,Canada,5,191.4,1,2026-11,100.46,100.46,0,0.7778,63.0,174,0,0,,0,Healthy,1205.52
+ACC-30379,ClientCorp 30379,2025-05-09,Starter,EdTech,Outbound Sales,United States,2,232.07,1,2026-11,100.43,100.43,0,0.6579,16.5,93,7,0,4.0,0,Healthy,1205.16
+ACC-31171,ClientCorp 31171,2025-08-19,Starter,HealthTech,Outbound Sales,United States,5,230.6,1,2026-11,100.34,100.34,0,0.8375,53.4,289,1,0,3.0,0,Healthy,1204.08
+ACC-30338,ClientCorp 30338,2025-02-01,Starter,E-Commerce,Product-Led,United States,3,142.28,1,2026-11,99.14,83.51,0,0.7425,27.0,241,2,0,4.5,0,Healthy,1189.68
+ACC-32055,ClientCorp 32055,2026-05-31,Starter,EdTech,Product-Led,Canada,4,134.26,1,2026-11,99.02,99.02,0,0.8214,45.3,93,2,0,5.0,0,Healthy,1188.24
+ACC-31274,ClientCorp 31274,2025-10-21,Starter,HealthTech,Product-Led,United States,3,129.94,1,2026-11,97.86,97.86,0,0.8095,29.7,141,2,0,4.5,0,Healthy,1174.32
+ACC-31881,ClientCorp 31881,2025-02-08,Starter,FinTech,Product-Led,Germany,5,127.97,1,2026-11,96.97,96.97,0,0.8091,57.3,415,2,0,5.0,0,Healthy,1163.64
+ACC-31676,ClientCorp 31676,2026-02-12,Starter,EdTech,Product-Led,United States,4,121.17,1,2026-11,96.46,75.85,0,0.85,39.2,148,3,0,4.67,0,Healthy,1157.52
+ACC-31208,ClientCorp 31208,2024-12-17,Starter,HealthTech,Partner Referral,United States,3,130.13,1,2026-11,95.83,95.83,0,0.7247,30.9,201,5,0,4.2,0,Healthy,1149.96
+ACC-30496,ClientCorp 30496,2024-10-04,Starter,E-Commerce,Inbound Content,Germany,4,129.69,1,2026-11,93.52,93.52,0,0.9022,56.7,435,4,0,4.67,0,Healthy,1122.24
+ACC-31807,ClientCorp 31807,2025-04-27,Starter,HealthTech,Partner Referral,United Kingdom,4,116.59,1,2026-11,93.44,93.44,0,0.725,38.6,231,2,0,4.0,0,Healthy,1121.28
+ACC-31043,ClientCorp 31043,2026-07-05,Starter,Logistics,Product-Led,Germany,4,153.25,1,2026-11,93.31,76.02,0,0.85,46.8,53,1,0,3.0,0,Healthy,1119.72
+ACC-30123,ClientCorp 30123,2024-09-07,Starter,Logistics,Inbound Content,United States,5,150.36,1,2026-11,92.35,92.35,0,0.8087,59.1,419,4,0,3.75,0,Healthy,1108.2
+ACC-31345,ClientCorp 31345,2025-11-17,Starter,E-Commerce,Product-Led,United States,5,132.67,1,2026-11,92.2,76.8,0,0.7385,50.3,275,1,0,4.0,0,Healthy,1106.4
+ACC-31681,ClientCorp 31681,2025-07-18,Starter,E-Commerce,Outbound Sales,United States,2,192.25,1,2026-11,91.27,91.27,0,0.9412,22.8,139,6,0,4.33,0,Healthy,1095.24
+ACC-31602,ClientCorp 31602,2025-08-06,Starter,E-Commerce,Inbound Content,Canada,3,154.56,1,2026-11,91.05,91.05,0,0.6667,27.6,146,4,0,4.5,0,Healthy,1092.6
+ACC-30450,ClientCorp 30450,2025-03-05,Starter,EdTech,Outbound Sales,United Kingdom,5,207.81,1,2026-11,90.5,90.5,0,0.6952,47.7,294,3,0,4.33,0,Healthy,1086.0
+ACC-30159,ClientCorp 30159,2026-03-30,Starter,E-Commerce,Inbound Content,Germany,4,145.9,1,2026-11,90.37,90.37,0,0.6667,31.1,72,1,0,4.0,0,Healthy,1084.44
+ACC-31320,ClientCorp 31320,2025-09-28,Starter,HealthTech,Outbound Sales,United States,3,213.38,1,2026-11,90.36,76.75,0,0.8889,39.5,202,5,0,4.4,0,Healthy,1084.32
+ACC-31849,ClientCorp 31849,2025-05-18,Starter,EdTech,Outbound Sales,United States,5,249.84,1,2026-11,90.1,90.1,0,0.8632,55.3,365,2,0,4.0,0,Healthy,1081.2
+ACC-30720,ClientCorp 30720,2026-03-11,Starter,Logistics,Paid Search,India,4,221.96,1,2026-11,89.4,89.4,0,0.8889,37.6,155,0,0,,0,Healthy,1072.8
+ACC-31458,ClientCorp 31458,2025-12-31,Starter,Logistics,Outbound Sales,Germany,4,235.85,1,2026-11,88.9,88.9,0,0.8333,47.7,197,6,0,4.17,0,Healthy,1066.8
+ACC-31052,ClientCorp 31052,2025-11-24,Starter,FinTech,Product-Led,Canada,4,141.38,1,2026-11,88.87,88.87,0,0.8846,58.3,261,3,0,5.0,0,Healthy,1066.44
+ACC-30409,ClientCorp 30409,2026-02-24,Starter,HealthTech,Product-Led,United States,4,154.85,1,2026-11,88.83,88.83,0,0.575,37.1,126,1,0,4.0,0,Healthy,1065.96
+ACC-30238,ClientCorp 30238,2025-12-21,Starter,HealthTech,Outbound Sales,United States,4,193.51,1,2026-11,88.02,72.73,0,0.8333,51.8,187,1,0,5.0,0,Healthy,1056.24
+ACC-31216,ClientCorp 31216,2025-11-02,Starter,E-Commerce,Partner Referral,United Kingdom,2,125.93,1,2026-11,87.86,87.86,0,0.6538,19.8,87,2,0,5.0,0,Healthy,1054.32
+ACC-30147,ClientCorp 30147,2025-05-20,Starter,EdTech,Outbound Sales,United States,3,189.38,1,2026-11,86.92,86.92,0,0.7544,32.4,222,1,0,4.0,0,Healthy,1043.04
+ACC-30217,ClientCorp 30217,2025-09-07,Starter,EdTech,Outbound Sales,India,5,242.23,1,2026-11,86.37,76.96,0,0.8667,53.3,286,2,0,4.0,0,Healthy,1036.44
+ACC-30325,ClientCorp 30325,2025-04-27,Starter,EdTech,Product-Led,United States,3,139.79,1,2026-11,84.92,84.92,0,0.95,42.1,245,2,0,4.0,0,Healthy,1019.04
+ACC-30832,ClientCorp 30832,2026-06-24,Starter,E-Commerce,Outbound Sales,India,3,214.72,1,2026-11,84.88,84.88,0,0.8889,36.3,64,1,0,5.0,0,Healthy,1018.56
+ACC-31021,ClientCorp 31021,2025-05-07,Starter,FinTech,Paid Search,India,2,198.72,1,2026-11,84.0,84.0,0,1.0,25.9,161,3,0,4.67,0,Healthy,1008.0
+ACC-32017,ClientCorp 32017,2025-11-19,Starter,EdTech,Partner Referral,India,5,138.54,1,2026-11,82.9,82.9,0,0.7077,45.5,173,4,0,4.25,0,Healthy,994.8
+ACC-32150,ClientCorp 32150,2026-05-14,Starter,Logistics,Paid Search,United States,3,237.11,1,2026-11,82.18,82.18,0,0.9048,42.9,72,2,0,3.5,0,Healthy,986.16
+ACC-32045,ClientCorp 32045,2026-06-10,Starter,HealthTech,Partner Referral,India,5,114.0,1,2026-11,81.38,81.38,0,0.8667,73.3,116,1,0,4.0,0,Healthy,976.56
+ACC-31069,ClientCorp 31069,2025-09-15,Starter,HealthTech,Partner Referral,United States,2,133.38,1,2026-11,81.26,81.26,0,0.7,16.5,101,3,0,4.67,0,Healthy,975.12
+ACC-31644,ClientCorp 31644,2025-07-06,Starter,Logistics,Paid Search,United States,3,235.15,1,2026-11,81.07,81.07,0,0.8039,34.1,212,0,0,,0,Healthy,972.84
+ACC-30243,ClientCorp 30243,2026-05-07,Starter,EdTech,Partner Referral,United States,3,114.97,1,2026-11,80.76,80.76,0,0.8572,35.9,84,0,0,,0,Healthy,969.12
+ACC-30707,ClientCorp 30707,2025-08-14,Starter,HealthTech,Paid Search,Germany,3,224.74,1,2026-11,80.57,80.57,0,0.875,37.4,173,4,0,4.0,0,Healthy,966.84
+ACC-31375,ClientCorp 31375,2026-01-11,Starter,Logistics,Inbound Content,United Kingdom,4,118.81,1,2026-11,80.55,80.55,0,0.5909,34.4,121,0,0,,0,Healthy,966.6
+ACC-30797,ClientCorp 30797,2026-02-22,Starter,E-Commerce,Product-Led,Germany,5,112.82,1,2026-11,80.37,80.37,0,0.68,46.6,142,0,0,,0,Healthy,964.44
+ACC-30672,ClientCorp 30672,2025-03-09,Starter,HealthTech,Outbound Sales,India,5,194.22,1,2026-11,80.21,80.21,0,0.6476,45.9,318,1,0,5.0,0,Healthy,962.52
+ACC-30427,ClientCorp 30427,2026-04-26,Starter,E-Commerce,Outbound Sales,United States,5,213.82,1,2026-11,79.46,79.46,0,0.675,43.3,128,0,0,,0,Healthy,953.52
+ACC-31741,ClientCorp 31741,2025-10-08,Starter,EdTech,Outbound Sales,United States,2,267.49,1,2026-11,79.45,79.45,0,0.9286,25.2,112,2,0,4.5,0,Healthy,953.4
+ACC-30925,ClientCorp 30925,2026-03-08,Starter,FinTech,Partner Referral,United States,2,112.4,1,2026-11,79.22,79.22,0,0.8889,30.6,65,1,0,5.0,0,Healthy,950.64
+ACC-31620,ClientCorp 31620,2025-09-12,Starter,Logistics,Inbound Content,Germany,5,146.35,1,2026-11,79.2,79.2,0,0.6,41.2,188,0,0,,0,Healthy,950.4
+ACC-31060,ClientCorp 31060,2026-05-06,Starter,HealthTech,Inbound Content,Canada,5,112.23,1,2026-11,78.88,66.45,0,0.8571,76.7,115,1,0,,0,Healthy,946.56
+ACC-30593,ClientCorp 30593,2025-05-04,Starter,E-Commerce,Inbound Content,United States,4,138.1,1,2026-11,78.77,78.77,0,0.9079,51.3,284,1,0,5.0,0,Healthy,945.24
+ACC-32028,ClientCorp 32028,2025-09-19,Starter,EdTech,Product-Led,United Kingdom,4,153.33,1,2026-11,78.74,78.74,0,0.7167,43.0,234,1,0,4.0,0,Healthy,944.88
+ACC-31324,ClientCorp 31324,2025-11-22,Starter,Logistics,Product-Led,United States,4,106.45,1,2026-11,78.66,78.66,0,0.8077,40.2,177,0,0,,0,Healthy,943.92
+ACC-30157,ClientCorp 30157,2026-01-12,Starter,FinTech,Inbound Content,United States,2,115.69,1,2026-11,78.53,67.9,0,1.0,25.6,101,2,0,4.5,0,Healthy,942.36
+ACC-31141,ClientCorp 31141,2026-01-07,Starter,FinTech,Outbound Sales,United States,5,252.88,1,2026-11,77.86,77.86,0,0.8909,75.4,180,5,0,4.4,0,Healthy,934.32
+ACC-30431,ClientCorp 30431,2025-09-15,Starter,EdTech,Paid Search,United States,4,238.39,1,2026-11,77.62,77.62,0,0.8,43.6,224,3,0,4.33,0,Healthy,931.44
+ACC-31480,ClientCorp 31480,2026-03-10,Starter,EdTech,Outbound Sales,United States,4,222.41,1,2026-11,77.32,77.32,0,0.9167,56.3,168,1,0,5.0,0,Healthy,927.84
+ACC-31532,ClientCorp 31532,2025-03-13,Starter,EdTech,Product-Led,India,2,113.51,1,2026-11,76.73,76.73,0,0.9048,24.3,176,2,0,4.0,0,Healthy,920.76
+ACC-30246,ClientCorp 30246,2026-04-15,Starter,Logistics,Product-Led,Canada,5,146.35,1,2026-11,76.65,76.65,0,0.725,54.5,137,3,0,4.67,0,Healthy,919.8
+ACC-31222,ClientCorp 31222,2026-01-18,Starter,FinTech,Inbound Content,United States,5,112.7,1,2026-11,76.12,64.0,0,0.8,54.2,214,0,0,,0,Healthy,913.44
+ACC-31557,ClientCorp 31557,2025-05-02,Starter,EdTech,Inbound Content,United States,2,129.69,1,2026-11,76.01,61.75,0,0.7895,20.4,139,8,0,4.5,0,Healthy,912.12
+ACC-30196,ClientCorp 30196,2026-07-25,Starter,E-Commerce,Paid Search,United States,5,188.18,1,2026-11,75.99,75.99,0,0.76,50.0,120,0,0,,0,Healthy,911.88
+ACC-30089,ClientCorp 30089,2026-07-14,Starter,Logistics,Product-Led,United States,5,108.13,1,2026-11,75.91,75.91,0,0.64,44.2,77,0,0,,0,Healthy,910.92
+ACC-30739,ClientCorp 30739,2026-07-15,Starter,FinTech,Outbound Sales,United States,4,240.99,1,2026-11,75.87,75.87,0,0.95,56.0,87,2,0,4.5,0,Healthy,910.44
+ACC-32162,ClientCorp 32162,2025-03-24,Starter,Logistics,Outbound Sales,India,4,228.29,1,2026-11,75.7,75.7,0,0.6905,41.7,243,3,0,4.33,0,Healthy,908.4
+ACC-30722,ClientCorp 30722,2025-02-27,Starter,HealthTech,Paid Search,United States,4,184.88,1,2026-11,75.65,75.65,0,0.75,41.1,298,11,0,4.09,0,Healthy,907.8
+ACC-31457,ClientCorp 31457,2024-12-22,Starter,Logistics,Inbound Content,United Kingdom,4,143.81,1,2026-11,75.56,75.56,0,0.7609,42.4,329,0,0,,0,Healthy,906.72
+ACC-31064,ClientCorp 31064,2025-11-09,Starter,FinTech,Partner Referral,Germany,4,150.97,1,2026-11,75.06,75.06,0,0.7692,46.3,191,0,0,,0,Healthy,900.72
+ACC-30287,ClientCorp 30287,2026-01-28,Starter,Logistics,Paid Search,United States,3,180.93,1,2026-11,74.87,74.87,0,0.6667,31.9,98,3,0,4.0,0,Healthy,898.44
+ACC-31530,ClientCorp 31530,2026-09-01,Starter,EdTech,Outbound Sales,United Kingdom,3,249.43,1,2026-11,74.85,74.85,0,0.8889,42.3,30,0,0,,0,Healthy,898.2
+ACC-31939,ClientCorp 31939,2026-05-26,Starter,Logistics,Paid Search,United States,5,222.59,1,2026-11,74.76,74.76,0,0.6286,35.6,117,0,0,,0,Healthy,897.12
+ACC-30785,ClientCorp 30785,2026-04-15,Starter,FinTech,Inbound Content,India,3,118.01,1,2026-11,74.68,74.68,0,0.6667,29.1,72,2,0,4.5,0,Healthy,896.16
+ACC-30625,ClientCorp 30625,2025-07-03,Starter,Logistics,Inbound Content,United States,5,137.28,1,2026-11,74.28,74.28,0,0.6706,43.6,259,1,0,4.0,0,Healthy,891.36
+ACC-31736,ClientCorp 31736,2026-08-15,Starter,E-Commerce,Paid Search,United States,4,224.1,1,2026-11,73.71,73.71,0,0.9375,36.3,69,0,0,,0,Healthy,884.52
+ACC-30650,ClientCorp 30650,2025-12-01,Starter,Logistics,Product-Led,Canada,5,110.79,1,2026-11,73.27,73.27,0,0.8,57.2,250,0,0,,0,Healthy,879.24
+ACC-31425,ClientCorp 31425,2025-02-28,Starter,FinTech,Outbound Sales,India,2,237.6,1,2026-11,72.98,72.98,0,0.5909,14.4,100,3,0,4.33,0,Healthy,875.76
+ACC-30235,ClientCorp 30235,2024-11-09,Starter,E-Commerce,Partner Referral,United States,4,135.73,1,2026-11,72.93,72.93,0,0.8043,38.0,316,6,0,4.17,0,Healthy,875.16
+ACC-32090,ClientCorp 32090,2026-05-22,Starter,EdTech,Product-Led,Canada,3,114.36,1,2026-11,72.91,72.91,0,0.8572,32.7,71,0,0,,0,Healthy,874.92
+ACC-31541,ClientCorp 31541,2025-02-20,Starter,HealthTech,Outbound Sales,Canada,4,238.52,1,2026-11,72.76,72.76,0,0.8182,47.8,347,6,0,4.5,0,Healthy,873.12
+ACC-31007,ClientCorp 31007,2026-08-03,Starter,HealthTech,Paid Search,United States,4,168.08,1,2026-11,72.55,72.55,0,0.75,41.8,56,0,0,,0,Healthy,870.6
+ACC-32092,ClientCorp 32092,2024-12-16,Starter,EdTech,Product-Led,United States,4,145.7,1,2026-11,72.19,61.0,0,0.7935,43.0,348,3,0,4.67,0,Healthy,866.28
+ACC-30873,ClientCorp 30873,2025-03-02,Starter,Logistics,Product-Led,United States,4,155.37,1,2026-11,71.69,71.69,0,0.7262,37.8,272,1,0,4.0,0,Healthy,860.28
+ACC-30918,ClientCorp 30918,2026-07-06,Starter,FinTech,Partner Referral,United Kingdom,3,117.04,1,2026-11,71.69,58.0,0,0.6,25.4,43,2,0,5.0,0,Healthy,860.28
+ACC-30818,ClientCorp 30818,2025-11-30,Starter,Logistics,Product-Led,Canada,5,150.71,1,2026-11,71.27,71.27,0,0.7385,52.6,244,0,0,,0,Healthy,855.24
+ACC-31624,ClientCorp 31624,2025-11-22,Starter,Logistics,Inbound Content,United Kingdom,4,107.55,1,2026-11,71.23,71.23,0,0.9038,54.5,208,1,0,5.0,0,Healthy,854.76
+ACC-30733,ClientCorp 30733,2025-02-26,Starter,Logistics,Outbound Sales,Germany,5,238.84,1,2026-11,71.03,71.03,0,0.7182,44.4,432,0,0,,0,Healthy,852.36
+ACC-30211,ClientCorp 30211,2025-12-08,Starter,Logistics,Paid Search,India,3,217.11,1,2026-11,70.78,70.78,0,0.8611,40.3,159,0,0,,0,Healthy,849.36
+ACC-30271,ClientCorp 30271,2026-04-07,Starter,HealthTech,Outbound Sales,United States,4,257.07,1,2026-11,70.77,70.77,0,0.75,36.9,95,3,0,4.67,0,Healthy,849.24
+ACC-30115,ClientCorp 30115,2026-06-22,Starter,HealthTech,Product-Led,United States,3,119.57,1,2026-11,70.68,70.68,0,0.5556,23.3,45,0,0,,0,Healthy,848.16
+ACC-32140,ClientCorp 32140,2025-11-30,Starter,Logistics,Product-Led,Canada,5,143.73,1,2026-11,70.25,55.92,0,0.7538,50.9,243,2,0,4.5,0,Healthy,843.0
+ACC-31443,ClientCorp 31443,2026-04-28,Starter,E-Commerce,Partner Referral,India,3,128.74,1,2026-11,69.85,59.01,0,0.7917,33.6,88,1,0,4.0,0,Healthy,838.2
+ACC-31272,ClientCorp 31272,2025-01-07,Growth,Logistics,Product-Led,United States,18,510.99,1,2026-11,69.81,69.81,0,0.6643,199.7,1238,5,0,4.6,0,Healthy,837.72
+ACC-30498,ClientCorp 30498,2025-01-30,Starter,Logistics,Inbound Content,United Kingdom,2,110.57,1,2026-11,69.76,69.76,0,0.587,16.8,112,2,0,4.0,0,Healthy,837.12
+ACC-30214,ClientCorp 30214,2025-10-03,Starter,FinTech,Outbound Sales,United States,3,239.48,1,2026-11,69.75,69.75,0,0.8572,35.4,155,2,0,4.5,0,Healthy,837.0
+ACC-31968,ClientCorp 31968,2024-10-27,Starter,EdTech,Outbound Sales,United States,3,241.26,1,2026-11,69.74,69.74,0,0.6812,29.5,224,3,0,4.0,0,Healthy,836.88
+ACC-30594,ClientCorp 30594,2025-03-02,Starter,E-Commerce,Inbound Content,United Kingdom,4,134.21,1,2026-11,69.68,55.73,0,0.6429,34.8,270,1,0,5.0,0,Healthy,836.16
+ACC-30880,ClientCorp 30880,2026-09-09,Starter,EdTech,Paid Search,United States,3,222.99,1,2026-11,69.43,69.43,0,1.0,37.7,45,0,0,,0,Healthy,833.16
+ACC-31566,ClientCorp 31566,2026-01-23,Starter,FinTech,Paid Search,United States,4,167.1,1,2026-11,69.01,69.01,0,0.6818,34.1,157,2,0,4.5,0,Healthy,828.12
+ACC-30195,ClientCorp 30195,2026-03-17,Starter,Logistics,Inbound Content,India,2,125.59,1,2026-11,68.82,68.82,0,0.5556,12.7,43,2,0,5.0,0,Healthy,825.84
+ACC-31751,ClientCorp 31751,2025-12-02,Starter,E-Commerce,Product-Led,United States,3,148.28,1,2026-11,68.48,68.48,0,0.8889,36.6,141,0,0,,0,Healthy,821.76
+ACC-32073,ClientCorp 32073,2026-01-12,Starter,EdTech,Paid Search,Germany,2,183.43,1,2026-11,68.35,68.35,0,0.5,11.9,41,0,0,,0,Healthy,820.2
+ACC-30139,ClientCorp 30139,2025-02-11,Starter,FinTech,Outbound Sales,United States,5,211.66,1,2026-11,68.0,68.0,0,0.6091,42.3,323,2,0,4.0,0,Healthy,816.0
+ACC-30231,ClientCorp 30231,2026-02-28,Starter,Logistics,Outbound Sales,India,5,242.66,1,2026-11,67.85,67.85,0,0.86,70.4,182,5,0,4.6,0,Healthy,814.2
+ACC-31023,ClientCorp 31023,2025-01-17,Starter,HealthTech,Outbound Sales,United States,5,256.46,1,2026-11,67.82,67.82,0,0.6087,45.3,311,5,0,4.8,0,Healthy,813.84
+ACC-31335,ClientCorp 31335,2026-03-03,Starter,HealthTech,Paid Search,India,4,214.78,1,2026-11,67.68,67.68,0,0.9167,52.4,148,0,0,,0,Healthy,812.16
+ACC-31360,ClientCorp 31360,2026-01-24,Starter,E-Commerce,Product-Led,United States,5,135.9,1,2026-11,67.68,81.15,0,0.6545,49.2,194,0,0,,0,Healthy,812.16
+ACC-30257,ClientCorp 30257,2025-02-25,Starter,E-Commerce,Paid Search,India,2,217.03,1,2026-11,67.61,67.61,0,0.5682,15.4,119,4,0,4.67,0,Healthy,811.32
+ACC-30890,ClientCorp 30890,2026-07-25,Starter,E-Commerce,Paid Search,United States,3,167.95,1,2026-11,67.49,67.49,0,0.7334,35.4,33,0,0,,0,Healthy,809.88
+ACC-31739,ClientCorp 31739,2024-11-07,Starter,E-Commerce,Paid Search,United States,4,209.96,1,2026-11,67.12,53.22,0,0.7935,43.0,351,0,0,,0,Healthy,805.44
+ACC-31438,ClientCorp 31438,2024-09-23,Starter,FinTech,Inbound Content,United States,5,132.56,1,2026-11,67.04,67.04,0,0.8174,50.1,432,0,0,,0,Healthy,804.48
+ACC-31464,ClientCorp 31464,2026-07-07,Starter,HealthTech,Product-Led,Germany,3,150.34,1,2026-11,66.95,66.95,0,0.7334,22.6,56,0,0,,0,Healthy,803.4
+ACC-31916,ClientCorp 31916,2025-10-25,Starter,Logistics,Paid Search,Canada,5,240.77,1,2026-11,66.67,66.67,0,0.8714,62.2,279,1,0,4.0,0,Healthy,800.04
+ACC-30110,ClientCorp 30110,2026-06-28,Starter,FinTech,Outbound Sales,United States,2,258.13,1,2026-11,66.49,55.0,0,0.5,12.3,37,4,0,4.25,0,Healthy,797.88
+ACC-31195,ClientCorp 31195,2026-04-12,Starter,HealthTech,Inbound Content,United States,2,116.97,1,2026-11,66.25,66.25,0,0.6875,23.4,55,0,0,,0,Healthy,795.0
+ACC-31417,ClientCorp 31417,2025-12-23,Starter,EdTech,Outbound Sales,United States,2,225.96,1,2026-11,65.63,65.63,0,0.9583,22.8,105,1,0,4.0,0,Healthy,787.56
+ACC-31694,ClientCorp 31694,2026-04-15,Starter,EdTech,Paid Search,Australia,2,181.67,1,2026-11,65.62,65.62,0,1.0,26.3,76,2,0,5.0,0,Healthy,787.44
+ACC-31186,ClientCorp 31186,2024-10-15,Starter,Logistics,Inbound Content,United States,3,109.47,1,2026-11,65.4,65.4,0,0.9275,41.2,275,5,0,4.4,0,Healthy,784.8
+ACC-30642,ClientCorp 30642,2026-04-20,Starter,FinTech,Outbound Sales,Australia,3,201.28,1,2026-11,65.21,65.21,0,0.7917,38.0,69,1,0,5.0,0,Healthy,782.52
+ACC-32024,ClientCorp 32024,2024-10-05,Starter,EdTech,Paid Search,India,5,195.84,1,2026-11,64.35,64.35,0,0.713,52.3,290,1,0,4.0,0,Healthy,772.2
+ACC-30032,ClientCorp 30032,2025-07-05,Starter,HealthTech,Product-Led,India,5,125.27,1,2026-11,64.0,64.0,0,0.8824,57.7,275,2,0,4.5,0,Healthy,768.0
+ACC-30071,ClientCorp 30071,2026-02-18,Starter,HealthTech,Product-Led,United Kingdom,5,107.03,1,2026-11,64.0,64.0,0,0.92,75.3,195,4,0,4.0,0,Healthy,768.0
+ACC-30415,ClientCorp 30415,2026-07-07,Starter,Logistics,Inbound Content,India,5,108.83,1,2026-11,64.0,64.0,0,0.8,58.2,84,0,0,,0,Healthy,768.0
+ACC-30464,ClientCorp 30464,2026-08-19,Starter,Logistics,Paid Search,United Kingdom,5,232.28,1,2026-11,64.0,64.0,0,0.8,45.3,68,0,0,,0,Healthy,768.0
+ACC-30470,ClientCorp 30470,2026-06-15,Starter,EdTech,Product-Led,United Kingdom,5,148.02,1,2026-11,64.0,64.0,0,0.6,40.5,51,0,0,,0,Healthy,768.0
+ACC-30553,ClientCorp 30553,2026-08-18,Starter,EdTech,Inbound Content,United States,5,152.73,1,2026-11,64.0,64.0,0,0.6,37.5,44,0,0,,0,Healthy,768.0
+ACC-30688,ClientCorp 30688,2025-04-06,Starter,E-Commerce,Paid Search,Canada,5,200.05,1,2026-11,64.0,64.0,0,0.91,64.5,458,1,0,,0,Healthy,768.0
+ACC-30753,ClientCorp 30753,2026-07-24,Starter,EdTech,Inbound Content,United States,5,146.29,1,2026-11,64.0,64.0,0,0.92,71.4,83,1,0,4.0,0,Healthy,768.0
+ACC-30799,ClientCorp 30799,2026-09-02,Starter,FinTech,Inbound Content,Germany,5,153.91,1,2026-11,64.0,64.0,0,0.6,54.0,53,0,0,,0,Healthy,768.0
+ACC-30889,ClientCorp 30889,2025-08-25,Starter,Logistics,Inbound Content,United Kingdom,5,114.1,1,2026-11,64.0,64.0,0,0.85,57.2,308,3,0,4.33,0,Healthy,768.0
+ACC-30893,ClientCorp 30893,2025-09-17,Starter,FinTech,Inbound Content,India,5,112.15,1,2026-11,64.0,64.0,0,0.72,50.5,225,2,0,4.0,0,Healthy,768.0
+ACC-30903,ClientCorp 30903,2026-06-29,Starter,Logistics,Paid Search,United States,5,204.32,1,2026-11,64.0,64.0,0,0.8,52.0,107,1,0,5.0,0,Healthy,768.0
+ACC-30919,ClientCorp 30919,2026-08-06,Starter,HealthTech,Outbound Sales,India,5,208.79,1,2026-11,64.0,64.0,0,0.7,48.3,63,0,0,,0,Healthy,768.0
+ACC-30956,ClientCorp 30956,2025-12-22,Starter,FinTech,Inbound Content,United Kingdom,5,152.41,1,2026-11,64.0,64.0,0,0.7667,49.1,199,5,0,4.0,0,Healthy,768.0
+ACC-31003,ClientCorp 31003,2026-07-12,Starter,HealthTech,Product-Led,India,5,128.04,1,2026-11,64.0,64.0,0,0.96,77.6,132,0,0,,0,Healthy,768.0
+ACC-31087,ClientCorp 31087,2026-03-30,Starter,FinTech,Partner Referral,Australia,5,111.06,1,2026-11,64.0,64.0,0,0.8667,59.7,192,1,0,4.0,0,Healthy,768.0
+ACC-31109,ClientCorp 31109,2026-07-07,Starter,EdTech,Product-Led,United States,5,138.52,1,2026-11,64.0,64.0,0,0.88,65.6,74,0,0,,0,Healthy,768.0
+ACC-31122,ClientCorp 31122,2026-06-01,Starter,FinTech,Outbound Sales,India,5,207.79,1,2026-11,64.0,64.0,0,0.8333,53.5,123,0,0,,0,Healthy,768.0
+ACC-31123,ClientCorp 31123,2025-10-13,Starter,EdTech,Partner Referral,United States,5,128.34,1,2026-11,64.0,64.0,0,0.8429,66.5,292,2,0,4.0,0,Healthy,768.0
+ACC-31292,ClientCorp 31292,2025-10-25,Starter,HealthTech,Partner Referral,United States,5,149.75,1,2026-11,64.0,64.0,0,0.6857,47.9,270,3,0,4.33,0,Healthy,768.0
+ACC-31338,ClientCorp 31338,2026-08-02,Starter,Logistics,Inbound Content,United Kingdom,5,139.65,1,2026-11,64.0,64.0,0,0.6,41.5,52,0,0,,0,Healthy,768.0
+ACC-31528,ClientCorp 31528,2026-08-07,Starter,E-Commerce,Product-Led,United States,5,130.06,1,2026-11,64.0,64.0,0,0.75,42.0,52,0,0,,0,Healthy,768.0
+ACC-31534,ClientCorp 31534,2025-09-20,Starter,HealthTech,Product-Led,United States,5,129.25,1,2026-11,64.0,64.0,0,0.72,51.9,242,1,0,3.0,0,Healthy,768.0
+ACC-31536,ClientCorp 31536,2026-03-07,Starter,EdTech,Inbound Content,Canada,5,130.62,1,2026-11,64.0,64.0,0,0.7333,53.6,121,2,0,5.0,0,Healthy,768.0
+ACC-31672,ClientCorp 31672,2026-04-25,Starter,FinTech,Paid Search,United States,5,210.69,1,2026-11,64.0,64.0,0,0.875,54.4,152,2,0,5.0,0,Healthy,768.0
+ACC-31690,ClientCorp 31690,2026-08-05,Starter,FinTech,Inbound Content,United States,5,150.36,1,2026-11,64.0,64.0,0,0.7,61.5,59,0,0,,0,Healthy,768.0
+ACC-31811,ClientCorp 31811,2026-09-06,Starter,HealthTech,Inbound Content,Australia,5,137.37,1,2026-11,64.0,64.0,0,0.6,44.7,25,0,0,,0,Healthy,768.0
+ACC-31824,ClientCorp 31824,2026-08-24,Starter,EdTech,Outbound Sales,India,5,185.28,1,2026-11,64.0,64.0,0,0.7,54.5,80,0,0,,0,Healthy,768.0
+ACC-31883,ClientCorp 31883,2026-08-06,Starter,E-Commerce,Paid Search,United States,5,170.18,1,2026-11,64.0,64.0,0,0.65,30.0,51,0,0,,0,Healthy,768.0
+ACC-31925,ClientCorp 31925,2026-08-31,Starter,HealthTech,Product-Led,United States,5,152.26,1,2026-11,64.0,64.0,0,0.65,45.3,44,2,0,4.0,0,Healthy,768.0
+ACC-31945,ClientCorp 31945,2026-05-02,Starter,Logistics,Partner Referral,United Kingdom,5,132.18,1,2026-11,64.0,64.0,0,0.6857,47.6,103,0,0,,0,Healthy,768.0
+ACC-31982,ClientCorp 31982,2026-03-20,Starter,Logistics,Outbound Sales,United States,5,263.63,1,2026-11,64.0,64.0,0,0.6,45.8,82,1,0,4.0,0,Healthy,768.0
+ACC-32022,ClientCorp 32022,2026-04-15,Starter,E-Commerce,Partner Referral,United States,5,109.39,1,2026-11,64.0,64.0,0,0.7,58.3,126,0,0,,0,Healthy,768.0
+ACC-32181,ClientCorp 32181,2026-07-14,Starter,FinTech,Product-Led,Canada,5,128.12,1,2026-11,64.0,64.0,0,0.64,48.6,88,0,0,,0,Healthy,768.0
+ACC-32069,ClientCorp 32069,2026-05-22,Starter,Logistics,Inbound Content,United States,2,139.32,1,2026-11,63.33,63.33,0,0.5714,12.6,42,0,0,,0,Healthy,759.96
+ACC-30259,ClientCorp 30259,2025-12-29,Starter,HealthTech,Inbound Content,India,5,140.81,1,2026-11,63.13,63.13,0,0.6667,52.8,213,1,0,4.0,0,Healthy,757.56
+ACC-32063,ClientCorp 32063,2025-06-10,Starter,FinTech,Inbound Content,Germany,4,126.63,1,2026-11,61.97,61.97,0,0.625,34.2,213,3,0,4.67,0,Healthy,743.64
+ACC-32199,ClientCorp 32199,2025-07-15,Starter,Logistics,Product-Led,United States,2,107.03,1,2026-11,61.94,61.94,0,0.5588,15.1,61,4,0,4.75,0,Healthy,743.28
+ACC-30370,ClientCorp 30370,2025-12-08,Starter,FinTech,Outbound Sales,United States,2,226.95,1,2026-11,61.73,61.73,0,0.6667,20.7,67,2,0,4.5,0,Healthy,740.76
+ACC-31363,ClientCorp 31363,2025-12-11,Starter,FinTech,Partner Referral,India,2,141.11,1,2026-11,61.61,69.07,0,0.7083,21.7,73,1,0,5.0,0,Healthy,739.32
+ACC-30056,ClientCorp 30056,2026-09-01,Starter,Logistics,Outbound Sales,United States,4,242.7,1,2026-11,61.0,61.0,0,0.5833,28.3,35,0,0,,0,Healthy,732.0
+ACC-30128,ClientCorp 30128,2026-03-02,Starter,HealthTech,Outbound Sales,United Kingdom,4,268.06,1,2026-11,61.0,61.0,0,0.7778,49.1,123,1,0,5.0,0,Healthy,732.0
+ACC-30206,ClientCorp 30206,2026-04-07,Starter,EdTech,Partner Referral,Australia,4,147.17,1,2026-11,61.0,61.0,0,0.75,42.4,132,2,0,4.5,0,Healthy,732.0
+ACC-30279,ClientCorp 30279,2026-07-15,Starter,EdTech,Paid Search,India,4,193.21,1,2026-11,61.0,61.0,0,0.7,44.2,80,0,0,,0,Healthy,732.0
+ACC-30339,ClientCorp 30339,2026-08-31,Starter,Logistics,Product-Led,Australia,4,133.2,1,2026-11,61.0,61.0,0,0.8125,39.5,61,0,0,,0,Healthy,732.0
+ACC-30488,ClientCorp 30488,2026-06-25,Starter,EdTech,Paid Search,Germany,4,164.87,1,2026-11,61.0,61.0,0,0.75,42.0,65,3,0,4.5,0,Healthy,732.0
+ACC-30571,ClientCorp 30571,2025-08-05,Starter,HealthTech,Inbound Content,United Kingdom,4,119.21,1,2026-11,61.0,61.0,0,0.8594,48.0,238,1,0,5.0,0,Healthy,732.0
+ACC-30600,ClientCorp 30600,2025-09-05,Starter,EdTech,Paid Search,United States,4,236.43,1,2026-11,61.0,61.0,0,0.6667,41.5,168,2,0,4.5,0,Healthy,732.0
+ACC-30787,ClientCorp 30787,2025-12-10,Starter,EdTech,Product-Led,United States,4,140.19,1,2026-11,61.0,61.0,0,0.5625,33.9,110,2,0,4.5,0,Healthy,732.0
+ACC-30791,ClientCorp 30791,2026-04-09,Starter,Logistics,Product-Led,United States,4,139.42,1,2026-11,61.0,61.0,0,0.9063,51.6,153,2,0,5.0,0,Healthy,732.0
+ACC-30909,ClientCorp 30909,2026-04-15,Starter,E-Commerce,Partner Referral,United Kingdom,4,115.11,1,2026-11,61.0,61.0,0,0.8125,51.0,100,1,0,4.0,0,Healthy,732.0
+ACC-30942,ClientCorp 30942,2025-09-27,Starter,E-Commerce,Partner Referral,Canada,4,128.99,1,2026-11,61.0,61.0,0,0.6333,34.7,178,0,0,,0,Healthy,732.0
+ACC-31042,ClientCorp 31042,2026-05-24,Starter,E-Commerce,Partner Referral,Germany,4,153.26,1,2026-11,61.0,61.0,0,0.8929,48.1,121,0,0,,0,Healthy,732.0
+ACC-31188,ClientCorp 31188,2026-03-11,Starter,E-Commerce,Outbound Sales,United States,4,217.9,1,2026-11,61.0,61.0,0,0.5556,30.0,82,0,0,,0,Healthy,732.0
+ACC-31219,ClientCorp 31219,2026-08-15,Starter,FinTech,Inbound Content,United Kingdom,4,108.24,1,2026-11,61.0,61.0,0,0.75,46.5,57,0,0,,0,Healthy,732.0
+ACC-31262,ClientCorp 31262,2026-06-12,Starter,Logistics,Product-Led,Canada,4,125.83,1,2026-11,61.0,61.0,0,0.7083,44.5,107,0,0,,0,Healthy,732.0
+ACC-31377,ClientCorp 31377,2026-07-01,Starter,Logistics,Partner Referral,United Kingdom,4,153.86,1,2026-11,61.0,61.0,0,0.8,48.2,73,1,0,5.0,0,Healthy,732.0
+ACC-31467,ClientCorp 31467,2026-08-18,Starter,E-Commerce,Paid Search,United States,4,218.29,1,2026-11,61.0,61.0,0,0.625,39.3,36,0,0,,0,Healthy,732.0
+ACC-31481,ClientCorp 31481,2026-02-26,Starter,Logistics,Inbound Content,Canada,4,124.31,1,2026-11,61.0,61.0,0,0.85,48.9,173,1,0,5.0,0,Healthy,732.0
+ACC-31514,ClientCorp 31514,2026-05-14,Starter,E-Commerce,Outbound Sales,United States,4,233.75,1,2026-11,61.0,61.0,0,0.8571,49.1,109,0,0,,0,Healthy,732.0
+ACC-31631,ClientCorp 31631,2025-05-25,Starter,E-Commerce,Inbound Content,United States,4,141.43,1,2026-11,61.0,61.0,0,0.8684,43.7,289,1,0,4.0,0,Healthy,732.0
+ACC-31737,ClientCorp 31737,2026-09-07,Starter,HealthTech,Product-Led,United States,4,140.04,1,2026-11,61.0,61.0,0,0.75,39.3,29,2,0,4.5,0,Healthy,732.0
+ACC-31795,ClientCorp 31795,2026-02-16,Starter,Logistics,Product-Led,Australia,4,142.42,1,2026-11,61.0,61.0,0,0.75,39.6,109,1,0,4.0,0,Healthy,732.0
+ACC-31835,ClientCorp 31835,2026-06-20,Starter,E-Commerce,Inbound Content,United Kingdom,4,156.72,1,2026-11,61.0,61.0,0,0.8333,48.7,102,1,0,5.0,0,Healthy,732.0
+ACC-31885,ClientCorp 31885,2026-08-23,Starter,HealthTech,Product-Led,United Kingdom,4,136.08,1,2026-11,61.0,61.0,0,0.625,44.3,47,0,0,,0,Healthy,732.0
+ACC-32012,ClientCorp 32012,2024-10-01,Starter,EdTech,Outbound Sales,United Kingdom,4,200.42,1,2026-11,61.0,61.0,0,0.9022,54.0,355,1,0,4.0,0,Healthy,732.0
+ACC-32064,ClientCorp 32064,2026-05-29,Starter,Logistics,Inbound Content,Canada,4,108.82,1,2026-11,61.0,61.0,0,0.9643,55.3,107,1,0,4.0,0,Healthy,732.0
+ACC-32155,ClientCorp 32155,2026-09-04,Starter,E-Commerce,Product-Led,United States,4,138.31,1,2026-11,61.0,61.0,0,0.6667,33.7,39,0,0,,0,Healthy,732.0
+ACC-31560,ClientCorp 31560,2025-01-20,Starter,E-Commerce,Outbound Sales,United Kingdom,3,201.38,1,2026-11,60.57,60.57,0,0.8696,38.9,268,8,0,4.0,0,Healthy,726.84
+ACC-30899,ClientCorp 30899,2026-02-26,Starter,HealthTech,Inbound Content,Germany,4,134.17,1,2026-11,60.49,60.49,0,0.925,45.5,172,3,0,4.33,0,Healthy,725.88
+ACC-30419,ClientCorp 30419,2025-09-09,Starter,FinTech,Product-Led,India,2,128.52,1,2026-11,60.44,47.38,0,0.7667,23.9,85,2,0,4.5,0,Healthy,725.28
+ACC-31301,ClientCorp 31301,2025-11-22,Starter,FinTech,Product-Led,Germany,2,106.86,1,2026-11,60.23,60.23,0,0.9615,29.2,116,3,0,4.67,0,Healthy,722.76
+ACC-31061,ClientCorp 31061,2025-06-24,Starter,HealthTech,Outbound Sales,India,3,252.05,1,2026-11,60.18,60.18,0,0.963,40.0,217,5,0,4.2,0,Healthy,722.16
+ACC-31614,ClientCorp 31614,2026-03-19,Starter,EdTech,Outbound Sales,United Kingdom,5,208.41,1,2026-11,59.98,59.98,0,0.8,52.2,182,5,0,4.4,0,Healthy,719.76
+ACC-30560,ClientCorp 30560,2025-12-12,Starter,EdTech,Inbound Content,United States,4,107.11,1,2026-11,59.86,48.09,0,0.7292,41.9,168,1,0,4.0,0,Healthy,718.32
+ACC-30016,ClientCorp 30016,2026-05-08,Starter,EdTech,Product-Led,United States,4,133.22,1,2026-11,59.37,59.37,0,0.6786,31.1,103,1,0,4.0,0,Healthy,712.44
+ACC-30039,ClientCorp 30039,2026-06-02,Starter,HealthTech,Partner Referral,Australia,3,139.15,1,2026-11,58.0,58.0,0,1.0,42.3,70,1,0,4.0,0,Healthy,696.0
+ACC-30052,ClientCorp 30052,2025-02-27,Starter,FinTech,Paid Search,India,3,185.03,1,2026-11,58.0,58.0,0,0.6819,23.0,222,4,0,4.75,0,Healthy,696.0
+ACC-30068,ClientCorp 30068,2024-12-22,Starter,E-Commerce,Inbound Content,United States,3,135.95,1,2026-11,58.0,58.0,0,0.7247,29.2,223,2,0,4.5,0,Healthy,696.0
+ACC-30270,ClientCorp 30270,2024-11-02,Starter,HealthTech,Inbound Content,Canada,3,109.69,1,2026-11,58.0,58.0,0,0.7102,27.5,216,2,0,4.0,0,Healthy,696.0
+ACC-30477,ClientCorp 30477,2026-07-05,Starter,Logistics,Inbound Content,United States,3,105.81,1,2026-11,58.0,58.0,0,0.7334,28.8,45,1,0,4.0,0,Healthy,696.0
+ACC-30599,ClientCorp 30599,2026-07-31,Starter,Logistics,Inbound Content,Canada,3,131.19,1,2026-11,58.0,58.0,0,0.9333,34.4,71,2,0,4.5,0,Healthy,696.0
+ACC-30835,ClientCorp 30835,2025-06-13,Starter,FinTech,Outbound Sales,Canada,3,236.22,1,2026-11,58.0,58.0,0,0.6482,28.5,152,2,0,4.5,0,Healthy,696.0
+ACC-30883,ClientCorp 30883,2026-06-22,Starter,E-Commerce,Outbound Sales,United States,3,192.81,1,2026-11,58.0,58.0,0,0.7223,25.7,53,1,0,3.0,0,Healthy,696.0
+ACC-30997,ClientCorp 30997,2026-03-17,Starter,HealthTech,Outbound Sales,United States,3,234.68,1,2026-11,58.0,58.0,0,0.6667,30.6,78,1,0,5.0,0,Healthy,696.0
+ACC-31106,ClientCorp 31106,2026-08-03,Starter,E-Commerce,Inbound Content,United States,3,105.7,1,2026-11,58.0,58.0,0,0.5834,25.3,28,1,0,4.0,0,Healthy,696.0
+ACC-31307,ClientCorp 31307,2026-08-19,Starter,E-Commerce,Outbound Sales,United States,3,221.89,1,2026-11,58.0,58.0,0,0.6667,23.8,34,1,0,4.0,0,Healthy,696.0
+ACC-31326,ClientCorp 31326,2026-07-15,Starter,EdTech,Inbound Content,Germany,3,130.97,1,2026-11,58.0,58.0,0,0.6667,27.8,57,0,0,,0,Healthy,696.0
+ACC-31332,ClientCorp 31332,2026-09-04,Starter,HealthTech,Partner Referral,United States,3,129.43,1,2026-11,58.0,58.0,0,0.6667,27.3,10,1,0,4.0,0,Healthy,696.0
+ACC-31362,ClientCorp 31362,2026-07-25,Starter,HealthTech,Outbound Sales,United Kingdom,3,197.38,1,2026-11,58.0,58.0,0,0.8667,39.8,68,1,0,4.0,0,Healthy,696.0
+ACC-31397,ClientCorp 31397,2026-09-06,Starter,FinTech,Product-Led,India,3,136.79,1,2026-11,58.0,58.0,0,0.7778,32.0,31,0,0,,0,Healthy,696.0
+ACC-31571,ClientCorp 31571,2026-04-21,Starter,E-Commerce,Partner Referral,United States,3,155.01,1,2026-11,58.0,58.0,0,0.7084,27.5,67,0,0,,0,Healthy,696.0
+ACC-31893,ClientCorp 31893,2026-01-09,Starter,E-Commerce,Inbound Content,United States,3,143.92,1,2026-11,58.0,58.0,0,0.6667,23.6,126,1,0,5.0,0,Healthy,696.0
+ACC-31963,ClientCorp 31963,2026-08-08,Starter,HealthTech,Paid Search,United States,3,223.51,1,2026-11,58.0,58.0,0,0.6667,28.5,39,0,0,,0,Healthy,696.0
+ACC-31974,ClientCorp 31974,2026-08-15,Starter,HealthTech,Product-Led,United Kingdom,3,111.97,1,2026-11,58.0,58.0,0,0.75,33.5,35,1,0,4.0,0,Healthy,696.0
+ACC-31977,ClientCorp 31977,2026-05-18,Starter,FinTech,Paid Search,United Kingdom,3,164.67,1,2026-11,58.0,58.0,0,0.7143,25.0,53,0,0,,0,Healthy,696.0
+ACC-31986,ClientCorp 31986,2026-09-01,Starter,HealthTech,Paid Search,United States,3,164.74,1,2026-11,58.0,58.0,0,0.6667,38.0,27,1,0,5.0,0,Healthy,696.0
+ACC-32011,ClientCorp 32011,2025-10-03,Starter,HealthTech,Inbound Content,United Kingdom,3,148.39,1,2026-11,58.0,58.0,0,0.6667,28.9,115,2,0,5.0,0,Healthy,696.0
+ACC-32027,ClientCorp 32027,2026-05-26,Starter,HealthTech,Inbound Content,India,3,111.85,1,2026-11,58.0,58.0,0,0.8572,36.0,85,0,0,,0,Healthy,696.0
+ACC-32099,ClientCorp 32099,2026-05-17,Starter,FinTech,Inbound Content,United Kingdom,3,125.32,1,2026-11,58.0,58.0,0,0.6667,22.1,63,2,0,4.0,0,Healthy,696.0
+ACC-32104,ClientCorp 32104,2025-06-28,Starter,EdTech,Paid Search,Germany,3,236.75,1,2026-11,58.0,58.0,0,0.9259,37.9,183,3,0,4.67,0,Healthy,696.0
+ACC-32147,ClientCorp 32147,2026-05-29,Starter,E-Commerce,Outbound Sales,United States,3,210.95,1,2026-11,58.0,58.0,0,0.6667,23.9,67,1,0,5.0,0,Healthy,696.0
+ACC-31215,ClientCorp 31215,2025-04-12,Starter,Logistics,Paid Search,United States,3,178.15,1,2026-11,57.61,51.17,0,0.85,35.4,232,3,0,5.0,0,Healthy,691.32
+ACC-31151,ClientCorp 31151,2025-02-06,Starter,E-Commerce,Inbound Content,United States,5,115.08,1,2026-11,57.59,57.59,0,0.8818,50.0,464,4,0,4.25,0,Healthy,691.08
+ACC-30291,ClientCorp 30291,2024-11-04,Starter,HealthTech,Outbound Sales,India,4,254.72,1,2026-11,57.58,46.72,0,0.7174,38.3,290,2,0,4.5,0,Healthy,690.96
+ACC-30273,ClientCorp 30273,2025-07-29,Starter,E-Commerce,Product-Led,Germany,5,148.6,1,2026-11,57.27,57.27,0,0.6706,45.5,265,1,0,4.0,0,Healthy,687.24
+ACC-30823,ClientCorp 30823,2024-09-18,Starter,HealthTech,Product-Led,Canada,2,120.25,1,2026-11,57.17,57.17,0,0.9783,27.5,193,4,0,4.25,0,Healthy,686.04
+ACC-30829,ClientCorp 30829,2025-04-12,Starter,HealthTech,Product-Led,United States,4,144.75,1,2026-11,56.78,56.78,0,0.75,42.1,307,3,0,3.67,0,Healthy,681.36
+ACC-31592,ClientCorp 31592,2025-05-18,Starter,Logistics,Paid Search,United Kingdom,2,228.02,1,2026-11,55.84,55.84,0,0.7105,19.1,117,1,0,5.0,0,Healthy,670.08
+ACC-31227,ClientCorp 31227,2025-02-08,Starter,E-Commerce,Outbound Sales,India,3,214.89,1,2026-11,55.83,55.83,0,0.8788,34.0,273,1,0,4.0,0,Healthy,669.96
+ACC-30059,ClientCorp 30059,2024-09-11,Starter,Logistics,Partner Referral,India,5,147.73,1,2026-11,55.8,55.8,0,0.6,43.0,282,1,0,5.0,0,Healthy,669.6
+ACC-31114,ClientCorp 31114,2025-04-16,Starter,EdTech,Inbound Content,United States,5,141.33,1,2026-11,55.29,55.29,0,0.63,44.1,310,3,0,4.67,0,Healthy,663.48
+ACC-30525,ClientCorp 30525,2024-12-07,Starter,FinTech,Paid Search,India,5,231.68,1,2026-11,55.24,55.24,0,0.6435,44.2,382,2,0,4.0,0,Healthy,662.88
+ACC-30249,ClientCorp 30249,2025-07-06,Starter,EdTech,Product-Led,United Kingdom,2,135.39,1,2026-11,55.0,55.0,0,0.9706,29.4,157,1,0,4.0,0,Healthy,660.0
+ACC-30478,ClientCorp 30478,2026-04-25,Starter,E-Commerce,Inbound Content,United States,2,118.52,1,2026-11,55.0,55.0,0,0.5,14.8,35,0,0,,0,Healthy,660.0
+ACC-30506,ClientCorp 30506,2026-07-30,Starter,E-Commerce,Paid Search,United States,2,167.3,1,2026-11,55.0,55.0,0,0.6,13.4,23,0,0,,0,Healthy,660.0
+ACC-30523,ClientCorp 30523,2026-08-09,Starter,HealthTech,Product-Led,United Kingdom,2,121.44,1,2026-11,55.0,55.0,0,0.75,18.0,26,0,0,,0,Healthy,660.0
+ACC-30694,ClientCorp 30694,2026-02-05,Starter,Logistics,Paid Search,Australia,2,217.67,1,2026-11,55.0,55.0,0,0.6,16.5,52,4,0,4.0,0,Healthy,660.0
+ACC-30746,ClientCorp 30746,2026-06-14,Starter,FinTech,Partner Referral,Germany,2,119.7,1,2026-11,55.0,55.0,0,0.5833,13.8,31,2,0,4.5,0,Healthy,660.0
+ACC-31033,ClientCorp 31033,2026-07-26,Starter,E-Commerce,Product-Led,United States,2,130.06,1,2026-11,55.0,55.0,0,0.9,23.4,44,1,0,4.0,0,Healthy,660.0
+ACC-31116,ClientCorp 31116,2025-12-14,Starter,EdTech,Paid Search,Canada,2,230.59,1,2026-11,55.0,55.0,0,0.5,11.4,52,3,0,4.33,0,Healthy,660.0
+ACC-31131,ClientCorp 31131,2026-09-05,Starter,HealthTech,Product-Led,United Kingdom,2,120.41,1,2026-11,55.0,55.0,0,0.6667,16.7,17,1,0,3.0,0,Healthy,660.0
+ACC-31447,ClientCorp 31447,2026-08-15,Starter,HealthTech,Inbound Content,United States,2,118.0,1,2026-11,55.0,55.0,0,1.0,24.8,30,0,0,,0,Healthy,660.0
+ACC-31731,ClientCorp 31731,2026-08-22,Starter,HealthTech,Product-Led,United States,2,151.55,1,2026-11,55.0,55.0,0,0.625,20.5,18,4,0,4.5,0,Healthy,660.0
+ACC-31856,ClientCorp 31856,2026-07-02,Starter,EdTech,Partner Referral,United States,2,135.43,1,2026-11,55.0,55.0,0,0.5,12.4,14,0,0,,0,Healthy,660.0
+ACC-31951,ClientCorp 31951,2026-04-26,Starter,HealthTech,Outbound Sales,United States,2,268.87,1,2026-11,55.0,55.0,0,0.875,27.4,55,2,0,4.0,0,Healthy,660.0
+ACC-31961,ClientCorp 31961,2026-07-18,Starter,EdTech,Product-Led,United States,2,122.47,1,2026-11,55.0,55.0,0,0.7,21.0,23,0,0,,0,Healthy,660.0
+ACC-31187,ClientCorp 31187,2025-10-11,Starter,Logistics,Inbound Content,United States,5,148.56,1,2026-11,54.95,54.95,0,0.5714,39.6,179,0,0,,0,Healthy,659.4
+ACC-30603,ClientCorp 30603,2025-09-07,Starter,FinTech,Inbound Content,Australia,2,136.52,1,2026-11,54.81,54.81,0,0.5,14.7,54,2,0,4.5,0,Healthy,657.72
+ACC-30703,ClientCorp 30703,2025-07-27,Starter,FinTech,Outbound Sales,United States,2,221.06,1,2026-11,54.42,54.42,0,0.5588,13.0,79,2,0,3.5,0,Healthy,653.04
+ACC-31479,ClientCorp 31479,2025-03-22,Starter,Logistics,Inbound Content,India,4,130.19,1,2026-11,54.36,54.36,0,0.631,35.2,217,0,0,,0,Healthy,652.32
+ACC-30180,ClientCorp 30180,2025-05-24,Starter,HealthTech,Product-Led,Germany,2,147.07,1,2026-11,53.94,53.94,0,0.7895,18.1,148,2,0,5.0,0,Healthy,647.28
+ACC-30828,ClientCorp 30828,2026-01-17,Starter,E-Commerce,Inbound Content,Australia,5,123.32,1,2026-11,53.79,53.79,0,0.9091,60.3,272,2,0,5.0,0,Healthy,645.48
+ACC-30156,ClientCorp 30156,2024-09-13,Starter,HealthTech,Product-Led,United States,4,146.27,1,2026-11,53.53,53.53,0,0.7609,45.2,313,4,0,5.0,0,Healthy,642.36
+ACC-30604,ClientCorp 30604,2025-10-04,Starter,E-Commerce,Inbound Content,United Kingdom,2,124.68,1,2026-11,53.28,53.28,0,0.7143,22.1,95,2,0,4.5,0,Healthy,639.36
+ACC-30608,ClientCorp 30608,2025-08-28,Starter,FinTech,Product-Led,United Kingdom,3,112.9,1,2026-11,53.17,53.17,0,0.8334,32.2,188,1,0,4.0,0,Healthy,638.04
+ACC-31373,ClientCorp 31373,2025-11-20,Starter,HealthTech,Inbound Content,United States,5,111.42,1,2026-11,52.87,52.87,0,0.6769,40.8,187,0,0,,0,Healthy,634.44
+ACC-31221,ClientCorp 31221,2025-02-09,Starter,FinTech,Paid Search,United Kingdom,4,163.4,1,2026-11,52.73,52.73,0,0.7159,40.7,283,3,0,4.0,0,Healthy,632.76
+ACC-31246,ClientCorp 31246,2026-05-06,Starter,HealthTech,Partner Referral,United Kingdom,2,106.35,1,2026-11,52.53,52.53,0,0.8571,30.6,38,1,0,,0,Healthy,630.36
+ACC-30442,ClientCorp 30442,2025-12-22,Starter,HealthTech,Product-Led,United States,5,145.5,1,2026-11,52.23,52.23,0,0.6667,53.0,195,1,0,4.0,0,Healthy,626.76
+ACC-30587,ClientCorp 30587,2025-09-15,Starter,Logistics,Inbound Content,Germany,5,139.75,1,2026-11,52.22,52.22,0,0.72,49.3,277,1,0,4.0,0,Healthy,626.64
+ACC-30950,ClientCorp 30950,2025-10-16,Starter,E-Commerce,Paid Search,United States,3,221.55,1,2026-11,51.8,58.0,0,0.6191,24.9,115,1,0,4.0,0,Healthy,621.6
+ACC-31718,ClientCorp 31718,2025-11-19,Starter,EdTech,Inbound Content,United States,3,110.06,1,2026-11,51.46,51.46,0,0.6667,29.1,146,2,0,5.0,0,Healthy,617.52
+ACC-30764,ClientCorp 30764,2026-01-30,Starter,HealthTech,Inbound Content,India,5,138.74,1,2026-11,51.26,51.26,0,0.7455,53.5,213,0,0,,0,Healthy,615.12
+ACC-30321,ClientCorp 30321,2025-03-27,Starter,EdTech,Product-Led,United States,3,151.13,1,2026-11,50.85,50.85,0,0.6984,31.8,240,2,0,4.0,0,Healthy,610.2
+ACC-31907,ClientCorp 31907,2026-04-06,Starter,E-Commerce,Inbound Content,United States,3,152.93,1,2026-11,50.77,50.77,0,0.875,36.9,89,1,0,5.0,0,Healthy,609.24
+ACC-31715,ClientCorp 31715,2026-05-17,Starter,FinTech,Product-Led,Australia,5,155.33,1,2026-11,50.75,50.75,0,0.7143,44.3,102,1,0,5.0,0,Healthy,609.0
+ACC-31212,ClientCorp 31212,2026-03-05,Starter,EdTech,Inbound Content,Germany,4,152.0,1,2026-11,50.73,50.73,0,0.6111,33.2,104,0,0,,0,Healthy,608.76
+ACC-30864,ClientCorp 30864,2026-06-15,Starter,FinTech,Partner Referral,Canada,3,125.99,1,2026-11,50.63,58.0,0,0.7778,34.3,84,0,0,,0,Healthy,607.56
+ACC-30580,ClientCorp 30580,2026-08-26,Starter,EdTech,Paid Search,United States,5,215.58,1,2026-11,50.59,50.59,0,0.6,42.3,64,0,0,,0,Healthy,607.08
+ACC-30181,ClientCorp 30181,2026-05-29,Starter,Logistics,Outbound Sales,United States,4,187.45,1,2026-11,50.42,50.42,0,0.6071,36.3,80,0,0,,0,Healthy,605.04
+ACC-31853,ClientCorp 31853,2025-04-25,Starter,FinTech,Paid Search,United Kingdom,4,196.82,1,2026-11,50.38,50.38,0,0.9,41.5,324,0,0,,0,Healthy,604.56
+ACC-31952,ClientCorp 31952,2026-07-24,Starter,EdTech,Inbound Content,United States,3,133.21,1,2026-11,50.3,50.3,0,0.6,19.6,36,1,0,4.0,0,Healthy,603.6
+ACC-31408,ClientCorp 31408,2025-04-14,Starter,Logistics,Partner Referral,India,2,124.85,1,2026-11,50.17,50.17,0,0.575,15.3,110,3,0,4.5,0,Healthy,602.04
+ACC-30754,ClientCorp 30754,2026-08-12,Starter,FinTech,Product-Led,United Kingdom,5,131.55,1,2026-11,50.0,50.0,0,0.65,40.0,60,0,0,,0,Healthy,600.0
+ACC-30638,ClientCorp 30638,2025-01-26,Starter,Logistics,Paid Search,Germany,2,225.97,1,2026-11,49.85,42.18,0,0.9783,25.4,190,2,0,4.5,0,Healthy,598.2
+ACC-30222,ClientCorp 30222,2026-06-02,Starter,Logistics,Product-Led,Canada,3,123.56,1,2026-11,49.66,49.66,0,0.8889,33.2,58,0,0,,0,Healthy,595.92
+ACC-31121,ClientCorp 31121,2026-04-27,Starter,FinTech,Inbound Content,Canada,4,126.14,1,2026-11,49.46,49.46,0,0.625,33.3,94,1,0,4.0,0,Healthy,593.52
+ACC-30704,ClientCorp 30704,2025-11-04,Starter,HealthTech,Partner Referral,India,2,121.92,1,2026-11,49.33,49.33,0,0.5,13.2,52,1,0,4.0,0,Healthy,591.96
+ACC-30430,ClientCorp 30430,2026-05-27,Starter,HealthTech,Inbound Content,United Kingdom,3,115.16,1,2026-11,49.3,58.0,0,0.6191,26.6,48,5,0,4.4,0,Healthy,591.6
+ACC-31312,ClientCorp 31312,2026-05-30,Starter,E-Commerce,Outbound Sales,United States,2,249.21,1,2026-11,49.28,49.28,0,0.5,19.0,28,0,0,,0,Healthy,591.36
+ACC-30118,ClientCorp 30118,2025-01-04,Starter,FinTech,Outbound Sales,Canada,3,251.08,1,2026-11,49.11,49.11,0,0.8116,36.9,227,4,0,4.0,0,Healthy,589.32
+ACC-31389,ClientCorp 31389,2025-10-10,Starter,HealthTech,Partner Referral,United States,3,152.87,1,2026-11,49.07,49.07,0,0.6191,25.3,121,2,0,5.0,0,Healthy,588.84
+ACC-32144,ClientCorp 32144,2026-08-31,Starter,HealthTech,Paid Search,Germany,3,218.01,1,2026-11,49.07,49.07,0,0.5834,19.5,28,0,0,,0,Healthy,588.84
+ACC-30583,ClientCorp 30583,2024-11-18,Starter,E-Commerce,Paid Search,United Kingdom,4,188.59,1,2026-11,48.64,48.64,0,0.6522,36.1,305,2,0,5.0,0,Healthy,583.68
+ACC-30862,ClientCorp 30862,2025-09-27,Starter,FinTech,Paid Search,United States,2,241.02,1,2026-11,48.46,37.91,0,0.5667,12.9,88,5,0,4.6,0,Healthy,581.52
+ACC-31255,ClientCorp 31255,2026-03-31,Starter,E-Commerce,Product-Led,United Kingdom,5,131.23,1,2026-11,48.18,48.18,0,0.7556,50.6,162,0,0,,0,Healthy,578.16
+ACC-31696,ClientCorp 31696,2026-04-21,Starter,EdTech,Partner Referral,Australia,2,154.58,1,2026-11,47.97,47.97,0,0.5,13.9,29,1,0,4.0,0,Healthy,575.64
+ACC-30524,ClientCorp 30524,2026-05-12,Starter,E-Commerce,Outbound Sales,United States,3,220.33,1,2026-11,47.94,47.94,0,0.8095,34.1,78,1,0,5.0,0,Healthy,575.28
+ACC-31898,ClientCorp 31898,2026-04-10,Starter,HealthTech,Inbound Content,United States,4,152.97,1,2026-11,47.75,47.75,0,0.5625,29.0,103,1,0,4.0,0,Healthy,573.0
+ACC-31538,ClientCorp 31538,2025-10-09,Starter,FinTech,Product-Led,India,4,129.73,1,2026-11,47.5,47.5,0,0.6071,36.1,133,3,0,4.33,0,Healthy,570.0
+ACC-31217,ClientCorp 31217,2026-02-02,Starter,HealthTech,Outbound Sales,United States,3,215.74,1,2026-11,47.34,47.34,0,0.8334,36.3,126,0,0,,0,Healthy,568.08
+ACC-31266,ClientCorp 31266,2025-12-31,Starter,E-Commerce,Outbound Sales,Canada,2,251.68,1,2026-11,47.3,47.3,0,0.9583,23.8,125,1,0,5.0,0,Healthy,567.6
+ACC-32125,ClientCorp 32125,2026-02-25,Starter,Logistics,Product-Led,India,4,117.7,1,2026-11,47.06,61.0,0,0.6,30.6,83,0,0,,0,Healthy,564.72
+ACC-31005,ClientCorp 31005,2025-08-21,Starter,FinTech,Inbound Content,United States,3,131.58,1,2026-11,46.99,46.99,0,0.6042,22.6,108,2,0,5.0,0,Healthy,563.88
+ACC-30307,ClientCorp 30307,2025-07-14,Starter,E-Commerce,Paid Search,United States,3,238.08,1,2026-11,46.9,46.9,0,0.7255,26.8,155,1,0,4.0,0,Healthy,562.8
+ACC-31318,ClientCorp 31318,2024-09-07,Starter,Logistics,Product-Led,United States,2,136.77,1,2026-11,46.17,46.17,0,0.6087,16.0,124,1,0,5.0,0,Healthy,554.04
+ACC-30656,ClientCorp 30656,2025-08-17,Starter,EdTech,Paid Search,United States,5,186.27,1,2026-11,45.71,45.71,0,0.7,47.1,263,1,0,5.0,0,Healthy,548.52
+ACC-31473,ClientCorp 31473,2026-01-05,Starter,E-Commerce,Inbound Content,United States,3,128.75,1,2026-11,45.62,45.62,0,0.7273,34.4,120,2,0,4.0,0,Healthy,547.44
+ACC-32178,ClientCorp 32178,2025-08-30,Starter,EdTech,Product-Led,United Kingdom,4,113.13,1,2026-11,45.47,52.24,0,0.6406,35.6,204,2,0,4.0,0,Healthy,545.64
+ACC-30548,ClientCorp 30548,2026-05-07,Starter,HealthTech,Product-Led,United States,3,129.0,1,2026-11,44.55,44.55,0,0.8095,34.7,58,1,0,4.0,0,Healthy,534.6
+ACC-30137,ClientCorp 30137,2026-07-14,Starter,EdTech,Paid Search,Canada,2,197.0,1,2026-11,44.53,44.53,0,0.6,19.8,26,1,0,5.0,0,Healthy,534.36
+ACC-31218,ClientCorp 31218,2026-09-07,Starter,FinTech,Product-Led,United Kingdom,2,148.28,1,2026-11,44.33,55.0,0,0.5,15.7,14,0,0,,0,Healthy,531.96
+ACC-30047,ClientCorp 30047,2025-04-13,Starter,HealthTech,Partner Referral,United States,2,134.03,1,2026-11,44.12,44.12,0,1.0,28.0,176,1,0,4.0,0,Healthy,529.44
+ACC-31978,ClientCorp 31978,2024-10-08,Starter,E-Commerce,Product-Led,United States,2,123.39,1,2026-11,43.38,43.38,0,0.6739,19.6,144,2,0,4.0,0,Healthy,520.56
+ACC-30406,ClientCorp 30406,2025-10-13,Starter,E-Commerce,Paid Search,United Kingdom,2,209.19,1,2026-11,43.36,43.36,0,0.5357,14.6,69,1,0,4.0,0,Healthy,520.32
+ACC-32160,ClientCorp 32160,2025-08-25,Starter,EdTech,Inbound Content,Australia,4,137.03,1,2026-11,43.07,43.07,0,0.6094,38.8,154,2,0,4.5,0,Healthy,516.84
+ACC-30773,ClientCorp 30773,2025-08-12,Starter,HealthTech,Inbound Content,Germany,3,120.1,1,2026-11,42.56,42.56,0,0.6459,23.5,142,1,0,5.0,0,Healthy,510.72
+ACC-32006,ClientCorp 32006,2026-01-23,Starter,FinTech,Partner Referral,United States,2,117.68,1,2026-11,42.36,42.36,0,0.6818,16.9,71,4,0,4.25,0,Healthy,508.32
+ACC-31689,ClientCorp 31689,2025-10-02,Starter,FinTech,Partner Referral,United States,2,114.6,1,2026-11,41.73,47.46,0,0.6429,14.9,77,0,0,,0,Healthy,500.76
+ACC-31243,ClientCorp 31243,2025-11-16,Starter,EdTech,Paid Search,United States,2,169.45,1,2026-11,41.49,41.49,0,0.6154,17.1,81,3,0,4.0,0,Healthy,497.88
+ACC-30627,ClientCorp 30627,2025-02-10,Starter,E-Commerce,Partner Referral,United States,4,135.11,1,2026-11,41.01,52.35,0,0.6932,36.5,238,2,0,4.5,0,Healthy,492.12
+ACC-30374,ClientCorp 30374,2025-06-21,Starter,FinTech,Paid Search,Australia,3,168.24,1,2026-11,40.62,40.62,0,0.6667,26.4,152,0,0,,0,Healthy,487.44
+ACC-30748,ClientCorp 30748,2024-10-14,Starter,FinTech,Outbound Sales,India,3,269.25,1,2026-11,40.11,40.11,0,0.5942,27.3,187,3,0,4.0,0,Healthy,481.32
+ACC-31781,ClientCorp 31781,2026-03-30,Starter,EdTech,Outbound Sales,United States,4,186.16,1,2026-11,39.73,46.32,0,0.6944,44.7,93,2,0,4.0,0,Healthy,476.76
+ACC-31546,ClientCorp 31546,2025-10-01,Starter,EdTech,Product-Led,Australia,3,155.95,1,2026-11,39.24,48.1,0,0.6667,25.4,121,2,0,4.5,0,Healthy,470.88
+ACC-31629,ClientCorp 31629,2026-05-02,Starter,EdTech,Outbound Sales,United Kingdom,2,227.43,1,2026-11,38.71,38.71,0,0.6429,20.7,38,3,0,4.67,0,Healthy,464.52
+ACC-32009,ClientCorp 32009,2025-12-04,Starter,Logistics,Partner Referral,Australia,3,147.86,1,2026-11,37.79,37.79,0,0.6389,27.4,96,0,0,,0,Healthy,453.48
+ACC-30335,ClientCorp 30335,2025-09-13,Starter,HealthTech,Product-Led,Germany,2,140.9,1,2026-11,37.76,37.76,0,0.8,18.8,111,7,0,4.29,0,Healthy,453.12
+ACC-31657,ClientCorp 31657,2024-11-19,Starter,HealthTech,Product-Led,United States,5,118.56,1,2026-11,37.24,37.24,0,0.6609,43.7,300,3,0,4.0,0,Healthy,446.88
+ACC-31890,ClientCorp 31890,2025-09-05,Starter,E-Commerce,Paid Search,Germany,4,227.43,1,2026-11,37.0,37.0,0,0.7667,41.1,229,2,0,4.5,0,Healthy,444.0
+ACC-30041,ClientCorp 30041,2026-01-09,Starter,EdTech,Product-Led,Canada,2,113.67,1,2026-11,36.78,36.78,0,0.9091,25.6,60,3,0,4.67,0,Healthy,441.36
+ACC-31582,ClientCorp 31582,2026-04-19,Starter,Logistics,Partner Referral,Germany,3,147.56,1,2026-11,36.27,36.27,0,0.6667,32.4,57,1,0,4.0,0,Healthy,435.24
+ACC-30923,ClientCorp 30923,2024-10-19,Starter,E-Commerce,Inbound Content,Canada,5,155.44,1,2026-11,36.09,36.09,0,0.7391,46.1,411,4,0,4.0,0,Healthy,433.08
+ACC-30163,ClientCorp 30163,2025-01-22,Starter,E-Commerce,Product-Led,United Kingdom,5,111.06,1,2026-11,35.52,35.52,0,0.7304,47.9,351,3,0,4.67,0,Healthy,426.24
+ACC-30868,ClientCorp 30868,2026-01-08,Starter,Logistics,Inbound Content,United States,5,127.52,1,2026-11,35.28,44.67,0,0.6182,37.5,149,0,0,,0,Healthy,423.36
+ACC-31752,ClientCorp 31752,2026-05-01,Starter,HealthTech,Outbound Sales,United States,2,215.61,1,2026-11,34.93,34.93,0,0.5,14.1,36,1,0,4.0,0,Healthy,419.16
+ACC-30436,ClientCorp 30436,2025-10-14,Starter,HealthTech,Product-Led,United States,3,145.5,1,2026-11,33.97,33.97,0,0.6191,24.3,107,1,0,4.0,0,Healthy,407.64
+ACC-31966,ClientCorp 31966,2025-07-17,Starter,EdTech,Outbound Sales,Canada,3,270.28,1,2026-11,33.61,33.61,0,0.6471,25.9,153,0,0,,0,Healthy,403.32
+ACC-30108,ClientCorp 30108,2024-11-17,Starter,FinTech,Partner Referral,United Kingdom,2,115.52,1,2026-11,33.16,33.16,0,0.5652,16.2,89,2,0,5.0,0,Healthy,397.92
+ACC-30995,ClientCorp 30995,2025-06-13,Starter,Logistics,Inbound Content,United States,4,115.74,1,2026-11,32.87,32.87,0,0.5972,35.7,199,3,0,4.67,0,Healthy,394.44
+ACC-30133,ClientCorp 30133,2026-03-29,Starter,FinTech,Inbound Content,United States,2,152.19,1,2026-11,32.64,32.64,0,0.6667,17.2,45,0,0,,0,Healthy,391.68
+ACC-31821,ClientCorp 31821,2026-07-03,Starter,HealthTech,Outbound Sales,United States,3,214.28,1,2026-11,31.81,39.41,0,0.6667,32.2,45,1,0,5.0,0,Healthy,381.72
+ACC-31369,ClientCorp 31369,2025-08-11,Starter,FinTech,Inbound Content,United States,2,141.97,1,2026-11,29.77,29.77,0,0.625,15.6,107,2,0,4.5,0,Healthy,357.24
+ACC-31775,ClientCorp 31775,2025-09-15,Starter,HealthTech,Inbound Content,Germany,4,140.49,1,2026-11,29.25,33.31,0,0.6833,36.2,181,4,0,4.25,0,Healthy,351.0
+ACC-30003,ClientCorp 30003,2025-03-29,Starter,HealthTech,Partner Referral,United States,3,128.74,1,2026-11,29.0,29.0,0,0.6349,27.3,189,2,0,4.5,0,Healthy,348.0
+ACC-31072,ClientCorp 31072,2025-01-08,Starter,EdTech,Product-Led,United States,2,153.94,1,2026-11,29.0,29.0,0,0.5435,14.9,107,1,0,5.0,0,Healthy,348.0
+ACC-31275,ClientCorp 31275,2024-12-06,Starter,FinTech,Partner Referral,United States,3,132.45,1,2026-11,29.0,29.0,0,0.6377,24.2,196,0,0,,0,Healthy,348.0
+ACC-31810,ClientCorp 31810,2024-10-04,Starter,EdTech,Product-Led,United States,5,117.31,1,2026-11,29.0,35.61,0,0.6,41.5,323,2,0,3.5,0,Healthy,348.0

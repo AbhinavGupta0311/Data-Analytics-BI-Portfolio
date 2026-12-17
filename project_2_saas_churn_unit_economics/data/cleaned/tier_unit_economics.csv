@@ -1,0 +1,4 @@
+plan_tier,total_accounts,arpu_mrr,avg_cac,monthly_logo_churn_pct,net_revenue_retention_pct,implied_ltv_usd,ltv_to_cac_ratio,cac_payback_months
+Enterprise,295,1078.04,2396.16,1.77,98.46,49945.59,20.84,2.7
+Growth,805,240.62,626.46,5.43,94.19,3636.99,5.81,3.2
+Starter,1100,60.6,164.88,4.36,95.54,1139.08,6.91,3.3

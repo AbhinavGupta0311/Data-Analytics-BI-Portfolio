@@ -1,0 +1,22 @@
+{
+  "accounts": {
+    "raw_rows": 2224,
+    "duplicate_accounts_removed": 24,
+    "country_codes_standardized": 29,
+    "missing_cac_imputed_by_tier_channel_median": 35,
+    "cleaned_rows": 2200
+  },
+  "billing": {
+    "raw_rows": 23273,
+    "duplicate_invoices_removed": 60,
+    "currency_strings_parsed": 140,
+    "quarantined_negative_mrr_rows": 18,
+    "cleaned_rows": 23195
+  },
+  "tickets": {
+    "raw_rows": 5090,
+    "response_time_outliers_winsorized": 20,
+    "csat_non_respondents_flagged_not_imputed": 120,
+    "cleaned_rows": 5090
+  }
+}

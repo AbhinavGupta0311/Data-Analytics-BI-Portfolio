@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

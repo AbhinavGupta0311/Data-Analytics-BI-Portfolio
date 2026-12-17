@@ -1,0 +1,2401 @@
+customer_id,signup_date,region,acquisition_channel,customer_segment,acquisition_cost
+CUST-10000,2025-03-12,North America,Organic Search,Consumer,33.59
+CUST-10001,2026-01-29,Europe,Organic Search,Consumer,34.4
+CUST-10002,2026-09-09,Asia-Pacific,Paid Social,Small Business,46.64
+CUST-10003,2024-08-01,North America,Direct,Small Business,51.63
+CUST-10004,2024-07-05,North America,Affiliate,Consumer,58.87
+CUST-10005,2024-07-05,Asia-Pacific,Direct,Consumer,58.67
+CUST-10006,2024-11-15,North America,Email Referral,Consumer,50.79
+CUST-10007,2024-08-15,North America,Email Referral,Consumer,62.8
+CUST-10008,2026-06-22,North America,Paid Social,Consumer,23.11
+CUST-10009,2025-12-16,Europe,Direct,Consumer,62.47
+CUST-10010,2026-11-10,Europe,Paid Social,Consumer,17.27
+CUST-10011,2026-06-06,Asia-Pacific,Paid Social,Consumer,42.34
+CUST-10012,2026-10-26,Europe,Email Referral,Consumer,18.6
+CUST-10013,2025-01-26,Asia-Pacific,Paid Social,VIP Member,42.97
+CUST-10014,2025-03-11,Latin America,Organic Search,Consumer,33.9
+CUST-10015,2026-07-18,Europe,Paid Social,Consumer,18.16
+CUST-10016,2025-02-01,Europe,Paid Social,Consumer,47.05
+CUST-10017,2024-08-20,Latin America,Affiliate,Consumer,51.29
+CUST-10018,2026-02-09,North America,Paid Social,Small Business,22.88
+CUST-10019,2026-06-05,Asia-Pacific,Affiliate,Consumer,49.42
+CUST-10020,2026-10-31,Asia-Pacific,Paid Social,Consumer,23.13
+CUST-10021,2026-09-25,North America,Affiliate,VIP Member,21.01
+CUST-10022,2024-10-14,Europe,Organic Search,Small Business,21.52
+CUST-10023,2026-05-11,North America,Direct,Small Business,44.55
+CUST-10024,2026-07-15,North America,Paid Social,Consumer,53.72
+CUST-10025,2026-03-07,Europe,Organic Search,Consumer,44.44
+CUST-10026,2026-06-22,North America,Organic Search,Small Business,55.28
+CUST-10027,2026-07-08,Asia-Pacific,Organic Search,Consumer,44.17
+CUST-10028,2025-07-28,Latin America,Paid Social,Small Business,54.66
+CUST-10029,2024-08-05,Asia-Pacific,Email Referral,Small Business,63.8
+CUST-10030,2025-08-06,North America,Direct,Consumer,33.94
+CUST-10031,2024-12-25,North America,Email Referral,Consumer,21.65
+CUST-10032,2024-10-09,North America,Paid Social,Consumer,20.91
+CUST-10033,2024-10-18,North America,Paid Social,Consumer,44.47
+CUST-10034,2026-03-06,Latin America,Affiliate,Small Business,41.9
+CUST-10035,2025-09-17,Europe,Affiliate,Small Business,23.4
+CUST-10036,2025-10-19,North America,Organic Search,Consumer,58.99
+CUST-10037,2026-04-17,Asia-Pacific,Direct,Small Business,62.79
+CUST-10038,2025-10-26,North America,Paid Social,Consumer,26.91
+CUST-10039,2026-01-06,North America,Affiliate,Small Business,24.55
+CUST-10040,2024-09-14,North America,Direct,Consumer,24.91
+CUST-10041,2026-07-19,Europe,Email Referral,Small Business,33.76
+CUST-10042,2025-07-30,Asia-Pacific,Organic Search,Small Business,57.51
+CUST-10043,2024-11-14,North America,Email Referral,Consumer,44.39
+CUST-10044,2026-06-16,Latin America,Organic Search,Consumer,17.45
+CUST-10045,2026-04-08,Asia-Pacific,Affiliate,Small Business,38.12
+CUST-10046,2024-08-16,Asia-Pacific,Organic Search,Consumer,18.61
+CUST-10047,2024-12-17,North America,Email Referral,Small Business,34.72
+CUST-10048,2024-07-14,North America,Direct,VIP Member,34.58
+CUST-10049,2025-02-24,Asia-Pacific,Organic Search,Small Business,47.07
+CUST-10050,2024-09-26,North America,Paid Social,Consumer,42.02
+CUST-10051,2026-03-17,Europe,Email Referral,Consumer,58.61
+CUST-10052,2025-10-03,Asia-Pacific,Paid Social,VIP Member,14.83
+CUST-10053,2026-11-10,North America,Organic Search,Consumer,53.47
+CUST-10054,2026-04-21,Asia-Pacific,Organic Search,Consumer,15.16
+CUST-10055,2025-12-21,Latin America,Paid Social,Consumer,29.52
+CUST-10056,2025-09-22,Asia-Pacific,Email Referral,Small Business,58.86
+CUST-10057,2024-08-17,Europe,Paid Social,Consumer,49.21
+CUST-10058,2024-08-31,Asia-Pacific,Organic Search,Consumer,22.77
+CUST-10059,2025-12-25,Europe,Paid Social,Consumer,39.03
+CUST-10060,2024-07-04,Asia-Pacific,Paid Social,Small Business,50.82
+CUST-10061,2024-08-07,Asia-Pacific,Organic Search,Consumer,61.8
+CUST-10062,2025-01-09,Asia-Pacific,Email Referral,Small Business,46.35
+CUST-10063,2026-08-18,North America,Paid Social,Small Business,15.26
+CUST-10064,2025-08-08,North America,Paid Social,VIP Member,39.48
+CUST-10065,2026-03-17,North America,Direct,VIP Member,21.8
+CUST-10066,2025-06-28,Europe,Paid Social,Consumer,16.44
+CUST-10067,2024-11-30,Europe,Email Referral,Small Business,44.52
+CUST-10068,2025-05-23,Europe,Organic Search,Consumer,53.62
+CUST-10069,2024-09-19,North America,Organic Search,VIP Member,15.84
+CUST-10070,2026-05-09,Asia-Pacific,Organic Search,Consumer,53.96
+CUST-10071,2024-12-09,Latin America,Affiliate,Small Business,50.03
+CUST-10072,2025-05-28,North America,Affiliate,Small Business,52.35
+CUST-10073,2026-11-10,Asia-Pacific,Organic Search,Consumer,26.48
+CUST-10074,2025-12-03,Europe,Organic Search,Small Business,34.07
+CUST-10075,2025-08-08,Europe,Paid Social,Consumer,20.11
+CUST-10076,2025-10-21,North America,Email Referral,Consumer,26.18
+CUST-10077,2026-05-21,Asia-Pacific,Email Referral,Consumer,29.44
+CUST-10078,2025-02-09,Latin America,Email Referral,Consumer,30.29
+CUST-10079,2026-01-12,Asia-Pacific,Direct,Consumer,22.93
+CUST-10080,2026-08-07,Latin America,Organic Search,VIP Member,23.62
+CUST-10081,2025-11-16,Latin America,Email Referral,Consumer,59.97
+CUST-10082,2025-07-28,North America,Paid Social,Consumer,53.98
+CUST-10083,2024-11-05,Europe,Paid Social,VIP Member,31.57
+CUST-10084,2025-02-04,Europe,Direct,Small Business,62.33
+CUST-10085,2026-10-11,Latin America,Organic Search,Consumer,26.19
+CUST-10086,2025-10-20,North America,Email Referral,VIP Member,34.75
+CUST-10087,2025-03-23,Europe,Email Referral,Consumer,55.49
+CUST-10088,2025-07-04,Asia-Pacific,Direct,Consumer,36.59
+CUST-10089,2025-11-21,North America,Paid Social,Consumer,25.97
+CUST-10090,2025-10-17,Asia-Pacific,Paid Social,Small Business,32.8
+CUST-10091,2026-03-08,Other,Affiliate,Consumer,39.54
+CUST-10092,2025-02-12,Latin America,Affiliate,Consumer,45.65
+CUST-10093,2026-01-23,Asia-Pacific,Paid Social,Small Business,34.69
+CUST-10094,2025-07-25,North America,Affiliate,Consumer,36.0
+CUST-10095,2026-10-06,Asia-Pacific,Organic Search,Consumer,27.46
+CUST-10096,2024-11-16,North America,Email Referral,Small Business,41.3
+CUST-10097,2024-11-08,Europe,Affiliate,Small Business,25.19
+CUST-10098,2025-08-11,Europe,Paid Social,Consumer,58.24
+CUST-10099,2025-09-21,Asia-Pacific,Paid Social,Consumer,52.12
+CUST-10100,2026-02-28,North America,Direct,VIP Member,34.92
+CUST-10101,2025-06-21,North America,Affiliate,Consumer,52.11
+CUST-10102,2026-09-13,Asia-Pacific,Direct,Consumer,14.36
+CUST-10103,2025-08-22,Europe,Paid Social,Consumer,31.57
+CUST-10104,2024-10-22,Europe,Direct,Consumer,36.46
+CUST-10105,2024-10-13,North America,Organic Search,VIP Member,37.96
+CUST-10106,2026-11-04,North America,Paid Social,Consumer,52.19
+CUST-10107,2024-10-27,Asia-Pacific,Paid Social,Consumer,63.1
+CUST-10108,2026-10-13,North America,Affiliate,Consumer,33.38
+CUST-10109,2025-03-02,North America,Direct,Consumer,31.88
+CUST-10110,2024-09-21,Latin America,Email Referral,Consumer,45.14
+CUST-10111,2025-03-26,North America,Email Referral,VIP Member,28.34
+CUST-10112,2025-12-23,Asia-Pacific,Paid Social,Small Business,21.21
+CUST-10113,2025-07-12,North America,Paid Social,Consumer,63.04
+CUST-10114,2026-05-23,Asia-Pacific,Paid Social,Consumer,55.29
+CUST-10115,2025-12-20,Asia-Pacific,Organic Search,Consumer,62.88
+CUST-10116,2025-06-18,Asia-Pacific,Paid Social,Consumer,25.11
+CUST-10117,2026-01-10,North America,Affiliate,Consumer,14.91
+CUST-10118,2026-11-02,Europe,Email Referral,Consumer,36.3
+CUST-10119,2025-06-28,Asia-Pacific,Affiliate,Small Business,61.61
+CUST-10120,2024-11-13,North America,Paid Social,Unspecified,21.05
+CUST-10121,2025-06-25,North America,Paid Social,Consumer,19.98
+CUST-10122,2026-07-10,North America,Organic Search,VIP Member,17.52
+CUST-10123,2025-01-08,Latin America,Paid Social,Consumer,53.02
+CUST-10124,2026-10-14,Asia-Pacific,Paid Social,Consumer,54.08
+CUST-10125,2025-11-30,Europe,Organic Search,Small Business,49.46
+CUST-10126,2025-12-12,Asia-Pacific,Organic Search,Consumer,16.72
+CUST-10127,2025-04-05,Europe,Email Referral,Unspecified,50.89
+CUST-10128,2026-09-19,Europe,Paid Social,Small Business,36.88
+CUST-10129,2024-08-01,Europe,Paid Social,Consumer,22.05
+CUST-10130,2025-03-20,Europe,Organic Search,Unspecified,29.05
+CUST-10131,2025-07-04,North America,Paid Social,Consumer,39.56
+CUST-10132,2025-08-25,Asia-Pacific,Paid Social,Small Business,30.81
+CUST-10133,2025-08-22,Asia-Pacific,Paid Social,Consumer,63.46
+CUST-10134,2024-11-08,North America,Email Referral,Consumer,38.21
+CUST-10135,2025-01-15,Europe,Organic Search,Consumer,32.98
+CUST-10136,2024-09-22,North America,Direct,Small Business,48.33
+CUST-10137,2025-11-16,Latin America,Organic Search,Consumer,47.18
+CUST-10138,2025-05-05,Latin America,Paid Social,VIP Member,14.12
+CUST-10139,2025-11-10,Latin America,Organic Search,Consumer,45.54
+CUST-10140,2025-12-01,North America,Paid Social,Consumer,26.43
+CUST-10141,2026-03-10,North America,Organic Search,Consumer,33.14
+CUST-10142,2025-10-25,North America,Affiliate,Consumer,50.02
+CUST-10143,2026-01-22,North America,Paid Social,VIP Member,42.43
+CUST-10144,2025-11-29,North America,Email Referral,Consumer,32.8
+CUST-10145,2026-01-26,North America,Organic Search,Small Business,22.54
+CUST-10146,2025-12-25,Latin America,Organic Search,Consumer,39.78
+CUST-10147,2025-04-05,North America,Paid Social,Consumer,30.29
+CUST-10148,2025-02-02,North America,Paid Social,Unspecified,60.56
+CUST-10149,2026-05-24,Asia-Pacific,Paid Social,VIP Member,41.25
+CUST-10150,2025-04-28,Europe,Direct,Small Business,58.16
+CUST-10151,2025-10-27,Asia-Pacific,Email Referral,Consumer,33.9
+CUST-10152,2024-12-21,Europe,Direct,Consumer,56.2
+CUST-10153,2025-07-15,Asia-Pacific,Organic Search,Consumer,16.88
+CUST-10154,2025-10-10,Europe,Affiliate,Consumer,29.2
+CUST-10155,2026-01-02,Europe,Paid Social,Consumer,17.99
+CUST-10156,2025-10-07,Asia-Pacific,Email Referral,Consumer,15.61
+CUST-10157,2025-05-14,Europe,Direct,Small Business,60.86
+CUST-10158,2026-10-25,North America,Email Referral,VIP Member,50.56
+CUST-10159,2025-09-25,Europe,Direct,VIP Member,45.88
+CUST-10160,2026-06-12,North America,Email Referral,Small Business,41.16
+CUST-10161,2026-04-10,Asia-Pacific,Organic Search,Consumer,43.05
+CUST-10162,2025-11-04,North America,Email Referral,Small Business,46.57
+CUST-10163,2026-08-20,North America,Paid Social,Consumer,56.16
+CUST-10164,2024-10-21,North America,Direct,Consumer,44.44
+CUST-10165,2026-09-19,Asia-Pacific,Affiliate,Consumer,52.18
+CUST-10166,2026-07-19,North America,Organic Search,Consumer,28.33
+CUST-10167,2025-09-17,Asia-Pacific,Organic Search,VIP Member,63.81
+CUST-10168,2026-04-07,Asia-Pacific,Organic Search,Small Business,15.63
+CUST-10169,2025-10-01,North America,Paid Social,Consumer,33.72
+CUST-10170,2025-02-22,Asia-Pacific,Organic Search,Consumer,58.98
+CUST-10171,2026-06-04,North America,Email Referral,Small Business,23.21
+CUST-10172,2025-02-02,North America,Paid Social,Consumer,21.21
+CUST-10173,2025-04-03,Asia-Pacific,Affiliate,Small Business,32.64
+CUST-10174,2025-09-30,Latin America,Organic Search,VIP Member,35.84
+CUST-10175,2026-07-07,North America,Paid Social,Consumer,61.6
+CUST-10176,2025-06-03,Europe,Organic Search,Consumer,56.64
+CUST-10177,2025-09-08,Other,Direct,Consumer,37.67
+CUST-10178,2024-08-06,Europe,Organic Search,Consumer,63.62
+CUST-10179,2024-10-10,Europe,Organic Search,Consumer,46.76
+CUST-10180,2024-08-19,Europe,Organic Search,Consumer,58.56
+CUST-10181,2024-09-02,Europe,Affiliate,Consumer,26.55
+CUST-10182,2026-08-04,North America,Organic Search,Consumer,38.94
+CUST-10183,2026-07-11,Asia-Pacific,Email Referral,Consumer,15.52
+CUST-10184,2026-06-24,Europe,Affiliate,Small Business,14.45
+CUST-10185,2024-08-18,Asia-Pacific,Affiliate,Consumer,49.98
+CUST-10186,2024-09-07,North America,Organic Search,Small Business,20.03
+CUST-10187,2025-03-04,Europe,Organic Search,Consumer,41.94
+CUST-10188,2025-11-10,Europe,Paid Social,Consumer,49.5
+CUST-10189,2025-04-21,North America,Organic Search,Consumer,15.64
+CUST-10190,2025-09-03,North America,Email Referral,Small Business,36.89
+CUST-10191,2024-11-30,Europe,Paid Social,Consumer,48.89
+CUST-10192,2026-04-05,Asia-Pacific,Paid Social,Consumer,59.38
+CUST-10193,2025-04-03,North America,Organic Search,Consumer,29.26
+CUST-10194,2024-08-28,Asia-Pacific,Paid Social,VIP Member,63.69
+CUST-10195,2026-04-15,Europe,Organic Search,Consumer,57.07
+CUST-10196,2026-09-03,Asia-Pacific,Email Referral,Consumer,47.18
+CUST-10197,2024-07-13,Europe,Organic Search,Small Business,33.99
+CUST-10198,2025-07-20,Europe,Direct,Consumer,50.27
+CUST-10199,2026-06-28,Europe,Email Referral,Consumer,55.63
+CUST-10200,2026-03-14,Latin America,Organic Search,Small Business,29.47
+CUST-10201,2026-07-24,Europe,Organic Search,Consumer,64.63
+CUST-10202,2025-07-01,Europe,Paid Social,Consumer,60.34
+CUST-10203,2025-05-24,Europe,Organic Search,Consumer,38.76
+CUST-10204,2026-03-17,Asia-Pacific,Organic Search,Consumer,50.86
+CUST-10205,2024-11-13,North America,Affiliate,VIP Member,40.72
+CUST-10206,2025-01-27,Europe,Email Referral,Consumer,52.81
+CUST-10207,2025-12-11,Europe,Organic Search,Consumer,56.18
+CUST-10208,2026-02-09,Latin America,Paid Social,Consumer,15.18
+CUST-10209,2024-10-14,Europe,Organic Search,Small Business,18.04
+CUST-10210,2025-09-21,Europe,Direct,Small Business,31.16
+CUST-10211,2025-05-18,Latin America,Organic Search,Consumer,60.8
+CUST-10212,2025-09-15,Europe,Email Referral,VIP Member,34.31
+CUST-10213,2026-10-22,North America,Affiliate,Consumer,59.26
+CUST-10214,2024-09-06,North America,Organic Search,Small Business,37.58
+CUST-10215,2026-11-24,North America,Organic Search,Consumer,28.73
+CUST-10216,2025-07-31,North America,Paid Social,Consumer,59.93
+CUST-10217,2026-05-11,Europe,Affiliate,Small Business,42.59
+CUST-10218,2025-07-09,Asia-Pacific,Paid Social,Small Business,32.38
+CUST-10219,2025-03-31,Asia-Pacific,Email Referral,Consumer,16.26
+CUST-10220,2026-05-10,North America,Affiliate,Consumer,19.66
+CUST-10221,2026-02-26,Europe,Affiliate,Small Business,21.1
+CUST-10222,2024-11-04,North America,Paid Social,Consumer,32.61
+CUST-10223,2026-03-13,Latin America,Paid Social,Consumer,44.97
+CUST-10224,2026-04-24,North America,Email Referral,Consumer,29.69
+CUST-10225,2025-06-07,Europe,Organic Search,Consumer,17.34
+CUST-10226,2026-09-23,North America,Affiliate,Consumer,27.51
+CUST-10227,2026-01-15,Europe,Organic Search,Consumer,34.84
+CUST-10228,2025-04-20,Europe,Organic Search,VIP Member,64.61
+CUST-10229,2024-07-10,Asia-Pacific,Affiliate,Consumer,34.04
+CUST-10230,2026-02-14,North America,Paid Social,Small Business,18.55
+CUST-10231,2024-12-31,Latin America,Organic Search,VIP Member,43.64
+CUST-10232,2026-04-27,Europe,Organic Search,Small Business,60.9
+CUST-10233,2025-10-06,Asia-Pacific,Paid Social,Consumer,54.12
+CUST-10234,2025-08-15,Asia-Pacific,Affiliate,Consumer,56.65
+CUST-10235,2024-11-22,Latin America,Organic Search,Consumer,61.34
+CUST-10236,2026-03-19,North America,Organic Search,Consumer,46.46
+CUST-10237,2024-11-23,North America,Paid Social,VIP Member,64.74
+CUST-10238,2025-07-03,North America,Direct,Small Business,15.7
+CUST-10239,2026-07-06,North America,Organic Search,Consumer,56.58
+CUST-10240,2026-09-18,Europe,Direct,Consumer,57.71
+CUST-10241,2026-11-18,Latin America,Direct,Unspecified,60.75
+CUST-10242,2026-10-22,Latin America,Organic Search,Consumer,38.39
+CUST-10243,2025-11-02,Europe,Affiliate,Small Business,54.18
+CUST-10244,2024-12-24,Europe,Email Referral,Consumer,23.95
+CUST-10245,2026-07-09,Asia-Pacific,Paid Social,Small Business,44.76
+CUST-10246,2026-06-06,Latin America,Paid Social,Small Business,32.29
+CUST-10247,2026-11-19,North America,Affiliate,Consumer,44.4
+CUST-10248,2026-01-24,Europe,Affiliate,Consumer,48.45
+CUST-10249,2024-11-02,Asia-Pacific,Affiliate,Small Business,31.7
+CUST-10250,2025-09-16,North America,Direct,Consumer,25.03
+CUST-10251,2025-07-30,Europe,Paid Social,Consumer,30.41
+CUST-10252,2026-07-12,Latin America,Affiliate,Consumer,47.86
+CUST-10253,2025-06-11,Latin America,Affiliate,Consumer,48.52
+CUST-10254,2025-04-16,Latin America,Organic Search,Small Business,51.81
+CUST-10255,2024-09-09,Asia-Pacific,Organic Search,Consumer,20.45
+CUST-10256,2026-07-06,North America,Paid Social,Consumer,55.74
+CUST-10257,2026-04-26,North America,Affiliate,VIP Member,49.1
+CUST-10258,2024-08-06,Europe,Organic Search,Consumer,15.56
+CUST-10259,2025-07-17,Europe,Email Referral,Consumer,31.12
+CUST-10260,2025-08-27,Europe,Organic Search,Small Business,37.8
+CUST-10261,2025-08-18,Europe,Paid Social,VIP Member,32.39
+CUST-10262,2026-09-17,Europe,Email Referral,Consumer,19.99
+CUST-10263,2024-11-10,Asia-Pacific,Organic Search,Small Business,24.57
+CUST-10264,2025-03-27,North America,Direct,Consumer,15.25
+CUST-10265,2024-12-07,North America,Organic Search,Consumer,18.75
+CUST-10266,2025-01-31,North America,Direct,VIP Member,27.58
+CUST-10267,2026-09-07,North America,Organic Search,VIP Member,55.82
+CUST-10268,2026-10-06,Asia-Pacific,Direct,Consumer,40.86
+CUST-10269,2024-08-09,Europe,Email Referral,Consumer,35.65
+CUST-10270,2026-01-08,North America,Organic Search,Consumer,47.77
+CUST-10271,2025-01-21,Asia-Pacific,Organic Search,Consumer,41.62
+CUST-10272,2024-12-17,Europe,Organic Search,VIP Member,20.71
+CUST-10273,2025-03-15,North America,Email Referral,Small Business,25.35
+CUST-10274,2024-12-19,North America,Affiliate,Consumer,25.35
+CUST-10275,2025-09-05,North America,Paid Social,Consumer,44.6
+CUST-10276,2026-11-24,Europe,Paid Social,Consumer,37.54
+CUST-10277,2025-11-29,North America,Email Referral,Consumer,33.77
+CUST-10278,2026-03-29,North America,Paid Social,Small Business,42.39
+CUST-10279,2025-09-08,North America,Email Referral,Consumer,63.48
+CUST-10280,2024-07-13,Europe,Paid Social,Consumer,30.02
+CUST-10281,2024-09-13,North America,Email Referral,Consumer,40.53
+CUST-10282,2025-02-22,Asia-Pacific,Direct,VIP Member,38.5
+CUST-10283,2025-01-31,North America,Paid Social,Consumer,50.55
+CUST-10284,2026-07-10,Europe,Organic Search,Consumer,51.24
+CUST-10285,2026-07-13,Europe,Organic Search,Consumer,51.18
+CUST-10286,2026-07-22,Europe,Paid Social,Consumer,24.28
+CUST-10287,2026-01-13,North America,Paid Social,Consumer,36.9
+CUST-10288,2025-11-02,Asia-Pacific,Direct,Consumer,55.37
+CUST-10289,2026-01-23,Asia-Pacific,Email Referral,Consumer,33.46
+CUST-10290,2025-06-23,North America,Paid Social,Consumer,64.2
+CUST-10291,2026-02-10,North America,Affiliate,Small Business,32.6
+CUST-10292,2026-05-31,Latin America,Organic Search,Consumer,39.38
+CUST-10293,2026-05-03,Europe,Affiliate,Consumer,38.2
+CUST-10294,2025-12-23,North America,Organic Search,Consumer,36.12
+CUST-10295,2024-08-21,North America,Email Referral,Small Business,57.13
+CUST-10296,2026-03-30,Europe,Direct,Small Business,21.92
+CUST-10297,2025-05-19,Asia-Pacific,Affiliate,Small Business,42.95
+CUST-10298,2026-04-16,Europe,Affiliate,Consumer,45.55
+CUST-10299,2025-10-18,Latin America,Paid Social,Consumer,57.41
+CUST-10300,2026-08-15,Europe,Affiliate,Consumer,45.07
+CUST-10301,2025-04-24,North America,Paid Social,Consumer,62.96
+CUST-10302,2026-09-28,Europe,Email Referral,Consumer,58.48
+CUST-10303,2026-07-14,North America,Organic Search,Consumer,31.79
+CUST-10304,2025-04-18,North America,Organic Search,Consumer,57.86
+CUST-10305,2025-08-29,North America,Paid Social,Consumer,62.88
+CUST-10306,2025-10-11,North America,Organic Search,Consumer,27.12
+CUST-10307,2026-05-08,Asia-Pacific,Affiliate,Consumer,45.12
+CUST-10308,2026-02-27,North America,Affiliate,Small Business,28.37
+CUST-10309,2026-07-20,Europe,Direct,Consumer,47.13
+CUST-10310,2025-05-22,Europe,Organic Search,Small Business,18.78
+CUST-10311,2025-09-18,Europe,Direct,Consumer,51.44
+CUST-10312,2025-07-15,Asia-Pacific,Organic Search,Small Business,35.41
+CUST-10313,2026-09-09,Asia-Pacific,Paid Social,Small Business,43.95
+CUST-10314,2025-03-26,Asia-Pacific,Affiliate,Consumer,15.32
+CUST-10315,2025-11-29,North America,Organic Search,VIP Member,49.47
+CUST-10316,2024-10-14,Europe,Organic Search,Consumer,39.3
+CUST-10317,2026-07-19,Europe,Organic Search,Consumer,45.89
+CUST-10318,2025-06-04,North America,Paid Social,Small Business,30.1
+CUST-10319,2025-04-26,North America,Affiliate,Consumer,21.44
+CUST-10320,2025-11-25,North America,Organic Search,Consumer,36.21
+CUST-10321,2025-09-12,Europe,Organic Search,Consumer,62.14
+CUST-10322,2026-07-17,Europe,Paid Social,Consumer,25.62
+CUST-10323,2025-10-11,North America,Organic Search,Consumer,48.47
+CUST-10324,2025-09-28,Asia-Pacific,Email Referral,Consumer,16.54
+CUST-10325,2024-10-01,Latin America,Direct,Consumer,50.62
+CUST-10326,2024-07-20,North America,Affiliate,Consumer,26.16
+CUST-10327,2025-06-16,Latin America,Affiliate,Consumer,37.03
+CUST-10328,2026-11-26,North America,Paid Social,Consumer,32.76
+CUST-10329,2026-09-16,Latin America,Affiliate,Small Business,19.75
+CUST-10330,2026-01-05,Latin America,Organic Search,Consumer,31.62
+CUST-10331,2026-01-07,North America,Organic Search,Consumer,31.86
+CUST-10332,2025-06-10,Asia-Pacific,Email Referral,Small Business,40.63
+CUST-10333,2024-12-04,Latin America,Organic Search,VIP Member,63.59
+CUST-10334,2024-07-08,Latin America,Direct,Consumer,37.97
+CUST-10335,2025-04-25,Latin America,Email Referral,Consumer,60.64
+CUST-10336,2025-04-05,Europe,Direct,Small Business,37.54
+CUST-10337,2024-12-16,North America,Paid Social,VIP Member,19.48
+CUST-10338,2025-02-14,Asia-Pacific,Paid Social,Consumer,25.74
+CUST-10339,2024-07-22,Europe,Affiliate,Consumer,34.78
+CUST-10340,2025-12-18,Europe,Organic Search,Consumer,30.59
+CUST-10341,2026-09-25,Europe,Paid Social,Consumer,58.16
+CUST-10342,2026-02-28,Europe,Email Referral,VIP Member,48.61
+CUST-10343,2025-07-30,North America,Direct,Small Business,43.49
+CUST-10344,2025-07-05,Asia-Pacific,Affiliate,Consumer,39.05
+CUST-10345,2025-03-28,North America,Organic Search,Consumer,34.26
+CUST-10346,2024-11-03,Asia-Pacific,Paid Social,Small Business,45.22
+CUST-10347,2025-12-09,Asia-Pacific,Email Referral,Consumer,20.35
+CUST-10348,2025-11-11,Europe,Organic Search,Small Business,22.29
+CUST-10349,2024-07-07,Europe,Paid Social,Consumer,29.46
+CUST-10350,2025-07-01,North America,Organic Search,Consumer,22.73
+CUST-10351,2025-03-02,Latin America,Organic Search,Consumer,48.53
+CUST-10352,2024-11-27,Asia-Pacific,Paid Social,Consumer,15.26
+CUST-10353,2026-03-11,North America,Organic Search,VIP Member,22.17
+CUST-10354,2025-10-06,North America,Email Referral,Consumer,60.03
+CUST-10355,2026-01-09,North America,Organic Search,Consumer,64.87
+CUST-10356,2026-03-20,Europe,Email Referral,Consumer,38.87
+CUST-10357,2026-11-11,Latin America,Organic Search,Consumer,39.26
+CUST-10358,2026-06-07,Asia-Pacific,Direct,Consumer,53.44
+CUST-10359,2025-12-28,North America,Organic Search,Small Business,15.85
+CUST-10360,2026-08-13,Asia-Pacific,Paid Social,Consumer,35.78
+CUST-10361,2025-08-25,North America,Paid Social,Consumer,19.09
+CUST-10362,2026-11-14,Asia-Pacific,Organic Search,Consumer,34.45
+CUST-10363,2026-05-02,North America,Paid Social,Consumer,64.17
+CUST-10364,2026-01-24,Europe,Affiliate,Small Business,52.44
+CUST-10365,2026-09-03,Latin America,Direct,Consumer,64.24
+CUST-10366,2025-09-27,North America,Paid Social,Consumer,52.05
+CUST-10367,2026-03-27,Asia-Pacific,Organic Search,Small Business,45.01
+CUST-10368,2025-03-08,Latin America,Email Referral,Small Business,52.47
+CUST-10369,2026-10-26,North America,Email Referral,Small Business,47.61
+CUST-10370,2025-12-31,North America,Organic Search,Consumer,37.67
+CUST-10371,2026-05-20,Europe,Affiliate,Consumer,28.92
+CUST-10372,2025-08-10,North America,Paid Social,Small Business,40.53
+CUST-10373,2026-08-02,North America,Email Referral,Consumer,27.18
+CUST-10374,2024-09-04,Europe,Paid Social,Consumer,38.82
+CUST-10375,2024-10-09,Asia-Pacific,Paid Social,Consumer,21.45
+CUST-10376,2025-09-20,North America,Organic Search,Small Business,42.84
+CUST-10377,2026-04-06,North America,Affiliate,Consumer,26.51
+CUST-10378,2026-06-13,Asia-Pacific,Organic Search,Consumer,28.97
+CUST-10379,2025-07-23,Europe,Affiliate,Consumer,39.45
+CUST-10380,2026-01-23,Asia-Pacific,Affiliate,Consumer,22.29
+CUST-10381,2025-10-30,Europe,Affiliate,Small Business,63.08
+CUST-10382,2026-10-25,Latin America,Organic Search,Consumer,36.79
+CUST-10383,2026-01-27,Europe,Organic Search,Consumer,31.97
+CUST-10384,2025-07-02,North America,Paid Social,VIP Member,15.49
+CUST-10385,2026-11-01,Asia-Pacific,Email Referral,Small Business,57.01
+CUST-10386,2024-10-03,Europe,Direct,Consumer,45.92
+CUST-10387,2026-11-14,North America,Paid Social,VIP Member,35.24
+CUST-10388,2024-11-13,North America,Affiliate,Consumer,26.52
+CUST-10389,2025-03-11,Asia-Pacific,Organic Search,Small Business,52.0
+CUST-10390,2026-06-23,North America,Paid Social,Consumer,62.22
+CUST-10391,2026-04-07,North America,Organic Search,Consumer,33.42
+CUST-10392,2026-11-01,North America,Affiliate,Consumer,20.88
+CUST-10393,2026-04-21,Europe,Organic Search,Consumer,19.57
+CUST-10394,2026-01-12,Europe,Organic Search,Consumer,14.32
+CUST-10395,2025-05-01,Europe,Affiliate,Consumer,51.94
+CUST-10396,2024-07-05,North America,Paid Social,Consumer,64.05
+CUST-10397,2024-10-18,North America,Organic Search,Consumer,64.63
+CUST-10398,2025-03-20,Europe,Organic Search,Consumer,53.99
+CUST-10399,2024-08-06,North America,Paid Social,VIP Member,22.27
+CUST-10400,2025-09-21,Europe,Paid Social,Small Business,63.86
+CUST-10401,2026-05-16,North America,Organic Search,VIP Member,30.72
+CUST-10402,2026-10-26,North America,Email Referral,Consumer,31.01
+CUST-10403,2025-09-04,North America,Organic Search,Consumer,49.05
+CUST-10404,2026-08-10,Europe,Email Referral,Consumer,16.5
+CUST-10405,2026-11-15,North America,Paid Social,Consumer,56.11
+CUST-10406,2026-07-27,Asia-Pacific,Organic Search,Consumer,64.86
+CUST-10407,2025-08-14,North America,Organic Search,Small Business,53.53
+CUST-10408,2025-04-13,Europe,Organic Search,Consumer,53.87
+CUST-10409,2026-11-08,Europe,Organic Search,Small Business,33.91
+CUST-10410,2025-01-29,North America,Paid Social,Consumer,17.36
+CUST-10411,2025-06-28,Europe,Direct,Consumer,54.43
+CUST-10412,2024-09-04,North America,Affiliate,Consumer,44.46
+CUST-10413,2026-05-30,Europe,Paid Social,VIP Member,60.38
+CUST-10414,2026-01-23,North America,Paid Social,Consumer,19.91
+CUST-10415,2024-09-13,Asia-Pacific,Paid Social,Consumer,29.56
+CUST-10416,2025-01-12,Latin America,Affiliate,Consumer,32.39
+CUST-10417,2025-11-01,North America,Organic Search,Consumer,48.85
+CUST-10418,2025-10-19,Europe,Organic Search,VIP Member,54.18
+CUST-10419,2026-06-06,Asia-Pacific,Paid Social,VIP Member,63.01
+CUST-10420,2025-02-20,North America,Organic Search,Small Business,29.07
+CUST-10421,2026-09-22,Asia-Pacific,Paid Social,VIP Member,39.18
+CUST-10422,2025-07-27,Europe,Affiliate,Small Business,15.48
+CUST-10423,2026-06-24,Latin America,Direct,Consumer,26.9
+CUST-10424,2025-01-26,Latin America,Organic Search,Consumer,33.07
+CUST-10425,2024-08-02,North America,Paid Social,Consumer,44.28
+CUST-10426,2024-08-18,Europe,Paid Social,Consumer,38.01
+CUST-10427,2025-05-24,Europe,Paid Social,Consumer,32.59
+CUST-10428,2026-10-17,North America,Paid Social,Consumer,45.83
+CUST-10429,2024-08-12,North America,Organic Search,VIP Member,56.26
+CUST-10430,2025-05-21,Latin America,Affiliate,VIP Member,26.33
+CUST-10431,2024-10-05,North America,Direct,Consumer,31.49
+CUST-10432,2026-09-28,Europe,Email Referral,Small Business,49.95
+CUST-10433,2026-02-15,Asia-Pacific,Email Referral,Consumer,53.67
+CUST-10434,2026-05-03,North America,Paid Social,Consumer,56.1
+CUST-10435,2026-03-20,Europe,Paid Social,Consumer,24.68
+CUST-10436,2026-01-30,Latin America,Organic Search,Consumer,41.5
+CUST-10437,2026-05-12,Europe,Email Referral,Consumer,59.9
+CUST-10438,2024-07-08,North America,Organic Search,Consumer,33.99
+CUST-10439,2026-08-01,North America,Affiliate,Consumer,35.92
+CUST-10440,2026-04-13,Latin America,Paid Social,Consumer,64.23
+CUST-10441,2026-04-12,North America,Paid Social,VIP Member,19.77
+CUST-10442,2025-06-12,Europe,Paid Social,Consumer,49.99
+CUST-10443,2026-06-05,North America,Direct,Consumer,57.36
+CUST-10444,2025-06-02,Europe,Organic Search,Consumer,21.69
+CUST-10445,2024-08-13,Latin America,Organic Search,Consumer,50.44
+CUST-10446,2026-09-07,Europe,Organic Search,Consumer,37.96
+CUST-10447,2025-01-23,Latin America,Email Referral,Consumer,57.5
+CUST-10448,2024-09-28,North America,Direct,Consumer,60.28
+CUST-10449,2025-12-30,Europe,Organic Search,Consumer,58.5
+CUST-10450,2025-01-22,Asia-Pacific,Direct,Small Business,17.28
+CUST-10451,2026-07-26,Europe,Organic Search,Consumer,52.6
+CUST-10452,2025-07-26,North America,Email Referral,Consumer,61.0
+CUST-10453,2024-07-04,Asia-Pacific,Organic Search,Consumer,45.69
+CUST-10454,2026-10-16,North America,Paid Social,Consumer,44.64
+CUST-10455,2025-09-26,Europe,Email Referral,Consumer,16.3
+CUST-10456,2025-02-17,Latin America,Paid Social,Consumer,57.66
+CUST-10457,2026-02-17,North America,Organic Search,Consumer,16.37
+CUST-10458,2025-10-10,North America,Affiliate,Small Business,29.99
+CUST-10459,2024-07-27,North America,Direct,Consumer,61.22
+CUST-10460,2026-04-30,North America,Paid Social,Consumer,62.44
+CUST-10461,2025-06-19,North America,Email Referral,Small Business,64.59
+CUST-10462,2026-03-08,Asia-Pacific,Affiliate,Consumer,38.3
+CUST-10463,2026-08-28,North America,Organic Search,Small Business,23.05
+CUST-10464,2025-12-20,Europe,Affiliate,VIP Member,38.89
+CUST-10465,2026-02-12,North America,Organic Search,VIP Member,19.22
+CUST-10466,2025-02-10,North America,Affiliate,Consumer,58.5
+CUST-10467,2025-01-26,North America,Organic Search,Consumer,42.59
+CUST-10468,2025-07-01,Asia-Pacific,Organic Search,Consumer,34.63
+CUST-10469,2026-07-21,Europe,Paid Social,Consumer,18.06
+CUST-10470,2025-10-05,North America,Paid Social,Consumer,34.67
+CUST-10471,2025-05-03,Asia-Pacific,Affiliate,Consumer,58.18
+CUST-10472,2026-05-18,Europe,Direct,Consumer,49.87
+CUST-10473,2026-07-21,North America,Organic Search,Consumer,18.21
+CUST-10474,2026-09-03,Latin America,Organic Search,Consumer,22.16
+CUST-10475,2025-03-21,Other,Paid Social,Consumer,34.01
+CUST-10476,2026-03-17,North America,Paid Social,VIP Member,19.17
+CUST-10477,2025-12-02,Europe,Paid Social,Consumer,61.64
+CUST-10478,2025-07-31,North America,Affiliate,Consumer,47.27
+CUST-10479,2025-06-15,North America,Affiliate,VIP Member,18.84
+CUST-10480,2024-10-09,Asia-Pacific,Organic Search,Consumer,54.19
+CUST-10481,2025-02-27,North America,Paid Social,Consumer,32.79
+CUST-10482,2025-10-27,Asia-Pacific,Email Referral,Small Business,26.49
+CUST-10483,2026-08-20,Latin America,Paid Social,Consumer,43.07
+CUST-10484,2026-08-02,Europe,Organic Search,Consumer,14.68
+CUST-10485,2024-12-13,Asia-Pacific,Paid Social,Small Business,37.74
+CUST-10486,2026-02-18,Asia-Pacific,Paid Social,Small Business,57.03
+CUST-10487,2024-09-13,Latin America,Organic Search,Small Business,61.33
+CUST-10488,2026-02-15,North America,Affiliate,VIP Member,31.47
+CUST-10489,2025-04-27,North America,Paid Social,Consumer,46.76
+CUST-10490,2025-07-31,Europe,Email Referral,Small Business,25.57
+CUST-10491,2026-03-24,Europe,Paid Social,Consumer,42.57
+CUST-10492,2025-07-09,North America,Affiliate,Small Business,26.96
+CUST-10493,2026-06-11,Europe,Organic Search,Small Business,43.14
+CUST-10494,2025-10-13,North America,Organic Search,Small Business,22.76
+CUST-10495,2026-11-26,Latin America,Paid Social,VIP Member,62.0
+CUST-10496,2026-01-13,North America,Paid Social,Consumer,59.23
+CUST-10497,2025-03-18,North America,Organic Search,Small Business,31.18
+CUST-10498,2026-05-14,North America,Affiliate,Consumer,53.61
+CUST-10499,2025-06-24,North America,Organic Search,Consumer,18.87
+CUST-10500,2025-10-14,North America,Organic Search,Small Business,51.76
+CUST-10501,2024-10-29,North America,Paid Social,Small Business,28.41
+CUST-10502,2024-10-14,North America,Affiliate,Consumer,20.92
+CUST-10503,2025-11-18,North America,Affiliate,Consumer,48.59
+CUST-10504,2024-12-12,North America,Email Referral,Consumer,37.96
+CUST-10505,2026-11-25,North America,Paid Social,Consumer,41.04
+CUST-10506,2026-07-23,North America,Email Referral,Consumer,40.55
+CUST-10507,2026-03-09,North America,Email Referral,VIP Member,17.03
+CUST-10508,2026-04-08,North America,Organic Search,Consumer,16.62
+CUST-10509,2025-12-06,North America,Paid Social,VIP Member,44.66
+CUST-10510,2024-08-23,North America,Affiliate,Consumer,45.82
+CUST-10511,2025-06-11,Asia-Pacific,Paid Social,Small Business,16.41
+CUST-10512,2025-09-10,Latin America,Email Referral,Consumer,33.3
+CUST-10513,2026-09-14,Latin America,Paid Social,Small Business,45.26
+CUST-10514,2025-01-10,Europe,Paid Social,Consumer,47.49
+CUST-10515,2025-09-11,Europe,Organic Search,Small Business,56.24
+CUST-10516,2025-04-29,North America,Email Referral,VIP Member,35.46
+CUST-10517,2024-10-27,Asia-Pacific,Affiliate,Consumer,41.96
+CUST-10518,2024-09-29,Asia-Pacific,Organic Search,Consumer,43.51
+CUST-10519,2025-05-18,Asia-Pacific,Paid Social,Consumer,29.91
+CUST-10520,2024-09-11,Asia-Pacific,Organic Search,Small Business,16.75
+CUST-10521,2024-08-29,Europe,Organic Search,Consumer,14.22
+CUST-10522,2025-05-05,Asia-Pacific,Direct,Consumer,56.64
+CUST-10523,2024-12-25,Asia-Pacific,Paid Social,Consumer,24.21
+CUST-10524,2025-11-01,North America,Paid Social,Consumer,46.14
+CUST-10525,2024-07-16,Latin America,Organic Search,Small Business,43.43
+CUST-10526,2025-03-23,North America,Direct,Small Business,34.38
+CUST-10527,2025-08-03,Latin America,Organic Search,Small Business,56.51
+CUST-10528,2026-10-26,Asia-Pacific,Email Referral,Small Business,49.62
+CUST-10529,2026-01-10,North America,Organic Search,VIP Member,15.16
+CUST-10530,2026-08-15,Europe,Organic Search,Consumer,53.61
+CUST-10531,2025-04-29,North America,Email Referral,VIP Member,39.86
+CUST-10532,2025-07-31,Asia-Pacific,Organic Search,Consumer,31.7
+CUST-10533,2025-07-05,Asia-Pacific,Email Referral,Consumer,51.07
+CUST-10534,2026-08-20,Europe,Organic Search,Small Business,48.99
+CUST-10535,2026-10-23,Asia-Pacific,Affiliate,Consumer,29.84
+CUST-10536,2026-10-25,North America,Affiliate,Consumer,64.13
+CUST-10537,2026-04-23,North America,Email Referral,Consumer,47.08
+CUST-10538,2025-09-16,Europe,Organic Search,Consumer,44.89
+CUST-10539,2025-10-19,North America,Email Referral,VIP Member,17.56
+CUST-10540,2026-11-10,Europe,Direct,Consumer,28.25
+CUST-10541,2025-03-08,North America,Organic Search,Consumer,36.8
+CUST-10542,2025-05-02,North America,Organic Search,Consumer,46.16
+CUST-10543,2026-08-29,Europe,Affiliate,Consumer,40.15
+CUST-10544,2025-06-05,Asia-Pacific,Organic Search,Consumer,52.91
+CUST-10545,2025-01-23,North America,Email Referral,Consumer,27.39
+CUST-10546,2025-11-06,Asia-Pacific,Affiliate,Consumer,49.81
+CUST-10547,2025-04-13,Europe,Organic Search,Consumer,55.65
+CUST-10548,2026-08-23,North America,Paid Social,Consumer,53.02
+CUST-10549,2026-09-08,Europe,Paid Social,Consumer,53.31
+CUST-10550,2025-03-27,Europe,Paid Social,Small Business,59.31
+CUST-10551,2025-10-09,North America,Affiliate,Consumer,18.29
+CUST-10552,2026-11-13,Europe,Organic Search,Consumer,49.56
+CUST-10553,2026-04-15,North America,Paid Social,VIP Member,63.4
+CUST-10554,2025-01-06,North America,Affiliate,Consumer,43.26
+CUST-10555,2025-12-02,Europe,Organic Search,Consumer,25.08
+CUST-10556,2025-12-28,Europe,Affiliate,Small Business,64.94
+CUST-10557,2026-01-27,Asia-Pacific,Organic Search,Consumer,22.91
+CUST-10558,2024-07-23,North America,Paid Social,Small Business,31.11
+CUST-10559,2025-03-21,Latin America,Organic Search,Small Business,22.78
+CUST-10560,2026-07-23,Asia-Pacific,Email Referral,VIP Member,37.69
+CUST-10561,2025-01-29,Latin America,Affiliate,VIP Member,35.36
+CUST-10562,2025-03-21,Asia-Pacific,Affiliate,Consumer,39.05
+CUST-10563,2025-04-10,North America,Direct,Small Business,61.33
+CUST-10564,2024-12-04,Europe,Email Referral,Consumer,38.39
+CUST-10565,2024-11-14,North America,Affiliate,Consumer,40.25
+CUST-10566,2025-05-02,Asia-Pacific,Paid Social,Consumer,59.22
+CUST-10567,2026-08-09,Europe,Direct,Consumer,55.71
+CUST-10568,2024-07-02,North America,Email Referral,Consumer,26.23
+CUST-10569,2025-03-07,Latin America,Direct,Consumer,14.66
+CUST-10570,2024-08-23,Other,Organic Search,Consumer,46.1
+CUST-10571,2025-11-07,Europe,Paid Social,Consumer,57.09
+CUST-10572,2025-02-06,Asia-Pacific,Email Referral,VIP Member,42.2
+CUST-10573,2026-05-28,North America,Organic Search,Consumer,24.77
+CUST-10574,2025-11-27,Europe,Organic Search,Small Business,51.81
+CUST-10575,2026-05-21,Asia-Pacific,Direct,Small Business,48.15
+CUST-10576,2026-01-10,North America,Paid Social,Unspecified,42.82
+CUST-10577,2025-07-21,Europe,Organic Search,Consumer,58.03
+CUST-10578,2026-07-28,North America,Paid Social,Small Business,54.0
+CUST-10579,2025-08-24,Europe,Paid Social,Small Business,48.07
+CUST-10580,2026-10-14,North America,Email Referral,Small Business,47.9
+CUST-10581,2026-11-23,Latin America,Direct,VIP Member,47.77
+CUST-10582,2025-12-01,Asia-Pacific,Direct,Consumer,40.78
+CUST-10583,2026-02-14,North America,Email Referral,Consumer,37.66
+CUST-10584,2025-02-10,North America,Email Referral,VIP Member,50.19
+CUST-10585,2026-06-17,Europe,Paid Social,Consumer,45.14
+CUST-10586,2026-02-12,Asia-Pacific,Affiliate,Small Business,38.99
+CUST-10587,2026-09-03,Europe,Organic Search,Consumer,20.46
+CUST-10588,2025-02-20,North America,Organic Search,Consumer,49.8
+CUST-10589,2026-05-25,North America,Direct,Consumer,46.95
+CUST-10590,2025-08-18,Latin America,Affiliate,Consumer,31.45
+CUST-10591,2024-12-10,Europe,Paid Social,VIP Member,32.17
+CUST-10592,2024-11-28,Asia-Pacific,Email Referral,Consumer,26.58
+CUST-10593,2025-11-07,Europe,Paid Social,Small Business,63.06
+CUST-10594,2025-04-08,Latin America,Paid Social,Consumer,57.87
+CUST-10595,2024-09-28,North America,Organic Search,VIP Member,42.61
+CUST-10596,2025-07-11,North America,Organic Search,Consumer,34.48
+CUST-10597,2026-01-26,Latin America,Paid Social,Consumer,51.58
+CUST-10598,2025-04-07,Latin America,Paid Social,Consumer,40.91
+CUST-10599,2026-10-19,North America,Paid Social,Consumer,63.77
+CUST-10600,2026-05-18,North America,Organic Search,VIP Member,16.81
+CUST-10601,2025-09-25,Europe,Direct,VIP Member,15.75
+CUST-10602,2026-10-01,Europe,Email Referral,Consumer,43.0
+CUST-10603,2025-07-17,North America,Direct,Consumer,24.37
+CUST-10604,2024-10-31,Asia-Pacific,Organic Search,Consumer,44.82
+CUST-10605,2024-08-01,North America,Email Referral,Consumer,53.85
+CUST-10606,2026-10-04,Asia-Pacific,Affiliate,Consumer,21.04
+CUST-10607,2026-10-23,North America,Paid Social,Consumer,36.47
+CUST-10608,2026-04-12,North America,Organic Search,Consumer,49.12
+CUST-10609,2024-09-29,Europe,Organic Search,VIP Member,56.53
+CUST-10610,2025-03-16,North America,Organic Search,Consumer,39.31
+CUST-10611,2024-08-06,Europe,Paid Social,Consumer,24.51
+CUST-10612,2024-08-15,North America,Paid Social,Consumer,43.88
+CUST-10613,2025-02-02,Latin America,Organic Search,Consumer,37.18
+CUST-10614,2025-11-16,Asia-Pacific,Email Referral,Consumer,53.37
+CUST-10615,2024-08-27,Asia-Pacific,Organic Search,Consumer,42.33
+CUST-10616,2026-11-14,North America,Paid Social,Consumer,28.25
+CUST-10617,2025-08-05,North America,Email Referral,Small Business,52.47
+CUST-10618,2025-02-18,North America,Organic Search,VIP Member,40.41
+CUST-10619,2025-09-28,Europe,Organic Search,VIP Member,23.05
+CUST-10620,2026-05-27,North America,Organic Search,Small Business,42.72
+CUST-10621,2025-04-02,North America,Organic Search,Consumer,62.36
+CUST-10622,2024-08-11,North America,Paid Social,Consumer,49.98
+CUST-10623,2024-08-14,North America,Organic Search,Consumer,29.24
+CUST-10624,2026-07-20,North America,Organic Search,VIP Member,50.25
+CUST-10625,2024-10-07,North America,Direct,VIP Member,28.41
+CUST-10626,2026-01-11,North America,Direct,Consumer,41.68
+CUST-10627,2025-06-04,Europe,Organic Search,Consumer,40.86
+CUST-10628,2026-05-16,North America,Paid Social,Consumer,26.62
+CUST-10629,2024-08-23,North America,Paid Social,Consumer,31.74
+CUST-10630,2026-08-30,Europe,Affiliate,VIP Member,62.05
+CUST-10631,2026-03-07,Asia-Pacific,Affiliate,Consumer,26.78
+CUST-10632,2025-07-31,North America,Organic Search,Consumer,54.85
+CUST-10633,2024-12-30,Europe,Organic Search,Consumer,48.04
+CUST-10634,2026-11-07,Latin America,Paid Social,Consumer,41.16
+CUST-10635,2025-03-23,Europe,Affiliate,Consumer,21.01
+CUST-10636,2025-09-05,Latin America,Direct,Small Business,24.43
+CUST-10637,2025-06-12,Asia-Pacific,Organic Search,Consumer,23.13
+CUST-10638,2025-01-19,North America,Paid Social,Consumer,43.93
+CUST-10639,2025-07-02,Europe,Organic Search,Consumer,63.64
+CUST-10640,2024-11-11,Asia-Pacific,Email Referral,Consumer,58.74
+CUST-10641,2024-07-02,Latin America,Direct,Consumer,15.29
+CUST-10642,2025-03-13,Europe,Paid Social,Consumer,27.96
+CUST-10643,2024-10-07,North America,Organic Search,Unspecified,22.02
+CUST-10644,2025-07-01,Europe,Paid Social,Consumer,63.76
+CUST-10645,2026-07-30,North America,Paid Social,Small Business,26.02
+CUST-10646,2024-11-21,Asia-Pacific,Affiliate,Small Business,24.27
+CUST-10647,2024-07-02,Europe,Paid Social,VIP Member,45.66
+CUST-10648,2024-10-06,Asia-Pacific,Affiliate,Consumer,42.37
+CUST-10649,2025-09-21,Asia-Pacific,Organic Search,Small Business,25.52
+CUST-10650,2025-02-27,Europe,Organic Search,Small Business,48.19
+CUST-10651,2025-09-04,Europe,Paid Social,Consumer,18.95
+CUST-10652,2024-07-26,Asia-Pacific,Organic Search,Consumer,14.99
+CUST-10653,2025-04-20,Asia-Pacific,Organic Search,Consumer,18.2
+CUST-10654,2025-06-26,Asia-Pacific,Email Referral,Small Business,32.61
+CUST-10655,2025-07-15,North America,Organic Search,Consumer,63.73
+CUST-10656,2025-10-29,Europe,Organic Search,Consumer,41.91
+CUST-10657,2026-05-18,North America,Organic Search,VIP Member,52.49
+CUST-10658,2025-08-16,Asia-Pacific,Organic Search,Consumer,30.4
+CUST-10659,2026-07-11,Europe,Affiliate,VIP Member,50.69
+CUST-10660,2025-10-10,Europe,Direct,Small Business,63.28
+CUST-10661,2025-02-15,North America,Organic Search,Small Business,32.25
+CUST-10662,2025-01-18,North America,Affiliate,Small Business,64.95
+CUST-10663,2025-04-10,Asia-Pacific,Email Referral,Consumer,46.56
+CUST-10664,2025-12-08,North America,Direct,Consumer,52.18
+CUST-10665,2025-01-30,North America,Paid Social,Small Business,26.86
+CUST-10666,2026-09-13,Asia-Pacific,Organic Search,Small Business,46.8
+CUST-10667,2025-08-27,Asia-Pacific,Paid Social,Consumer,40.06
+CUST-10668,2026-07-30,North America,Affiliate,Consumer,62.78
+CUST-10669,2026-02-22,North America,Email Referral,Consumer,60.14
+CUST-10670,2025-04-20,Latin America,Paid Social,Consumer,34.23
+CUST-10671,2025-01-17,Asia-Pacific,Organic Search,Consumer,62.29
+CUST-10672,2026-04-16,Europe,Email Referral,Small Business,59.13
+CUST-10673,2025-04-18,North America,Affiliate,Small Business,44.11
+CUST-10674,2025-02-03,North America,Paid Social,Small Business,18.19
+CUST-10675,2026-09-27,North America,Email Referral,Consumer,22.2
+CUST-10676,2025-08-29,Asia-Pacific,Paid Social,Consumer,17.92
+CUST-10677,2024-08-12,North America,Paid Social,Consumer,19.51
+CUST-10678,2025-09-09,North America,Paid Social,Consumer,63.82
+CUST-10679,2025-08-10,Asia-Pacific,Affiliate,Consumer,24.82
+CUST-10680,2026-07-31,Latin America,Direct,Consumer,49.23
+CUST-10681,2026-03-19,Asia-Pacific,Paid Social,Consumer,46.46
+CUST-10682,2024-12-16,Europe,Paid Social,Consumer,46.19
+CUST-10683,2024-11-10,Europe,Paid Social,Consumer,24.54
+CUST-10684,2025-12-14,Europe,Organic Search,Consumer,43.55
+CUST-10685,2024-08-11,North America,Organic Search,Consumer,45.9
+CUST-10686,2025-04-07,Europe,Organic Search,Consumer,43.09
+CUST-10687,2024-10-30,Europe,Paid Social,Consumer,23.49
+CUST-10688,2024-07-19,Europe,Organic Search,Consumer,50.88
+CUST-10689,2026-09-17,Asia-Pacific,Paid Social,Consumer,17.74
+CUST-10690,2024-09-18,Latin America,Affiliate,VIP Member,44.15
+CUST-10691,2024-07-09,North America,Organic Search,Consumer,36.25
+CUST-10692,2026-09-29,North America,Email Referral,Small Business,26.76
+CUST-10693,2024-12-13,North America,Direct,Consumer,55.18
+CUST-10694,2026-06-19,North America,Paid Social,Small Business,22.97
+CUST-10695,2024-07-28,North America,Organic Search,VIP Member,61.58
+CUST-10696,2024-11-13,North America,Paid Social,Consumer,59.11
+CUST-10697,2024-10-06,Asia-Pacific,Email Referral,Small Business,32.39
+CUST-10698,2026-03-14,Europe,Paid Social,Consumer,29.56
+CUST-10699,2025-12-28,Latin America,Organic Search,Small Business,21.01
+CUST-10700,2025-08-23,North America,Paid Social,Consumer,60.73
+CUST-10701,2025-01-29,North America,Paid Social,Consumer,46.0
+CUST-10702,2024-09-17,Europe,Organic Search,VIP Member,15.62
+CUST-10703,2025-11-13,North America,Email Referral,Small Business,40.06
+CUST-10704,2025-01-20,North America,Organic Search,Consumer,18.38
+CUST-10705,2025-12-02,Latin America,Paid Social,VIP Member,43.26
+CUST-10706,2026-02-25,North America,Affiliate,Consumer,39.96
+CUST-10707,2026-07-18,North America,Organic Search,Consumer,18.23
+CUST-10708,2025-09-08,Europe,Email Referral,Small Business,55.61
+CUST-10709,2024-07-05,Europe,Paid Social,Consumer,27.38
+CUST-10710,2025-03-04,Europe,Paid Social,Consumer,41.62
+CUST-10711,2026-07-21,North America,Direct,Small Business,46.59
+CUST-10712,2025-10-13,Asia-Pacific,Paid Social,Consumer,63.08
+CUST-10713,2025-12-27,North America,Organic Search,Consumer,39.18
+CUST-10714,2025-08-07,Europe,Direct,Consumer,60.78
+CUST-10715,2024-11-21,Asia-Pacific,Affiliate,Small Business,32.1
+CUST-10716,2026-08-29,Asia-Pacific,Email Referral,Consumer,57.73
+CUST-10717,2026-05-12,North America,Organic Search,Consumer,26.03
+CUST-10718,2026-11-23,Europe,Organic Search,Small Business,50.08
+CUST-10719,2026-07-23,North America,Email Referral,Consumer,18.52
+CUST-10720,2025-03-14,North America,Organic Search,Consumer,64.29
+CUST-10721,2025-02-09,North America,Organic Search,Small Business,62.65
+CUST-10722,2025-02-04,Asia-Pacific,Affiliate,Small Business,36.55
+CUST-10723,2026-09-17,North America,Organic Search,Consumer,40.72
+CUST-10724,2025-11-03,Asia-Pacific,Organic Search,Small Business,44.49
+CUST-10725,2025-08-04,North America,Organic Search,Small Business,28.03
+CUST-10726,2026-10-31,Asia-Pacific,Paid Social,Consumer,48.4
+CUST-10727,2025-12-14,Asia-Pacific,Email Referral,Small Business,49.63
+CUST-10728,2026-09-09,North America,Affiliate,Small Business,40.78
+CUST-10729,2026-11-14,North America,Organic Search,Consumer,21.53
+CUST-10730,2024-09-08,North America,Organic Search,Consumer,60.88
+CUST-10731,2025-05-15,Asia-Pacific,Paid Social,Small Business,19.87
+CUST-10732,2026-04-08,North America,Paid Social,VIP Member,46.09
+CUST-10733,2026-06-16,Europe,Paid Social,Consumer,19.26
+CUST-10734,2024-11-08,Europe,Direct,Small Business,21.45
+CUST-10735,2025-04-07,Asia-Pacific,Paid Social,Small Business,15.05
+CUST-10736,2025-10-26,Europe,Paid Social,Small Business,32.53
+CUST-10737,2026-06-04,Europe,Direct,VIP Member,46.62
+CUST-10738,2024-10-08,Latin America,Organic Search,Consumer,40.6
+CUST-10739,2025-12-11,North America,Direct,Consumer,48.4
+CUST-10740,2025-03-18,Asia-Pacific,Paid Social,Consumer,48.43
+CUST-10741,2025-01-07,North America,Paid Social,Consumer,21.15
+CUST-10742,2025-09-27,Europe,Direct,Consumer,16.92
+CUST-10743,2025-06-30,Asia-Pacific,Paid Social,Small Business,45.89
+CUST-10744,2026-01-11,Europe,Paid Social,VIP Member,47.31
+CUST-10745,2025-04-06,Asia-Pacific,Organic Search,Consumer,42.39
+CUST-10746,2026-06-25,North America,Email Referral,Small Business,26.53
+CUST-10747,2024-09-07,Europe,Paid Social,Consumer,55.35
+CUST-10748,2026-07-29,North America,Organic Search,Consumer,17.86
+CUST-10749,2024-07-27,Europe,Email Referral,Consumer,46.25
+CUST-10750,2026-04-09,Europe,Email Referral,Consumer,20.14
+CUST-10751,2025-05-01,North America,Paid Social,Consumer,47.38
+CUST-10752,2025-06-03,North America,Organic Search,Small Business,35.3
+CUST-10753,2024-07-17,North America,Paid Social,Consumer,50.62
+CUST-10754,2026-03-10,North America,Organic Search,Consumer,16.66
+CUST-10755,2024-11-23,North America,Organic Search,Consumer,42.31
+CUST-10756,2026-02-01,Asia-Pacific,Paid Social,Consumer,21.39
+CUST-10757,2026-03-31,Europe,Organic Search,VIP Member,48.8
+CUST-10758,2026-07-14,North America,Organic Search,VIP Member,20.12
+CUST-10759,2026-03-16,Asia-Pacific,Email Referral,Consumer,17.75
+CUST-10760,2025-03-23,Asia-Pacific,Paid Social,Consumer,50.37
+CUST-10761,2026-04-11,North America,Direct,Consumer,17.24
+CUST-10762,2026-06-27,North America,Direct,Small Business,25.45
+CUST-10763,2025-04-06,North America,Email Referral,Consumer,56.06
+CUST-10764,2024-10-18,North America,Direct,Consumer,55.29
+CUST-10765,2026-08-23,Asia-Pacific,Affiliate,Consumer,57.56
+CUST-10766,2024-11-08,Latin America,Paid Social,Consumer,30.63
+CUST-10767,2025-12-05,North America,Affiliate,Consumer,40.93
+CUST-10768,2025-01-24,Asia-Pacific,Organic Search,Consumer,53.44
+CUST-10769,2024-10-19,North America,Email Referral,Small Business,20.99
+CUST-10770,2026-05-15,Europe,Paid Social,Consumer,50.94
+CUST-10771,2024-11-04,Asia-Pacific,Organic Search,Consumer,18.97
+CUST-10772,2026-02-10,North America,Organic Search,Consumer,60.58
+CUST-10773,2026-03-02,North America,Direct,Consumer,46.5
+CUST-10774,2024-08-23,Europe,Paid Social,Small Business,39.16
+CUST-10775,2024-11-30,Latin America,Organic Search,VIP Member,38.72
+CUST-10776,2026-05-31,North America,Organic Search,Consumer,23.25
+CUST-10777,2025-09-20,North America,Paid Social,VIP Member,31.64
+CUST-10778,2024-10-15,North America,Affiliate,Small Business,51.08
+CUST-10779,2026-11-20,Europe,Affiliate,Small Business,41.59
+CUST-10780,2025-02-19,Europe,Paid Social,Consumer,40.99
+CUST-10781,2024-07-04,Asia-Pacific,Organic Search,Consumer,23.96
+CUST-10782,2026-09-22,Asia-Pacific,Organic Search,Consumer,49.21
+CUST-10783,2024-07-15,Asia-Pacific,Paid Social,VIP Member,33.99
+CUST-10784,2025-10-30,Asia-Pacific,Affiliate,Consumer,23.32
+CUST-10785,2026-11-21,North America,Email Referral,Consumer,62.13
+CUST-10786,2025-11-21,Europe,Paid Social,Consumer,39.85
+CUST-10787,2025-11-27,North America,Email Referral,Consumer,40.93
+CUST-10788,2025-06-07,North America,Paid Social,Consumer,64.05
+CUST-10789,2024-10-20,Latin America,Paid Social,Consumer,32.69
+CUST-10790,2025-11-16,Asia-Pacific,Paid Social,Consumer,62.09
+CUST-10791,2026-08-29,Latin America,Email Referral,Small Business,49.44
+CUST-10792,2024-09-19,Europe,Paid Social,Small Business,46.29
+CUST-10793,2026-08-14,Europe,Direct,Consumer,25.96
+CUST-10794,2025-07-01,Europe,Paid Social,Small Business,16.64
+CUST-10795,2025-10-15,North America,Organic Search,Consumer,36.33
+CUST-10796,2024-11-23,North America,Organic Search,Small Business,14.52
+CUST-10797,2025-12-30,Europe,Paid Social,Small Business,17.62
+CUST-10798,2024-12-08,North America,Paid Social,Consumer,44.36
+CUST-10799,2025-02-26,Latin America,Paid Social,Consumer,50.95
+CUST-10800,2026-03-28,North America,Email Referral,Consumer,22.57
+CUST-10801,2024-08-14,North America,Organic Search,Consumer,51.36
+CUST-10802,2025-07-29,Asia-Pacific,Email Referral,Consumer,62.44
+CUST-10803,2025-12-06,North America,Email Referral,Consumer,51.9
+CUST-10804,2024-10-25,Latin America,Paid Social,Small Business,54.02
+CUST-10805,2025-03-17,Asia-Pacific,Paid Social,Consumer,49.74
+CUST-10806,2025-04-29,North America,Organic Search,Consumer,25.46
+CUST-10807,2026-02-04,Asia-Pacific,Paid Social,Consumer,32.41
+CUST-10808,2026-11-07,Europe,Affiliate,Consumer,62.41
+CUST-10809,2026-07-06,Asia-Pacific,Direct,VIP Member,47.72
+CUST-10810,2024-12-14,Asia-Pacific,Email Referral,Consumer,54.24
+CUST-10811,2024-07-16,Asia-Pacific,Organic Search,Consumer,63.4
+CUST-10812,2024-08-15,Europe,Email Referral,Consumer,25.8
+CUST-10813,2025-12-07,North America,Affiliate,Consumer,30.41
+CUST-10814,2024-11-15,Asia-Pacific,Paid Social,Consumer,46.88
+CUST-10815,2025-01-20,Latin America,Affiliate,Small Business,15.24
+CUST-10816,2026-07-16,Europe,Organic Search,Consumer,43.13
+CUST-10817,2026-08-09,Europe,Organic Search,Consumer,55.24
+CUST-10818,2026-07-09,Europe,Organic Search,Consumer,45.13
+CUST-10819,2025-02-09,Asia-Pacific,Organic Search,Small Business,29.07
+CUST-10820,2025-12-28,Latin America,Affiliate,Consumer,50.93
+CUST-10821,2025-12-20,North America,Paid Social,Consumer,21.45
+CUST-10822,2024-12-11,North America,Organic Search,Small Business,59.63
+CUST-10823,2025-10-31,Europe,Paid Social,Small Business,19.15
+CUST-10824,2025-10-06,Europe,Paid Social,Consumer,58.04
+CUST-10825,2025-06-14,Europe,Paid Social,VIP Member,39.39
+CUST-10826,2026-04-23,North America,Organic Search,VIP Member,35.86
+CUST-10827,2026-02-17,Europe,Email Referral,Consumer,39.53
+CUST-10828,2025-10-12,Europe,Organic Search,Small Business,24.21
+CUST-10829,2026-03-31,Europe,Affiliate,Consumer,37.34
+CUST-10830,2026-05-03,Europe,Organic Search,Consumer,57.34
+CUST-10831,2025-11-11,Asia-Pacific,Email Referral,Consumer,54.85
+CUST-10832,2025-02-21,Europe,Affiliate,Small Business,22.32
+CUST-10833,2026-04-29,Asia-Pacific,Organic Search,Consumer,48.34
+CUST-10834,2026-03-24,Europe,Organic Search,Consumer,57.7
+CUST-10835,2026-11-13,Europe,Direct,Consumer,55.81
+CUST-10836,2024-11-09,Europe,Paid Social,Consumer,35.71
+CUST-10837,2025-07-04,North America,Email Referral,VIP Member,16.45
+CUST-10838,2026-09-22,North America,Organic Search,Small Business,61.49
+CUST-10839,2025-09-26,Europe,Organic Search,Consumer,34.19
+CUST-10840,2026-10-08,Asia-Pacific,Paid Social,VIP Member,32.41
+CUST-10841,2024-07-11,Europe,Direct,Small Business,52.74
+CUST-10842,2024-07-31,North America,Organic Search,Consumer,27.46
+CUST-10843,2026-06-01,Europe,Affiliate,Unspecified,56.57
+CUST-10844,2025-05-12,North America,Email Referral,Consumer,17.88
+CUST-10845,2025-10-01,Asia-Pacific,Organic Search,Consumer,51.78
+CUST-10846,2025-07-12,Asia-Pacific,Organic Search,Consumer,63.26
+CUST-10847,2025-06-25,Europe,Organic Search,Consumer,64.78
+CUST-10848,2026-10-05,Europe,Paid Social,VIP Member,61.11
+CUST-10849,2024-09-21,North America,Email Referral,Consumer,58.41
+CUST-10850,2026-05-11,Europe,Paid Social,Small Business,28.22
+CUST-10851,2026-08-22,Asia-Pacific,Organic Search,VIP Member,63.3
+CUST-10852,2026-01-30,Asia-Pacific,Email Referral,Consumer,61.32
+CUST-10853,2025-06-13,Europe,Email Referral,Consumer,41.25
+CUST-10854,2024-11-18,North America,Paid Social,Small Business,34.51
+CUST-10855,2026-02-21,North America,Paid Social,Small Business,19.57
+CUST-10856,2025-08-17,North America,Organic Search,Consumer,44.12
+CUST-10857,2024-11-09,North America,Email Referral,Small Business,49.73
+CUST-10858,2025-05-13,North America,Paid Social,Consumer,34.6
+CUST-10859,2026-10-25,Latin America,Paid Social,Small Business,34.71
+CUST-10860,2025-02-19,Europe,Organic Search,Small Business,43.24
+CUST-10861,2024-12-05,North America,Email Referral,Consumer,15.42
+CUST-10862,2026-02-21,North America,Email Referral,Consumer,62.85
+CUST-10863,2024-12-23,North America,Paid Social,Consumer,28.79
+CUST-10864,2026-09-18,Asia-Pacific,Affiliate,VIP Member,21.19
+CUST-10865,2026-07-26,North America,Affiliate,VIP Member,14.28
+CUST-10866,2026-11-13,Asia-Pacific,Organic Search,Small Business,57.7
+CUST-10867,2026-09-12,Asia-Pacific,Email Referral,Consumer,58.02
+CUST-10868,2025-01-31,North America,Paid Social,Consumer,18.86
+CUST-10869,2025-01-03,Europe,Direct,Consumer,21.76
+CUST-10870,2025-04-28,Latin America,Organic Search,Consumer,36.84
+CUST-10871,2025-08-18,Europe,Organic Search,Consumer,23.47
+CUST-10872,2026-08-14,North America,Paid Social,Small Business,51.53
+CUST-10873,2026-04-07,Latin America,Organic Search,Consumer,16.96
+CUST-10874,2026-01-19,Asia-Pacific,Email Referral,Consumer,42.04
+CUST-10875,2026-08-12,Europe,Paid Social,VIP Member,33.52
+CUST-10876,2026-01-20,Europe,Organic Search,Small Business,37.71
+CUST-10877,2025-05-30,North America,Paid Social,Consumer,35.66
+CUST-10878,2025-06-29,Asia-Pacific,Direct,VIP Member,21.81
+CUST-10879,2025-09-28,Europe,Affiliate,Consumer,25.23
+CUST-10880,2024-09-17,North America,Paid Social,Consumer,17.31
+CUST-10881,2026-04-14,Asia-Pacific,Organic Search,Small Business,19.88
+CUST-10882,2026-01-26,Latin America,Organic Search,VIP Member,63.87
+CUST-10883,2026-04-05,Asia-Pacific,Affiliate,Consumer,28.27
+CUST-10884,2025-10-13,North America,Email Referral,Consumer,29.66
+CUST-10885,2026-05-21,North America,Paid Social,Consumer,20.48
+CUST-10886,2026-10-14,Latin America,Affiliate,Consumer,52.51
+CUST-10887,2025-11-14,Latin America,Organic Search,Small Business,61.13
+CUST-10888,2025-07-27,Europe,Email Referral,Consumer,54.28
+CUST-10889,2024-10-01,Europe,Organic Search,Consumer,45.24
+CUST-10890,2026-05-17,Europe,Organic Search,Consumer,55.47
+CUST-10891,2026-09-04,Europe,Paid Social,Consumer,34.62
+CUST-10892,2026-03-08,North America,Paid Social,Consumer,57.83
+CUST-10893,2026-08-01,North America,Direct,Consumer,54.72
+CUST-10894,2026-07-28,North America,Paid Social,Consumer,14.09
+CUST-10895,2026-06-03,Asia-Pacific,Affiliate,Consumer,38.88
+CUST-10896,2025-09-16,North America,Affiliate,Small Business,27.5
+CUST-10897,2024-09-26,North America,Email Referral,VIP Member,18.4
+CUST-10898,2024-07-03,Europe,Direct,Consumer,57.16
+CUST-10899,2024-12-27,North America,Paid Social,Consumer,14.41
+CUST-10900,2025-07-15,North America,Paid Social,Consumer,51.24
+CUST-10901,2026-04-16,Europe,Organic Search,Consumer,64.4
+CUST-10902,2025-08-06,North America,Organic Search,Consumer,38.58
+CUST-10903,2024-07-21,Europe,Affiliate,VIP Member,32.93
+CUST-10904,2025-01-02,Latin America,Paid Social,Small Business,44.9
+CUST-10905,2026-11-09,North America,Paid Social,Consumer,55.04
+CUST-10906,2026-11-17,Latin America,Organic Search,VIP Member,26.25
+CUST-10907,2025-05-28,Latin America,Paid Social,Consumer,26.79
+CUST-10908,2026-06-09,Asia-Pacific,Email Referral,Consumer,44.97
+CUST-10909,2026-03-25,Europe,Organic Search,Consumer,61.93
+CUST-10910,2026-09-28,Europe,Affiliate,Consumer,29.22
+CUST-10911,2026-08-21,Europe,Email Referral,VIP Member,33.21
+CUST-10912,2026-01-05,Asia-Pacific,Affiliate,Consumer,64.66
+CUST-10913,2025-06-13,North America,Organic Search,Small Business,22.99
+CUST-10914,2026-01-03,Latin America,Email Referral,Consumer,17.93
+CUST-10915,2025-04-07,Europe,Organic Search,VIP Member,44.08
+CUST-10916,2025-05-03,Asia-Pacific,Paid Social,Consumer,15.24
+CUST-10917,2025-12-18,North America,Email Referral,Consumer,23.2
+CUST-10918,2025-11-15,North America,Email Referral,Consumer,45.73
+CUST-10919,2025-11-24,Europe,Organic Search,VIP Member,47.64
+CUST-10920,2025-06-04,Europe,Affiliate,Consumer,40.03
+CUST-10921,2025-06-26,Europe,Organic Search,Consumer,33.57
+CUST-10922,2024-07-09,North America,Email Referral,VIP Member,43.39
+CUST-10923,2025-12-12,North America,Direct,Consumer,46.81
+CUST-10924,2025-11-19,Europe,Paid Social,Consumer,54.98
+CUST-10925,2026-10-02,North America,Affiliate,Consumer,54.43
+CUST-10926,2025-09-17,Latin America,Email Referral,Consumer,47.9
+CUST-10927,2025-08-16,North America,Affiliate,Consumer,59.61
+CUST-10928,2024-08-29,North America,Email Referral,Consumer,56.74
+CUST-10929,2024-12-21,North America,Email Referral,Consumer,20.8
+CUST-10930,2025-04-24,Europe,Organic Search,Consumer,62.79
+CUST-10931,2025-05-28,Europe,Affiliate,Consumer,59.48
+CUST-10932,2025-05-16,Europe,Organic Search,VIP Member,30.37
+CUST-10933,2025-06-12,Latin America,Direct,Consumer,15.03
+CUST-10934,2026-05-08,North America,Organic Search,Consumer,44.8
+CUST-10935,2024-10-24,Asia-Pacific,Organic Search,Consumer,36.36
+CUST-10936,2025-04-19,North America,Affiliate,Small Business,52.23
+CUST-10937,2024-11-21,North America,Organic Search,Consumer,40.75
+CUST-10938,2025-03-28,Europe,Paid Social,Consumer,17.9
+CUST-10939,2026-02-23,North America,Email Referral,Small Business,26.48
+CUST-10940,2024-08-11,Europe,Organic Search,Consumer,59.01
+CUST-10941,2025-04-25,Europe,Organic Search,Small Business,15.92
+CUST-10942,2024-07-21,Asia-Pacific,Paid Social,VIP Member,51.57
+CUST-10943,2026-10-19,Europe,Organic Search,Small Business,28.89
+CUST-10944,2026-04-01,Europe,Organic Search,Consumer,37.08
+CUST-10945,2025-01-31,North America,Organic Search,Consumer,41.08
+CUST-10946,2024-12-22,North America,Paid Social,Consumer,26.75
+CUST-10947,2024-09-26,North America,Paid Social,Small Business,47.25
+CUST-10948,2025-08-21,Europe,Organic Search,VIP Member,49.37
+CUST-10949,2026-04-25,Latin America,Email Referral,VIP Member,18.34
+CUST-10950,2025-11-27,North America,Email Referral,Consumer,33.07
+CUST-10951,2026-08-15,Europe,Organic Search,Small Business,51.96
+CUST-10952,2025-04-29,Asia-Pacific,Paid Social,Consumer,50.8
+CUST-10953,2025-03-02,Asia-Pacific,Affiliate,Small Business,41.77
+CUST-10954,2025-08-25,Europe,Email Referral,Consumer,53.66
+CUST-10955,2024-12-25,Europe,Paid Social,Consumer,19.49
+CUST-10956,2026-11-06,Asia-Pacific,Paid Social,Consumer,20.03
+CUST-10957,2024-12-11,Asia-Pacific,Organic Search,VIP Member,47.53
+CUST-10958,2025-08-26,North America,Affiliate,Consumer,49.36
+CUST-10959,2025-10-03,Latin America,Direct,Consumer,55.54
+CUST-10960,2024-08-20,North America,Direct,Consumer,23.23
+CUST-10961,2025-08-17,Asia-Pacific,Organic Search,Consumer,40.36
+CUST-10962,2025-08-05,North America,Paid Social,VIP Member,47.7
+CUST-10963,2025-02-14,North America,Organic Search,Consumer,25.41
+CUST-10964,2024-10-21,North America,Paid Social,Consumer,40.36
+CUST-10965,2024-08-09,Europe,Paid Social,Small Business,46.56
+CUST-10966,2024-07-08,North America,Email Referral,Consumer,24.94
+CUST-10967,2025-08-28,North America,Organic Search,Consumer,33.15
+CUST-10968,2024-09-18,Europe,Direct,Consumer,25.03
+CUST-10969,2026-10-23,Europe,Organic Search,Consumer,60.05
+CUST-10970,2025-02-01,Asia-Pacific,Organic Search,Consumer,26.08
+CUST-10971,2026-01-26,Asia-Pacific,Affiliate,Consumer,20.16
+CUST-10972,2026-02-13,Europe,Email Referral,Consumer,15.79
+CUST-10973,2025-09-10,North America,Paid Social,Small Business,16.29
+CUST-10974,2026-08-17,North America,Email Referral,Small Business,23.77
+CUST-10975,2024-10-06,Latin America,Organic Search,VIP Member,45.02
+CUST-10976,2025-01-22,North America,Organic Search,Consumer,14.9
+CUST-10977,2025-02-08,Europe,Paid Social,Consumer,28.62
+CUST-10978,2024-10-28,Latin America,Paid Social,VIP Member,16.97
+CUST-10979,2025-03-17,Latin America,Email Referral,Small Business,34.59
+CUST-10980,2025-04-02,Europe,Organic Search,Consumer,16.48
+CUST-10981,2026-05-05,Europe,Email Referral,Consumer,44.98
+CUST-10982,2025-03-23,Europe,Affiliate,Consumer,49.11
+CUST-10983,2026-08-11,Asia-Pacific,Organic Search,Consumer,51.3
+CUST-10984,2026-05-11,North America,Organic Search,Consumer,25.44
+CUST-10985,2026-09-02,North America,Paid Social,Consumer,58.29
+CUST-10986,2024-10-01,Europe,Affiliate,VIP Member,49.2
+CUST-10987,2026-11-14,North America,Email Referral,Consumer,16.89
+CUST-10988,2025-12-23,Europe,Email Referral,Consumer,36.48
+CUST-10989,2026-11-12,North America,Paid Social,Consumer,53.16
+CUST-10990,2025-05-09,Asia-Pacific,Organic Search,Small Business,29.86
+CUST-10991,2026-10-17,Asia-Pacific,Paid Social,Small Business,33.46
+CUST-10992,2025-11-30,Europe,Organic Search,Consumer,46.11
+CUST-10993,2024-09-02,Asia-Pacific,Email Referral,Consumer,16.83
+CUST-10994,2025-06-26,North America,Organic Search,Small Business,63.31
+CUST-10995,2024-10-30,Europe,Organic Search,Small Business,22.9
+CUST-10996,2026-10-07,North America,Paid Social,Consumer,15.36
+CUST-10997,2025-03-25,Asia-Pacific,Paid Social,VIP Member,14.27
+CUST-10998,2025-01-12,Asia-Pacific,Email Referral,Consumer,34.38
+CUST-10999,2025-10-30,Latin America,Paid Social,Consumer,59.1
+CUST-11000,2025-07-10,Asia-Pacific,Direct,Consumer,55.81
+CUST-11001,2024-09-24,Latin America,Affiliate,Consumer,60.51
+CUST-11002,2026-06-19,North America,Affiliate,Consumer,41.22
+CUST-11003,2026-07-15,Latin America,Email Referral,Consumer,36.89
+CUST-11004,2026-04-15,Europe,Email Referral,Small Business,33.68
+CUST-11005,2025-12-25,Europe,Email Referral,Consumer,16.37
+CUST-11006,2025-06-20,Europe,Paid Social,VIP Member,60.39
+CUST-11007,2025-10-21,North America,Paid Social,Consumer,39.3
+CUST-11008,2025-10-02,North America,Email Referral,Consumer,37.21
+CUST-11009,2024-11-23,North America,Organic Search,VIP Member,40.27
+CUST-11010,2024-09-10,North America,Organic Search,Small Business,54.5
+CUST-11011,2025-02-08,Europe,Affiliate,Consumer,25.45
+CUST-11012,2025-08-04,Asia-Pacific,Organic Search,Small Business,50.2
+CUST-11013,2024-11-19,Europe,Paid Social,Consumer,50.25
+CUST-11014,2024-10-02,Europe,Email Referral,Consumer,57.33
+CUST-11015,2026-07-20,Europe,Organic Search,Consumer,14.44
+CUST-11016,2025-05-26,Europe,Direct,Consumer,22.69
+CUST-11017,2025-11-27,North America,Organic Search,Consumer,38.02
+CUST-11018,2025-10-05,Asia-Pacific,Direct,Consumer,57.38
+CUST-11019,2026-04-08,North America,Affiliate,VIP Member,63.22
+CUST-11020,2026-04-13,Asia-Pacific,Organic Search,VIP Member,44.34
+CUST-11021,2025-03-18,Asia-Pacific,Organic Search,Small Business,24.82
+CUST-11022,2026-07-17,Europe,Paid Social,Small Business,23.41
+CUST-11023,2025-05-23,Asia-Pacific,Paid Social,Consumer,46.61
+CUST-11024,2026-07-05,North America,Organic Search,Consumer,24.71
+CUST-11025,2025-06-22,Asia-Pacific,Direct,Small Business,42.21
+CUST-11026,2024-10-06,Asia-Pacific,Organic Search,Consumer,56.58
+CUST-11027,2026-04-30,Asia-Pacific,Affiliate,Consumer,33.88
+CUST-11028,2024-07-27,Europe,Organic Search,Consumer,33.3
+CUST-11029,2026-05-11,Asia-Pacific,Direct,Consumer,15.84
+CUST-11030,2024-08-07,Latin America,Organic Search,Consumer,26.96
+CUST-11031,2024-12-29,Europe,Paid Social,Consumer,49.61
+CUST-11032,2025-12-13,Asia-Pacific,Paid Social,Consumer,32.38
+CUST-11033,2026-10-07,Asia-Pacific,Organic Search,Consumer,22.07
+CUST-11034,2025-06-25,Europe,Affiliate,VIP Member,19.39
+CUST-11035,2024-10-15,Latin America,Organic Search,Consumer,18.85
+CUST-11036,2025-01-21,North America,Paid Social,Small Business,47.62
+CUST-11037,2026-08-28,Europe,Paid Social,Small Business,45.24
+CUST-11038,2026-04-01,North America,Email Referral,Consumer,40.44
+CUST-11039,2024-09-27,North America,Organic Search,Small Business,39.52
+CUST-11040,2025-06-04,Asia-Pacific,Organic Search,Consumer,21.81
+CUST-11041,2025-02-18,North America,Organic Search,Consumer,39.53
+CUST-11042,2024-12-04,North America,Paid Social,Consumer,17.06
+CUST-11043,2026-07-15,North America,Organic Search,VIP Member,61.22
+CUST-11044,2025-12-26,Europe,Direct,VIP Member,16.96
+CUST-11045,2024-12-05,Asia-Pacific,Paid Social,Consumer,35.6
+CUST-11046,2026-01-24,Asia-Pacific,Email Referral,Consumer,14.03
+CUST-11047,2025-06-29,North America,Paid Social,Consumer,54.09
+CUST-11048,2024-08-24,Europe,Organic Search,Small Business,22.47
+CUST-11049,2025-07-31,Europe,Paid Social,Consumer,61.17
+CUST-11050,2024-12-11,Europe,Organic Search,Consumer,16.24
+CUST-11051,2025-02-01,Europe,Paid Social,Small Business,55.86
+CUST-11052,2026-08-13,North America,Paid Social,Unspecified,47.49
+CUST-11053,2026-03-18,Europe,Paid Social,Consumer,26.74
+CUST-11054,2024-10-27,Europe,Direct,Consumer,24.32
+CUST-11055,2026-07-20,Europe,Organic Search,Consumer,32.24
+CUST-11056,2025-11-18,Europe,Paid Social,Consumer,56.25
+CUST-11057,2026-08-09,Asia-Pacific,Organic Search,Consumer,57.96
+CUST-11058,2026-04-19,Asia-Pacific,Paid Social,Consumer,22.94
+CUST-11059,2025-04-25,North America,Email Referral,VIP Member,32.03
+CUST-11060,2025-10-14,Asia-Pacific,Organic Search,Consumer,26.11
+CUST-11061,2025-10-11,Asia-Pacific,Email Referral,VIP Member,20.25
+CUST-11062,2026-03-26,North America,Paid Social,Consumer,46.97
+CUST-11063,2025-02-04,Europe,Organic Search,Small Business,31.64
+CUST-11064,2025-04-20,North America,Direct,Consumer,25.49
+CUST-11065,2025-02-01,Asia-Pacific,Paid Social,Small Business,58.17
+CUST-11066,2025-03-18,North America,Affiliate,Consumer,52.16
+CUST-11067,2024-11-19,Europe,Paid Social,Consumer,53.46
+CUST-11068,2024-08-02,North America,Direct,Consumer,16.0
+CUST-11069,2026-10-06,Europe,Organic Search,Consumer,60.67
+CUST-11070,2024-09-04,Latin America,Paid Social,VIP Member,43.31
+CUST-11071,2026-08-21,North America,Affiliate,VIP Member,39.69
+CUST-11072,2024-07-03,Asia-Pacific,Paid Social,Small Business,14.54
+CUST-11073,2026-05-16,Latin America,Paid Social,Consumer,59.78
+CUST-11074,2025-04-15,Asia-Pacific,Direct,VIP Member,41.74
+CUST-11075,2025-09-29,North America,Paid Social,Small Business,56.08
+CUST-11076,2025-03-06,Asia-Pacific,Email Referral,Consumer,47.43
+CUST-11077,2025-09-05,North America,Email Referral,Consumer,54.63
+CUST-11078,2025-08-02,North America,Affiliate,Small Business,49.34
+CUST-11079,2025-10-10,Asia-Pacific,Affiliate,Consumer,60.97
+CUST-11080,2025-06-12,Asia-Pacific,Paid Social,Consumer,25.5
+CUST-11081,2025-10-16,Europe,Organic Search,Small Business,24.31
+CUST-11082,2026-06-27,North America,Organic Search,Consumer,50.34
+CUST-11083,2025-07-18,Asia-Pacific,Email Referral,Consumer,39.57
+CUST-11084,2025-05-15,Asia-Pacific,Affiliate,Consumer,44.56
+CUST-11085,2024-10-24,Europe,Paid Social,Small Business,50.14
+CUST-11086,2025-05-13,Asia-Pacific,Organic Search,VIP Member,41.92
+CUST-11087,2024-10-19,North America,Organic Search,Small Business,54.17
+CUST-11088,2024-12-08,North America,Paid Social,Consumer,30.26
+CUST-11089,2026-10-16,Europe,Affiliate,Consumer,57.81
+CUST-11090,2024-09-17,Latin America,Organic Search,Consumer,19.49
+CUST-11091,2025-08-29,North America,Email Referral,Consumer,46.33
+CUST-11092,2026-07-05,North America,Affiliate,Consumer,59.4
+CUST-11093,2026-10-17,Other,Direct,Small Business,26.89
+CUST-11094,2024-11-07,Asia-Pacific,Organic Search,Small Business,30.67
+CUST-11095,2024-11-21,North America,Direct,Consumer,29.58
+CUST-11096,2025-05-24,Europe,Email Referral,VIP Member,42.78
+CUST-11097,2025-10-31,Latin America,Affiliate,Small Business,35.06
+CUST-11098,2026-10-23,North America,Organic Search,Consumer,19.51
+CUST-11099,2024-12-30,Europe,Paid Social,Consumer,59.46
+CUST-11100,2024-11-22,Europe,Email Referral,Consumer,24.44
+CUST-11101,2025-02-08,Asia-Pacific,Paid Social,Consumer,41.24
+CUST-11102,2026-08-09,North America,Paid Social,Consumer,44.34
+CUST-11103,2024-07-27,Europe,Paid Social,Consumer,16.08
+CUST-11104,2025-05-31,North America,Paid Social,Consumer,18.88
+CUST-11105,2024-10-13,Asia-Pacific,Organic Search,Consumer,63.56
+CUST-11106,2024-11-16,Asia-Pacific,Paid Social,Small Business,47.89
+CUST-11107,2026-09-15,North America,Organic Search,Small Business,15.71
+CUST-11108,2024-07-02,North America,Direct,Consumer,54.5
+CUST-11109,2025-04-09,Asia-Pacific,Direct,Consumer,39.94
+CUST-11110,2026-09-14,North America,Organic Search,Consumer,17.84
+CUST-11111,2025-12-18,North America,Organic Search,Consumer,48.72
+CUST-11112,2024-09-02,Europe,Organic Search,Consumer,39.47
+CUST-11113,2025-08-14,North America,Paid Social,Consumer,24.45
+CUST-11114,2026-11-02,North America,Affiliate,Consumer,58.76
+CUST-11115,2025-06-18,Europe,Paid Social,VIP Member,28.86
+CUST-11116,2025-10-09,North America,Organic Search,Consumer,28.51
+CUST-11117,2025-10-12,Europe,Organic Search,Small Business,27.91
+CUST-11118,2026-02-02,Asia-Pacific,Organic Search,Consumer,53.14
+CUST-11119,2024-12-12,Europe,Affiliate,Consumer,50.01
+CUST-11120,2026-07-09,North America,Email Referral,VIP Member,60.06
+CUST-11121,2026-11-17,Asia-Pacific,Paid Social,Consumer,25.7
+CUST-11122,2024-11-03,North America,Paid Social,Consumer,54.1
+CUST-11123,2026-06-21,Asia-Pacific,Direct,VIP Member,43.23
+CUST-11124,2026-06-19,North America,Paid Social,Consumer,29.74
+CUST-11125,2026-04-14,Asia-Pacific,Affiliate,Consumer,15.81
+CUST-11126,2025-05-23,North America,Direct,Consumer,55.77
+CUST-11127,2025-08-17,North America,Paid Social,Consumer,26.29
+CUST-11128,2026-07-09,Europe,Direct,Consumer,46.22
+CUST-11129,2024-11-12,North America,Organic Search,Consumer,41.99
+CUST-11130,2026-06-30,North America,Email Referral,VIP Member,14.23
+CUST-11131,2026-09-19,Asia-Pacific,Organic Search,Small Business,64.71
+CUST-11132,2026-02-21,Asia-Pacific,Paid Social,Consumer,55.53
+CUST-11133,2025-04-27,North America,Organic Search,Consumer,38.81
+CUST-11134,2025-11-05,Asia-Pacific,Organic Search,Small Business,48.7
+CUST-11135,2024-08-14,Asia-Pacific,Organic Search,VIP Member,38.31
+CUST-11136,2026-09-28,Asia-Pacific,Paid Social,Consumer,51.97
+CUST-11137,2025-04-28,Asia-Pacific,Email Referral,Consumer,20.85
+CUST-11138,2024-08-20,Europe,Paid Social,Small Business,36.76
+CUST-11139,2026-05-31,Europe,Paid Social,VIP Member,31.11
+CUST-11140,2026-01-30,Europe,Direct,VIP Member,37.44
+CUST-11141,2025-12-30,Latin America,Direct,Consumer,36.97
+CUST-11142,2024-08-17,North America,Organic Search,Consumer,21.3
+CUST-11143,2026-04-22,North America,Paid Social,Consumer,63.8
+CUST-11144,2026-01-12,North America,Email Referral,Consumer,14.79
+CUST-11145,2026-05-30,Latin America,Email Referral,VIP Member,14.51
+CUST-11146,2026-06-29,Europe,Paid Social,Consumer,33.05
+CUST-11147,2025-01-03,Europe,Affiliate,Consumer,45.64
+CUST-11148,2025-01-02,Asia-Pacific,Organic Search,VIP Member,23.16
+CUST-11149,2026-09-21,Latin America,Paid Social,VIP Member,41.19
+CUST-11150,2025-10-11,North America,Email Referral,Small Business,50.86
+CUST-11151,2025-07-21,Asia-Pacific,Email Referral,VIP Member,18.8
+CUST-11152,2025-03-10,Asia-Pacific,Affiliate,Consumer,64.21
+CUST-11153,2026-01-14,North America,Organic Search,Consumer,31.17
+CUST-11154,2026-04-25,Asia-Pacific,Organic Search,Consumer,46.76
+CUST-11155,2024-07-03,North America,Organic Search,VIP Member,19.65
+CUST-11156,2025-10-30,Europe,Organic Search,VIP Member,50.18
+CUST-11157,2026-11-22,Europe,Organic Search,Consumer,56.86
+CUST-11158,2025-03-04,North America,Paid Social,Consumer,19.37
+CUST-11159,2025-03-05,North America,Paid Social,Consumer,20.42
+CUST-11160,2026-08-12,North America,Email Referral,Unspecified,28.33
+CUST-11161,2024-08-24,North America,Paid Social,Small Business,14.61
+CUST-11162,2025-06-15,Europe,Organic Search,Consumer,64.29
+CUST-11163,2025-08-08,North America,Email Referral,Small Business,44.52
+CUST-11164,2026-06-03,North America,Organic Search,Consumer,44.99
+CUST-11165,2024-10-22,Asia-Pacific,Affiliate,Consumer,62.91
+CUST-11166,2025-07-17,Asia-Pacific,Organic Search,Consumer,56.43
+CUST-11167,2024-11-12,Europe,Paid Social,VIP Member,55.53
+CUST-11168,2026-05-25,Latin America,Direct,Consumer,31.31
+CUST-11169,2026-01-08,North America,Paid Social,Consumer,31.08
+CUST-11170,2025-09-11,Asia-Pacific,Email Referral,Consumer,28.88
+CUST-11171,2025-06-11,North America,Email Referral,VIP Member,31.68
+CUST-11172,2024-11-12,Asia-Pacific,Organic Search,Small Business,32.84
+CUST-11173,2026-09-20,Latin America,Email Referral,Small Business,21.14
+CUST-11174,2026-01-21,Asia-Pacific,Direct,Consumer,32.15
+CUST-11175,2025-04-07,Europe,Direct,VIP Member,36.78
+CUST-11176,2025-06-30,Europe,Paid Social,Consumer,29.78
+CUST-11177,2026-04-01,North America,Paid Social,Small Business,22.43
+CUST-11178,2026-03-26,Europe,Affiliate,Consumer,33.04
+CUST-11179,2025-08-10,Asia-Pacific,Paid Social,Consumer,38.53
+CUST-11180,2025-03-24,Latin America,Organic Search,VIP Member,50.76
+CUST-11181,2026-02-01,Europe,Organic Search,VIP Member,50.27
+CUST-11182,2026-01-31,North America,Organic Search,Consumer,24.34
+CUST-11183,2025-12-10,Europe,Paid Social,Consumer,15.87
+CUST-11184,2024-09-03,North America,Organic Search,VIP Member,29.49
+CUST-11185,2025-08-21,North America,Organic Search,VIP Member,22.01
+CUST-11186,2025-12-23,North America,Organic Search,Small Business,34.19
+CUST-11187,2026-10-15,Asia-Pacific,Direct,Consumer,63.95
+CUST-11188,2025-10-06,North America,Organic Search,Consumer,23.23
+CUST-11189,2025-04-28,North America,Organic Search,VIP Member,30.26
+CUST-11190,2025-11-02,North America,Paid Social,Small Business,50.98
+CUST-11191,2024-12-03,Asia-Pacific,Organic Search,Small Business,39.97
+CUST-11192,2024-09-18,Asia-Pacific,Direct,Small Business,16.24
+CUST-11193,2026-02-17,North America,Direct,Consumer,22.25
+CUST-11194,2026-11-15,North America,Paid Social,Consumer,61.7
+CUST-11195,2026-07-15,Europe,Paid Social,Small Business,19.26
+CUST-11196,2025-11-26,North America,Paid Social,Consumer,46.39
+CUST-11197,2024-08-05,Europe,Organic Search,Small Business,54.41
+CUST-11198,2026-11-17,Europe,Organic Search,Small Business,27.54
+CUST-11199,2025-07-31,Latin America,Organic Search,Small Business,50.98
+CUST-11200,2025-03-12,North America,Organic Search,Consumer,22.66
+CUST-11201,2026-08-25,Europe,Paid Social,Small Business,28.52
+CUST-11202,2026-04-18,North America,Organic Search,Consumer,29.9
+CUST-11203,2026-04-21,Latin America,Organic Search,Consumer,64.82
+CUST-11204,2025-03-02,Latin America,Paid Social,Consumer,24.94
+CUST-11205,2026-11-20,Asia-Pacific,Paid Social,Consumer,20.59
+CUST-11206,2025-08-03,Europe,Organic Search,VIP Member,61.21
+CUST-11207,2025-10-11,North America,Organic Search,VIP Member,22.26
+CUST-11208,2026-04-22,Asia-Pacific,Organic Search,Consumer,58.84
+CUST-11209,2026-02-01,Asia-Pacific,Organic Search,Small Business,47.17
+CUST-11210,2024-11-29,North America,Affiliate,Consumer,43.42
+CUST-11211,2025-03-24,Europe,Direct,Small Business,52.32
+CUST-11212,2025-05-14,Europe,Paid Social,VIP Member,51.03
+CUST-11213,2026-10-12,Asia-Pacific,Paid Social,Consumer,19.64
+CUST-11214,2026-03-21,Asia-Pacific,Email Referral,Consumer,64.97
+CUST-11215,2025-05-19,Europe,Email Referral,Consumer,62.04
+CUST-11216,2026-04-08,Europe,Organic Search,Consumer,59.73
+CUST-11217,2026-04-11,North America,Organic Search,VIP Member,45.74
+CUST-11218,2025-06-12,North America,Paid Social,Consumer,40.66
+CUST-11219,2025-06-20,North America,Paid Social,Consumer,41.35
+CUST-11220,2026-08-26,Asia-Pacific,Organic Search,Consumer,14.76
+CUST-11221,2025-11-07,Europe,Organic Search,VIP Member,39.47
+CUST-11222,2024-11-09,Europe,Paid Social,Consumer,45.81
+CUST-11223,2026-03-26,North America,Organic Search,Small Business,47.59
+CUST-11224,2025-12-01,North America,Paid Social,Small Business,30.94
+CUST-11225,2025-09-21,Europe,Email Referral,Consumer,38.04
+CUST-11226,2026-03-31,North America,Paid Social,Consumer,46.45
+CUST-11227,2026-09-07,North America,Organic Search,Consumer,35.84
+CUST-11228,2025-04-17,Asia-Pacific,Organic Search,Consumer,63.07
+CUST-11229,2025-07-04,North America,Affiliate,Small Business,49.98
+CUST-11230,2024-12-14,North America,Paid Social,Small Business,14.06
+CUST-11231,2026-01-21,Europe,Organic Search,Consumer,15.19
+CUST-11232,2025-06-20,Asia-Pacific,Organic Search,Consumer,49.21
+CUST-11233,2025-04-28,North America,Affiliate,Consumer,35.04
+CUST-11234,2026-03-05,Asia-Pacific,Affiliate,Consumer,56.81
+CUST-11235,2025-06-25,Latin America,Affiliate,Small Business,22.82
+CUST-11236,2025-08-13,Europe,Email Referral,Small Business,14.71
+CUST-11237,2025-07-23,Europe,Paid Social,Small Business,33.79
+CUST-11238,2025-02-13,Asia-Pacific,Paid Social,Consumer,51.54
+CUST-11239,2024-10-19,Europe,Organic Search,Consumer,63.56
+CUST-11240,2026-06-28,Europe,Email Referral,Consumer,59.07
+CUST-11241,2024-09-19,Europe,Email Referral,VIP Member,38.69
+CUST-11242,2025-04-12,North America,Organic Search,Small Business,55.45
+CUST-11243,2026-02-08,North America,Direct,VIP Member,17.59
+CUST-11244,2024-10-24,Europe,Paid Social,Consumer,43.19
+CUST-11245,2026-01-28,North America,Organic Search,Consumer,61.14
+CUST-11246,2026-04-07,Europe,Paid Social,Small Business,34.22
+CUST-11247,2026-02-04,Europe,Affiliate,Consumer,62.97
+CUST-11248,2025-03-26,Latin America,Direct,Consumer,25.25
+CUST-11249,2024-07-18,North America,Paid Social,Consumer,19.39
+CUST-11250,2026-08-20,Europe,Direct,VIP Member,40.76
+CUST-11251,2025-04-14,Europe,Affiliate,Consumer,60.27
+CUST-11252,2026-06-09,North America,Affiliate,VIP Member,29.88
+CUST-11253,2024-12-22,Other,Affiliate,Consumer,54.81
+CUST-11254,2024-11-20,North America,Paid Social,Consumer,22.63
+CUST-11255,2026-05-16,North America,Affiliate,Consumer,52.02
+CUST-11256,2026-10-05,North America,Paid Social,Consumer,42.41
+CUST-11257,2026-07-28,Europe,Email Referral,VIP Member,22.93
+CUST-11258,2026-04-23,Europe,Organic Search,VIP Member,50.62
+CUST-11259,2025-02-03,North America,Email Referral,VIP Member,50.4
+CUST-11260,2026-09-12,North America,Direct,VIP Member,40.29
+CUST-11261,2026-02-08,North America,Paid Social,Small Business,25.5
+CUST-11262,2024-11-29,Europe,Direct,Consumer,20.75
+CUST-11263,2024-10-22,North America,Paid Social,Small Business,62.82
+CUST-11264,2026-08-06,Europe,Organic Search,Consumer,47.45
+CUST-11265,2025-02-28,North America,Organic Search,Small Business,55.27
+CUST-11266,2026-05-05,North America,Affiliate,Consumer,49.55
+CUST-11267,2024-10-31,Latin America,Paid Social,Small Business,56.3
+CUST-11268,2025-03-04,North America,Paid Social,Consumer,22.29
+CUST-11269,2025-03-07,North America,Email Referral,Consumer,39.34
+CUST-11270,2025-03-05,North America,Paid Social,Consumer,48.02
+CUST-11271,2026-02-14,Latin America,Paid Social,Consumer,19.27
+CUST-11272,2026-09-13,Europe,Affiliate,Consumer,21.65
+CUST-11273,2026-09-10,Europe,Email Referral,Consumer,46.33
+CUST-11274,2026-04-14,Latin America,Affiliate,Consumer,58.3
+CUST-11275,2024-12-26,North America,Email Referral,Consumer,47.68
+CUST-11276,2026-10-24,Latin America,Direct,Consumer,15.85
+CUST-11277,2025-10-21,North America,Organic Search,Small Business,63.49
+CUST-11278,2025-10-24,Europe,Organic Search,Consumer,21.11
+CUST-11279,2026-03-10,Europe,Organic Search,Consumer,25.86
+CUST-11280,2026-05-08,North America,Paid Social,Consumer,63.72
+CUST-11281,2026-10-17,Latin America,Email Referral,Consumer,53.32
+CUST-11282,2025-11-25,North America,Email Referral,Consumer,61.77
+CUST-11283,2025-12-19,Latin America,Paid Social,Consumer,55.14
+CUST-11284,2026-04-18,North America,Organic Search,Consumer,47.24
+CUST-11285,2025-02-10,Europe,Email Referral,Consumer,28.51
+CUST-11286,2025-03-28,Latin America,Direct,Consumer,30.67
+CUST-11287,2026-01-02,North America,Organic Search,Consumer,62.31
+CUST-11288,2024-08-26,Latin America,Organic Search,Consumer,57.89
+CUST-11289,2025-04-09,Europe,Organic Search,Small Business,32.33
+CUST-11290,2026-03-24,Asia-Pacific,Paid Social,Consumer,33.04
+CUST-11291,2026-11-06,North America,Organic Search,Small Business,29.18
+CUST-11292,2025-10-01,Europe,Paid Social,Consumer,30.63
+CUST-11293,2025-06-17,Europe,Email Referral,Consumer,57.89
+CUST-11294,2025-07-23,Europe,Paid Social,Consumer,14.54
+CUST-11295,2026-02-24,North America,Paid Social,Consumer,36.24
+CUST-11296,2025-10-23,North America,Organic Search,Consumer,62.08
+CUST-11297,2024-07-21,Asia-Pacific,Direct,Unspecified,41.67
+CUST-11298,2025-10-18,North America,Paid Social,Small Business,36.97
+CUST-11299,2025-06-18,Asia-Pacific,Paid Social,Consumer,29.93
+CUST-11300,2026-03-09,Latin America,Organic Search,Consumer,17.77
+CUST-11301,2026-08-10,North America,Email Referral,Small Business,25.45
+CUST-11302,2026-10-25,North America,Affiliate,Consumer,18.61
+CUST-11303,2025-12-20,Europe,Organic Search,Consumer,20.46
+CUST-11304,2025-05-16,North America,Organic Search,Small Business,22.34
+CUST-11305,2025-07-26,Europe,Organic Search,Consumer,29.4
+CUST-11306,2024-12-03,Asia-Pacific,Email Referral,Consumer,14.56
+CUST-11307,2026-10-02,Europe,Direct,Consumer,62.46
+CUST-11308,2026-07-16,North America,Paid Social,Consumer,20.31
+CUST-11309,2026-07-22,Asia-Pacific,Paid Social,Consumer,33.54
+CUST-11310,2025-04-15,Europe,Affiliate,Small Business,58.86
+CUST-11311,2025-04-10,North America,Affiliate,Consumer,19.43
+CUST-11312,2026-07-24,Europe,Organic Search,Consumer,38.66
+CUST-11313,2025-10-23,Asia-Pacific,Organic Search,Consumer,57.08
+CUST-11314,2026-03-13,Europe,Paid Social,Small Business,42.41
+CUST-11315,2025-09-05,Europe,Affiliate,Consumer,24.73
+CUST-11316,2025-07-25,North America,Email Referral,Small Business,51.51
+CUST-11317,2026-01-08,North America,Email Referral,Consumer,48.75
+CUST-11318,2026-06-16,North America,Affiliate,Consumer,32.47
+CUST-11319,2025-04-21,North America,Organic Search,Consumer,16.36
+CUST-11320,2026-06-13,Latin America,Paid Social,Consumer,14.4
+CUST-11321,2025-01-31,North America,Organic Search,Consumer,56.1
+CUST-11322,2025-06-20,Asia-Pacific,Affiliate,Small Business,30.4
+CUST-11323,2026-09-12,North America,Email Referral,VIP Member,21.03
+CUST-11324,2026-10-18,North America,Organic Search,Small Business,40.45
+CUST-11325,2026-09-22,Europe,Organic Search,Consumer,60.96
+CUST-11326,2025-04-05,North America,Email Referral,Consumer,14.43
+CUST-11327,2026-07-13,Asia-Pacific,Affiliate,Consumer,16.86
+CUST-11328,2026-10-02,Latin America,Email Referral,Consumer,35.27
+CUST-11329,2026-11-08,Asia-Pacific,Organic Search,Small Business,48.47
+CUST-11330,2024-07-19,North America,Direct,Small Business,38.28
+CUST-11331,2026-04-17,Asia-Pacific,Affiliate,Consumer,59.77
+CUST-11332,2026-11-25,North America,Email Referral,VIP Member,16.25
+CUST-11333,2026-05-04,Latin America,Email Referral,Small Business,31.35
+CUST-11334,2025-01-22,Europe,Direct,Consumer,31.92
+CUST-11335,2026-05-03,North America,Direct,VIP Member,31.35
+CUST-11336,2024-10-01,North America,Email Referral,Consumer,38.87
+CUST-11337,2025-08-27,North America,Paid Social,Consumer,54.32
+CUST-11338,2026-01-03,North America,Paid Social,Consumer,30.21
+CUST-11339,2025-08-06,Latin America,Affiliate,Consumer,51.97
+CUST-11340,2026-03-08,Asia-Pacific,Email Referral,Consumer,21.47
+CUST-11341,2025-01-28,Latin America,Organic Search,VIP Member,42.6
+CUST-11342,2025-12-16,North America,Organic Search,Consumer,33.13
+CUST-11343,2026-01-19,Europe,Direct,Consumer,41.5
+CUST-11344,2026-01-09,North America,Direct,Consumer,19.5
+CUST-11345,2025-03-12,Europe,Direct,Consumer,62.63
+CUST-11346,2025-03-26,North America,Paid Social,Small Business,60.22
+CUST-11347,2025-02-12,North America,Affiliate,Consumer,56.15
+CUST-11348,2025-08-11,Europe,Affiliate,VIP Member,59.53
+CUST-11349,2025-11-28,North America,Paid Social,Small Business,21.48
+CUST-11350,2025-05-16,Europe,Organic Search,Consumer,39.69
+CUST-11351,2025-06-26,Europe,Direct,Consumer,30.21
+CUST-11352,2025-03-10,North America,Organic Search,Consumer,59.26
+CUST-11353,2025-01-09,Latin America,Email Referral,VIP Member,23.66
+CUST-11354,2026-01-30,Europe,Email Referral,Small Business,25.22
+CUST-11355,2026-06-19,Asia-Pacific,Email Referral,Consumer,49.02
+CUST-11356,2025-03-13,Europe,Organic Search,Consumer,18.53
+CUST-11357,2026-07-28,Asia-Pacific,Email Referral,VIP Member,51.35
+CUST-11358,2025-11-15,Asia-Pacific,Organic Search,Consumer,27.67
+CUST-11359,2024-11-25,Asia-Pacific,Affiliate,Small Business,47.71
+CUST-11360,2025-05-19,Europe,Organic Search,Small Business,58.52
+CUST-11361,2024-07-07,North America,Email Referral,Consumer,45.09
+CUST-11362,2024-08-04,North America,Affiliate,Consumer,24.85
+CUST-11363,2025-04-22,Europe,Organic Search,Unspecified,16.51
+CUST-11364,2025-08-04,North America,Organic Search,Consumer,16.28
+CUST-11365,2026-06-02,North America,Affiliate,VIP Member,18.53
+CUST-11366,2024-10-27,North America,Organic Search,Small Business,43.57
+CUST-11367,2026-07-09,Europe,Organic Search,Small Business,31.76
+CUST-11368,2025-01-23,North America,Paid Social,Consumer,26.4
+CUST-11369,2024-10-30,Europe,Direct,Consumer,25.18
+CUST-11370,2026-03-08,Asia-Pacific,Paid Social,Small Business,62.38
+CUST-11371,2026-05-13,Asia-Pacific,Paid Social,Consumer,20.06
+CUST-11372,2025-12-15,North America,Direct,Consumer,29.55
+CUST-11373,2024-10-10,Europe,Paid Social,Consumer,38.05
+CUST-11374,2024-10-10,Europe,Paid Social,Consumer,14.02
+CUST-11375,2025-06-09,Europe,Paid Social,Small Business,60.97
+CUST-11376,2025-08-01,Europe,Paid Social,Consumer,19.05
+CUST-11377,2026-11-26,North America,Paid Social,VIP Member,48.81
+CUST-11378,2025-03-10,Latin America,Email Referral,Consumer,46.07
+CUST-11379,2024-12-17,North America,Organic Search,Consumer,55.26
+CUST-11380,2026-10-11,Asia-Pacific,Email Referral,Consumer,47.22
+CUST-11381,2024-11-13,Europe,Organic Search,Small Business,53.24
+CUST-11382,2024-07-24,North America,Paid Social,Consumer,35.48
+CUST-11383,2025-07-08,Asia-Pacific,Organic Search,Consumer,38.92
+CUST-11384,2025-06-18,North America,Paid Social,Consumer,49.78
+CUST-11385,2025-12-28,Asia-Pacific,Email Referral,Small Business,42.99
+CUST-11386,2026-08-12,Europe,Paid Social,Small Business,40.09
+CUST-11387,2026-09-29,North America,Organic Search,Consumer,24.48
+CUST-11388,2025-03-12,North America,Organic Search,VIP Member,27.16
+CUST-11389,2026-11-11,Asia-Pacific,Affiliate,Consumer,32.28
+CUST-11390,2026-01-08,North America,Organic Search,Consumer,14.47
+CUST-11391,2024-08-31,Asia-Pacific,Affiliate,Consumer,35.29
+CUST-11392,2026-10-04,Asia-Pacific,Paid Social,Small Business,14.14
+CUST-11393,2024-10-30,Asia-Pacific,Organic Search,Consumer,42.82
+CUST-11394,2025-11-30,North America,Email Referral,Consumer,49.91
+CUST-11395,2026-05-27,Asia-Pacific,Paid Social,Consumer,42.67
+CUST-11396,2025-02-05,Latin America,Organic Search,Consumer,49.37
+CUST-11397,2025-02-24,North America,Direct,Small Business,14.0
+CUST-11398,2025-08-24,North America,Organic Search,VIP Member,17.03
+CUST-11399,2026-08-18,North America,Paid Social,Consumer,49.62
+CUST-11400,2025-01-13,North America,Paid Social,Consumer,54.95
+CUST-11401,2026-02-04,Asia-Pacific,Paid Social,Consumer,50.6
+CUST-11402,2025-08-03,Europe,Affiliate,Consumer,47.81
+CUST-11403,2024-10-07,Europe,Organic Search,Consumer,50.08
+CUST-11404,2026-03-18,North America,Direct,VIP Member,51.72
+CUST-11405,2026-07-03,North America,Email Referral,Consumer,50.94
+CUST-11406,2025-11-19,North America,Direct,Small Business,51.64
+CUST-11407,2024-12-03,Asia-Pacific,Affiliate,Consumer,17.78
+CUST-11408,2024-11-15,Europe,Direct,Small Business,17.23
+CUST-11409,2025-07-08,North America,Email Referral,Consumer,32.42
+CUST-11410,2025-09-19,Asia-Pacific,Paid Social,VIP Member,40.91
+CUST-11411,2025-10-29,North America,Paid Social,Small Business,52.89
+CUST-11412,2025-01-31,North America,Email Referral,Consumer,31.07
+CUST-11413,2025-09-14,North America,Paid Social,Small Business,28.03
+CUST-11414,2025-03-17,Latin America,Email Referral,Consumer,53.85
+CUST-11415,2026-02-24,Asia-Pacific,Organic Search,Consumer,26.72
+CUST-11416,2026-06-01,Europe,Affiliate,Consumer,55.86
+CUST-11417,2026-01-26,North America,Organic Search,Small Business,23.03
+CUST-11418,2024-07-02,North America,Direct,Small Business,32.33
+CUST-11419,2026-11-20,Europe,Organic Search,Consumer,34.45
+CUST-11420,2024-07-21,North America,Organic Search,VIP Member,29.28
+CUST-11421,2026-11-27,Latin America,Affiliate,Consumer,14.17
+CUST-11422,2024-07-28,Asia-Pacific,Affiliate,Consumer,26.01
+CUST-11423,2025-09-28,Europe,Email Referral,Consumer,31.22
+CUST-11424,2024-10-02,Asia-Pacific,Direct,Consumer,29.99
+CUST-11425,2024-09-22,Latin America,Organic Search,Consumer,54.06
+CUST-11426,2026-02-22,Europe,Affiliate,Consumer,16.42
+CUST-11427,2026-04-02,Europe,Paid Social,Consumer,33.84
+CUST-11428,2024-10-13,Latin America,Paid Social,Consumer,15.91
+CUST-11429,2026-11-07,North America,Paid Social,Small Business,61.46
+CUST-11430,2025-04-09,Asia-Pacific,Organic Search,Consumer,54.3
+CUST-11431,2025-04-07,North America,Paid Social,Small Business,64.09
+CUST-11432,2025-03-19,Europe,Affiliate,Consumer,60.42
+CUST-11433,2025-08-10,Asia-Pacific,Organic Search,Consumer,30.11
+CUST-11434,2024-12-04,Europe,Direct,Consumer,49.27
+CUST-11435,2025-07-09,Europe,Paid Social,Small Business,29.63
+CUST-11436,2025-01-01,Europe,Organic Search,Consumer,59.3
+CUST-11437,2024-08-15,North America,Email Referral,Consumer,34.95
+CUST-11438,2025-05-21,North America,Organic Search,Small Business,33.17
+CUST-11439,2026-02-12,North America,Organic Search,Small Business,60.62
+CUST-11440,2026-05-03,Europe,Email Referral,Consumer,56.67
+CUST-11441,2025-05-07,Europe,Organic Search,Consumer,63.29
+CUST-11442,2025-04-11,North America,Organic Search,Consumer,17.39
+CUST-11443,2026-05-24,Asia-Pacific,Email Referral,Consumer,26.41
+CUST-11444,2026-02-20,North America,Organic Search,Small Business,29.34
+CUST-11445,2026-07-03,Europe,Affiliate,Consumer,35.64
+CUST-11446,2026-09-06,Europe,Affiliate,Consumer,38.13
+CUST-11447,2026-06-23,North America,Organic Search,Consumer,28.87
+CUST-11448,2026-10-03,Asia-Pacific,Paid Social,Consumer,54.31
+CUST-11449,2025-07-02,Europe,Organic Search,Small Business,25.39
+CUST-11450,2025-06-13,North America,Email Referral,Consumer,49.52
+CUST-11451,2025-04-09,Latin America,Organic Search,Consumer,57.44
+CUST-11452,2025-01-23,Asia-Pacific,Direct,Consumer,44.79
+CUST-11453,2026-04-20,Asia-Pacific,Organic Search,Consumer,32.06
+CUST-11454,2026-03-21,Asia-Pacific,Email Referral,Consumer,23.58
+CUST-11455,2026-06-06,Latin America,Organic Search,Consumer,20.85
+CUST-11456,2024-11-25,North America,Organic Search,Consumer,51.95
+CUST-11457,2025-09-06,Europe,Paid Social,Small Business,37.93
+CUST-11458,2025-01-12,Europe,Paid Social,VIP Member,16.36
+CUST-11459,2026-08-25,North America,Direct,VIP Member,64.18
+CUST-11460,2025-02-21,North America,Organic Search,Consumer,48.24
+CUST-11461,2024-11-04,North America,Organic Search,Consumer,57.05
+CUST-11462,2025-11-14,Europe,Paid Social,Consumer,36.35
+CUST-11463,2026-08-13,Asia-Pacific,Paid Social,Small Business,62.73
+CUST-11464,2026-09-14,Asia-Pacific,Direct,Consumer,24.18
+CUST-11465,2024-09-23,North America,Direct,Consumer,23.44
+CUST-11466,2025-04-13,North America,Direct,Consumer,59.41
+CUST-11467,2024-11-13,Europe,Organic Search,Consumer,59.48
+CUST-11468,2025-03-28,Europe,Paid Social,Small Business,39.45
+CUST-11469,2025-10-13,Latin America,Affiliate,Small Business,20.42
+CUST-11470,2025-03-04,Asia-Pacific,Paid Social,Consumer,29.57
+CUST-11471,2024-08-29,Latin America,Email Referral,VIP Member,52.46
+CUST-11472,2025-09-22,Asia-Pacific,Organic Search,Consumer,57.15
+CUST-11473,2024-08-16,Latin America,Paid Social,Consumer,31.73
+CUST-11474,2025-01-16,Europe,Affiliate,Consumer,17.12
+CUST-11475,2024-07-01,North America,Organic Search,Small Business,47.95
+CUST-11476,2024-09-15,North America,Direct,Consumer,51.71
+CUST-11477,2025-07-19,North America,Paid Social,Consumer,35.62
+CUST-11478,2026-07-19,North America,Organic Search,VIP Member,43.74
+CUST-11479,2026-05-13,North America,Organic Search,Consumer,64.36
+CUST-11480,2024-09-25,Latin America,Organic Search,Consumer,26.49
+CUST-11481,2024-07-31,North America,Paid Social,Consumer,43.22
+CUST-11482,2025-04-24,Latin America,Organic Search,VIP Member,45.16
+CUST-11483,2026-01-25,Asia-Pacific,Email Referral,Small Business,42.0
+CUST-11484,2026-04-19,Europe,Affiliate,VIP Member,58.33
+CUST-11485,2026-06-25,Europe,Paid Social,Consumer,44.86
+CUST-11486,2025-04-28,North America,Organic Search,Consumer,39.9
+CUST-11487,2024-11-25,Europe,Paid Social,Small Business,20.27
+CUST-11488,2024-07-24,North America,Affiliate,Consumer,49.86
+CUST-11489,2024-11-07,Latin America,Email Referral,Consumer,20.74
+CUST-11490,2024-08-27,North America,Organic Search,VIP Member,15.36
+CUST-11491,2026-07-28,North America,Paid Social,Consumer,38.92
+CUST-11492,2025-02-22,Asia-Pacific,Paid Social,Consumer,43.19
+CUST-11493,2026-06-25,Europe,Paid Social,VIP Member,64.95
+CUST-11494,2025-10-30,Europe,Organic Search,VIP Member,50.33
+CUST-11495,2025-10-18,Europe,Direct,VIP Member,57.28
+CUST-11496,2025-08-05,North America,Organic Search,VIP Member,31.67
+CUST-11497,2026-06-21,Europe,Organic Search,Consumer,39.95
+CUST-11498,2024-08-08,North America,Organic Search,VIP Member,63.69
+CUST-11499,2024-09-20,North America,Paid Social,Consumer,35.29
+CUST-11500,2025-07-08,North America,Paid Social,Small Business,55.17
+CUST-11501,2025-06-13,North America,Organic Search,Consumer,40.83
+CUST-11502,2025-10-24,North America,Paid Social,Unspecified,25.42
+CUST-11503,2026-04-11,Europe,Email Referral,Consumer,43.6
+CUST-11504,2025-11-30,North America,Organic Search,Small Business,25.12
+CUST-11505,2025-02-12,North America,Direct,Consumer,14.15
+CUST-11506,2025-04-15,Europe,Paid Social,Consumer,26.03
+CUST-11507,2026-04-24,North America,Organic Search,Consumer,23.85
+CUST-11508,2024-12-25,Asia-Pacific,Direct,Consumer,32.92
+CUST-11509,2025-09-17,Latin America,Affiliate,Small Business,59.32
+CUST-11510,2025-10-18,Europe,Paid Social,Consumer,33.78
+CUST-11511,2026-04-22,Latin America,Affiliate,Consumer,57.1
+CUST-11512,2026-03-21,North America,Paid Social,Consumer,42.34
+CUST-11513,2025-08-13,North America,Paid Social,Consumer,14.39
+CUST-11514,2025-03-30,Asia-Pacific,Affiliate,Consumer,23.63
+CUST-11515,2025-05-20,Asia-Pacific,Affiliate,Consumer,61.5
+CUST-11516,2025-06-28,Asia-Pacific,Organic Search,Consumer,44.81
+CUST-11517,2025-01-09,North America,Email Referral,Consumer,61.41
+CUST-11518,2026-01-02,Asia-Pacific,Paid Social,Consumer,29.82
+CUST-11519,2024-12-31,North America,Organic Search,Consumer,50.54
+CUST-11520,2026-01-22,North America,Direct,Consumer,53.37
+CUST-11521,2026-04-23,North America,Paid Social,Consumer,63.76
+CUST-11522,2026-10-25,Latin America,Email Referral,Small Business,14.93
+CUST-11523,2024-10-13,Other,Email Referral,Consumer,62.56
+CUST-11524,2026-04-30,Asia-Pacific,Paid Social,Consumer,33.97
+CUST-11525,2024-09-14,Europe,Organic Search,Consumer,56.74
+CUST-11526,2025-04-23,Asia-Pacific,Direct,VIP Member,41.78
+CUST-11527,2024-12-03,Asia-Pacific,Email Referral,Consumer,42.8
+CUST-11528,2024-11-20,Asia-Pacific,Email Referral,Consumer,32.33
+CUST-11529,2024-12-02,North America,Paid Social,VIP Member,56.25
+CUST-11530,2024-08-08,North America,Organic Search,Small Business,27.46
+CUST-11531,2026-06-25,Europe,Organic Search,Consumer,39.1
+CUST-11532,2024-08-23,North America,Paid Social,VIP Member,42.57
+CUST-11533,2025-06-16,North America,Organic Search,Consumer,51.87
+CUST-11534,2026-03-08,North America,Email Referral,Small Business,38.05
+CUST-11535,2026-11-19,North America,Affiliate,Small Business,48.69
+CUST-11536,2026-07-22,North America,Paid Social,Consumer,38.75
+CUST-11537,2024-10-29,North America,Paid Social,Consumer,47.63
+CUST-11538,2026-11-17,Latin America,Email Referral,Consumer,48.38
+CUST-11539,2026-01-27,North America,Organic Search,VIP Member,50.18
+CUST-11540,2024-12-06,Latin America,Direct,Consumer,55.99
+CUST-11541,2025-07-30,Latin America,Paid Social,Consumer,41.58
+CUST-11542,2026-09-16,North America,Organic Search,Small Business,23.86
+CUST-11543,2025-06-11,Asia-Pacific,Organic Search,Small Business,48.66
+CUST-11544,2024-12-09,Europe,Direct,Consumer,17.93
+CUST-11545,2026-08-10,Asia-Pacific,Organic Search,Small Business,25.17
+CUST-11546,2026-10-17,North America,Email Referral,Consumer,54.4
+CUST-11547,2026-11-06,North America,Organic Search,Small Business,36.19
+CUST-11548,2026-10-20,North America,Organic Search,Consumer,39.4
+CUST-11549,2026-08-08,Europe,Affiliate,Consumer,64.36
+CUST-11550,2025-08-04,Latin America,Organic Search,Consumer,25.99
+CUST-11551,2024-12-17,Europe,Organic Search,Consumer,15.0
+CUST-11552,2025-12-26,Asia-Pacific,Paid Social,Consumer,19.68
+CUST-11553,2025-01-11,Latin America,Affiliate,Consumer,26.47
+CUST-11554,2025-08-21,Europe,Paid Social,Small Business,51.02
+CUST-11555,2026-01-29,North America,Organic Search,VIP Member,53.57
+CUST-11556,2026-10-11,Asia-Pacific,Direct,Small Business,42.84
+CUST-11557,2025-03-12,North America,Email Referral,VIP Member,27.01
+CUST-11558,2025-02-07,North America,Affiliate,VIP Member,40.61
+CUST-11559,2026-04-08,Europe,Affiliate,Consumer,14.76
+CUST-11560,2024-07-06,Latin America,Email Referral,Consumer,48.77
+CUST-11561,2025-11-11,North America,Paid Social,VIP Member,45.33
+CUST-11562,2026-04-18,Europe,Paid Social,VIP Member,15.11
+CUST-11563,2025-10-28,North America,Email Referral,VIP Member,55.67
+CUST-11564,2025-06-03,North America,Email Referral,Small Business,52.93
+CUST-11565,2026-06-30,North America,Direct,Consumer,29.72
+CUST-11566,2025-05-23,Asia-Pacific,Paid Social,VIP Member,46.4
+CUST-11567,2026-03-18,Asia-Pacific,Organic Search,VIP Member,44.68
+CUST-11568,2025-08-13,North America,Paid Social,Small Business,21.3
+CUST-11569,2024-07-24,North America,Email Referral,Small Business,23.86
+CUST-11570,2025-10-10,North America,Paid Social,Consumer,48.84
+CUST-11571,2024-08-13,North America,Affiliate,VIP Member,61.61
+CUST-11572,2026-09-28,Europe,Email Referral,Consumer,43.39
+CUST-11573,2025-12-12,Asia-Pacific,Organic Search,Small Business,42.96
+CUST-11574,2025-05-24,Europe,Paid Social,Consumer,46.98
+CUST-11575,2025-09-01,North America,Email Referral,Consumer,36.47
+CUST-11576,2025-12-27,Europe,Direct,Consumer,16.76
+CUST-11577,2025-02-14,North America,Paid Social,Consumer,34.22
+CUST-11578,2025-03-11,North America,Paid Social,Consumer,59.91
+CUST-11579,2025-07-04,Latin America,Paid Social,VIP Member,55.05
+CUST-11580,2025-02-13,Asia-Pacific,Paid Social,Consumer,61.3
+CUST-11581,2026-04-28,Latin America,Organic Search,VIP Member,21.79
+CUST-11582,2024-09-30,Latin America,Direct,Consumer,39.8
+CUST-11583,2026-06-28,Europe,Direct,Consumer,43.82
+CUST-11584,2025-05-03,Latin America,Paid Social,Small Business,24.71
+CUST-11585,2025-11-06,Europe,Paid Social,Small Business,24.25
+CUST-11586,2024-11-16,North America,Organic Search,Consumer,53.88
+CUST-11587,2025-06-05,North America,Email Referral,Small Business,48.26
+CUST-11588,2026-04-26,North America,Paid Social,Small Business,47.01
+CUST-11589,2025-02-24,North America,Email Referral,Consumer,27.62
+CUST-11590,2024-10-25,North America,Organic Search,VIP Member,39.85
+CUST-11591,2025-10-03,Asia-Pacific,Email Referral,Small Business,15.18
+CUST-11592,2024-11-20,Asia-Pacific,Organic Search,Small Business,20.63
+CUST-11593,2025-04-03,Europe,Email Referral,Consumer,40.43
+CUST-11594,2025-08-01,North America,Email Referral,Consumer,29.79
+CUST-11595,2025-11-09,Asia-Pacific,Organic Search,Consumer,63.25
+CUST-11596,2026-01-14,North America,Paid Social,Small Business,38.05
+CUST-11597,2026-02-16,North America,Affiliate,Small Business,18.26
+CUST-11598,2026-07-13,North America,Email Referral,Consumer,14.91
+CUST-11599,2024-08-28,North America,Organic Search,Consumer,50.99
+CUST-11600,2025-05-15,North America,Paid Social,Consumer,22.75
+CUST-11601,2024-07-01,Asia-Pacific,Paid Social,Consumer,23.58
+CUST-11602,2024-07-09,Asia-Pacific,Email Referral,VIP Member,35.61
+CUST-11603,2025-01-03,Asia-Pacific,Email Referral,Consumer,27.47
+CUST-11604,2025-12-09,North America,Organic Search,Consumer,45.45
+CUST-11605,2026-08-27,Asia-Pacific,Email Referral,Consumer,38.77
+CUST-11606,2026-05-12,Europe,Email Referral,Consumer,19.68
+CUST-11607,2026-01-20,North America,Affiliate,Small Business,54.02
+CUST-11608,2026-05-16,Europe,Organic Search,VIP Member,35.72
+CUST-11609,2024-11-29,Europe,Paid Social,Consumer,45.15
+CUST-11610,2026-07-10,Europe,Paid Social,Consumer,14.2
+CUST-11611,2026-08-23,North America,Organic Search,Consumer,45.95
+CUST-11612,2024-09-22,Europe,Paid Social,Consumer,28.43
+CUST-11613,2025-08-18,North America,Organic Search,Consumer,39.21
+CUST-11614,2026-07-01,North America,Organic Search,Consumer,29.18
+CUST-11615,2025-08-23,North America,Email Referral,Small Business,64.81
+CUST-11616,2026-07-10,Latin America,Organic Search,Consumer,25.77
+CUST-11617,2026-10-02,North America,Email Referral,Consumer,60.56
+CUST-11618,2025-08-22,North America,Organic Search,Consumer,60.82
+CUST-11619,2024-08-22,North America,Paid Social,Small Business,35.47
+CUST-11620,2025-04-26,Asia-Pacific,Paid Social,Consumer,29.5
+CUST-11621,2025-01-06,Europe,Affiliate,Consumer,33.43
+CUST-11622,2025-08-22,Latin America,Affiliate,Small Business,64.46
+CUST-11623,2025-11-28,North America,Paid Social,Consumer,45.56
+CUST-11624,2025-08-13,North America,Email Referral,VIP Member,41.78
+CUST-11625,2024-12-20,Europe,Organic Search,Consumer,15.83
+CUST-11626,2025-03-23,North America,Email Referral,Small Business,57.24
+CUST-11627,2026-02-18,Asia-Pacific,Organic Search,VIP Member,18.27
+CUST-11628,2024-07-24,Asia-Pacific,Paid Social,Consumer,16.4
+CUST-11629,2025-01-05,Europe,Organic Search,Small Business,28.02
+CUST-11630,2026-08-25,Latin America,Direct,Consumer,38.27
+CUST-11631,2024-09-26,Europe,Paid Social,Small Business,59.66
+CUST-11632,2025-06-30,North America,Email Referral,VIP Member,54.29
+CUST-11633,2024-12-30,Europe,Paid Social,Small Business,24.08
+CUST-11634,2024-10-01,North America,Organic Search,VIP Member,32.98
+CUST-11635,2025-07-08,Asia-Pacific,Organic Search,Consumer,53.79
+CUST-11636,2025-10-02,North America,Direct,Consumer,40.88
+CUST-11637,2024-12-03,North America,Affiliate,Consumer,22.9
+CUST-11638,2024-09-07,Europe,Organic Search,Small Business,34.2
+CUST-11639,2024-10-27,North America,Affiliate,VIP Member,45.92
+CUST-11640,2026-01-25,North America,Paid Social,Consumer,63.63
+CUST-11641,2026-07-28,Asia-Pacific,Organic Search,Consumer,47.75
+CUST-11642,2024-12-06,North America,Paid Social,Consumer,14.83
+CUST-11643,2025-04-08,Europe,Organic Search,Small Business,49.96
+CUST-11644,2025-04-29,North America,Organic Search,VIP Member,26.79
+CUST-11645,2025-05-14,North America,Email Referral,Consumer,57.97
+CUST-11646,2025-01-31,North America,Organic Search,Consumer,33.58
+CUST-11647,2024-08-18,Asia-Pacific,Direct,Consumer,24.18
+CUST-11648,2025-10-06,Latin America,Email Referral,Consumer,37.87
+CUST-11649,2025-05-11,North America,Affiliate,VIP Member,27.02
+CUST-11650,2025-04-28,Latin America,Email Referral,Consumer,26.03
+CUST-11651,2025-02-19,Europe,Affiliate,Consumer,43.24
+CUST-11652,2026-09-26,Europe,Paid Social,Consumer,53.13
+CUST-11653,2025-12-20,Asia-Pacific,Paid Social,Consumer,56.58
+CUST-11654,2025-07-04,Asia-Pacific,Paid Social,VIP Member,34.28
+CUST-11655,2024-12-28,Asia-Pacific,Direct,Consumer,17.41
+CUST-11656,2026-06-05,Europe,Organic Search,Consumer,38.68
+CUST-11657,2026-08-21,Europe,Paid Social,Consumer,36.12
+CUST-11658,2024-07-29,North America,Affiliate,VIP Member,24.05
+CUST-11659,2026-09-27,North America,Paid Social,VIP Member,59.7
+CUST-11660,2026-03-08,Europe,Affiliate,Consumer,63.68
+CUST-11661,2024-09-26,North America,Paid Social,Consumer,16.64
+CUST-11662,2026-04-24,North America,Organic Search,Consumer,54.58
+CUST-11663,2024-10-03,North America,Email Referral,Consumer,46.93
+CUST-11664,2024-08-14,North America,Paid Social,Consumer,27.33
+CUST-11665,2024-10-10,Europe,Organic Search,Small Business,46.39
+CUST-11666,2025-08-09,Europe,Organic Search,VIP Member,20.56
+CUST-11667,2025-12-28,Europe,Organic Search,Consumer,17.54
+CUST-11668,2025-06-24,North America,Affiliate,Consumer,64.67
+CUST-11669,2024-10-16,Europe,Direct,Unspecified,46.45
+CUST-11670,2024-12-23,North America,Paid Social,Consumer,26.91
+CUST-11671,2026-07-21,Asia-Pacific,Organic Search,Consumer,36.95
+CUST-11672,2026-10-26,Europe,Paid Social,Consumer,62.45
+CUST-11673,2026-04-25,Europe,Affiliate,VIP Member,36.37
+CUST-11674,2024-09-30,Europe,Affiliate,Consumer,59.92
+CUST-11675,2026-06-22,Latin America,Organic Search,Small Business,58.31
+CUST-11676,2026-03-01,Asia-Pacific,Organic Search,Consumer,31.55
+CUST-11677,2025-10-06,Europe,Direct,Consumer,49.5
+CUST-11678,2024-11-04,Europe,Affiliate,Consumer,47.69
+CUST-11679,2026-11-25,North America,Organic Search,VIP Member,53.33
+CUST-11680,2025-07-25,Latin America,Affiliate,Consumer,32.66
+CUST-11681,2024-08-08,North America,Organic Search,Consumer,16.66
+CUST-11682,2025-01-01,North America,Organic Search,Small Business,22.72
+CUST-11683,2025-06-19,Latin America,Affiliate,Small Business,45.44
+CUST-11684,2024-08-24,Asia-Pacific,Paid Social,Small Business,53.53
+CUST-11685,2025-04-12,North America,Paid Social,Consumer,52.56
+CUST-11686,2025-08-17,North America,Direct,Consumer,43.77
+CUST-11687,2026-10-13,North America,Affiliate,Small Business,18.32
+CUST-11688,2024-09-15,Europe,Organic Search,Consumer,14.88
+CUST-11689,2025-11-20,North America,Email Referral,Consumer,53.89
+CUST-11690,2026-09-14,Latin America,Affiliate,Consumer,42.02
+CUST-11691,2026-06-10,Latin America,Paid Social,Consumer,53.92
+CUST-11692,2026-09-22,Europe,Direct,VIP Member,22.3
+CUST-11693,2024-11-27,Europe,Email Referral,Small Business,34.78
+CUST-11694,2026-06-06,North America,Organic Search,Consumer,60.88
+CUST-11695,2026-11-09,North America,Organic Search,VIP Member,22.75
+CUST-11696,2025-04-13,Asia-Pacific,Affiliate,Unspecified,17.14
+CUST-11697,2025-09-12,North America,Direct,Consumer,47.33
+CUST-11698,2025-10-11,North America,Organic Search,Consumer,44.32
+CUST-11699,2025-09-08,North America,Organic Search,Small Business,62.55
+CUST-11700,2025-03-13,North America,Affiliate,Consumer,60.23
+CUST-11701,2026-11-02,Europe,Organic Search,Consumer,52.22
+CUST-11702,2026-10-20,Asia-Pacific,Organic Search,Small Business,14.98
+CUST-11703,2025-06-01,Asia-Pacific,Direct,Consumer,38.5
+CUST-11704,2026-06-09,Europe,Affiliate,VIP Member,59.7
+CUST-11705,2025-06-15,Asia-Pacific,Direct,Consumer,36.12
+CUST-11706,2026-05-31,Europe,Email Referral,Consumer,63.07
+CUST-11707,2025-11-27,Asia-Pacific,Paid Social,Small Business,47.28
+CUST-11708,2025-08-18,Europe,Direct,Consumer,19.58
+CUST-11709,2024-10-21,North America,Organic Search,Consumer,39.97
+CUST-11710,2026-01-28,Latin America,Organic Search,Consumer,49.48
+CUST-11711,2025-04-09,North America,Direct,VIP Member,17.33
+CUST-11712,2025-01-07,North America,Email Referral,Small Business,31.58
+CUST-11713,2024-12-18,Other,Direct,Small Business,50.57
+CUST-11714,2026-11-12,North America,Organic Search,Consumer,22.01
+CUST-11715,2024-09-29,North America,Direct,Consumer,31.77
+CUST-11716,2026-06-03,Europe,Email Referral,Consumer,49.19
+CUST-11717,2026-08-02,Asia-Pacific,Email Referral,Consumer,53.55
+CUST-11718,2024-07-28,North America,Direct,Small Business,40.44
+CUST-11719,2025-12-01,Europe,Paid Social,Consumer,62.8
+CUST-11720,2025-11-21,North America,Email Referral,Consumer,61.19
+CUST-11721,2025-05-12,Asia-Pacific,Email Referral,Consumer,38.15
+CUST-11722,2026-02-07,North America,Affiliate,Consumer,22.17
+CUST-11723,2025-06-25,North America,Direct,Consumer,53.42
+CUST-11724,2025-07-22,Europe,Email Referral,Consumer,26.4
+CUST-11725,2025-07-15,Europe,Organic Search,Consumer,56.98
+CUST-11726,2026-06-05,Asia-Pacific,Organic Search,Consumer,43.94
+CUST-11727,2026-01-09,Europe,Direct,Consumer,34.1
+CUST-11728,2025-05-30,Asia-Pacific,Direct,Small Business,42.38
+CUST-11729,2026-09-24,North America,Direct,Consumer,41.17
+CUST-11730,2026-06-06,North America,Organic Search,Consumer,61.16
+CUST-11731,2026-09-29,North America,Paid Social,Consumer,24.93
+CUST-11732,2026-04-04,North America,Affiliate,Consumer,61.34
+CUST-11733,2025-06-10,North America,Affiliate,VIP Member,15.6
+CUST-11734,2026-05-12,Europe,Organic Search,Consumer,53.23
+CUST-11735,2025-04-16,North America,Email Referral,VIP Member,60.9
+CUST-11736,2025-02-24,Europe,Organic Search,VIP Member,34.1
+CUST-11737,2025-08-01,Europe,Paid Social,Consumer,17.73
+CUST-11738,2026-10-31,Europe,Organic Search,Consumer,55.04
+CUST-11739,2025-11-12,Europe,Organic Search,Consumer,56.99
+CUST-11740,2025-06-03,North America,Organic Search,Consumer,31.15
+CUST-11741,2025-08-11,North America,Direct,Consumer,40.45
+CUST-11742,2025-03-14,Europe,Affiliate,Consumer,55.28
+CUST-11743,2026-01-31,Europe,Direct,Consumer,23.79
+CUST-11744,2025-05-05,North America,Paid Social,Consumer,46.08
+CUST-11745,2025-10-31,North America,Paid Social,Small Business,35.96
+CUST-11746,2025-05-22,Asia-Pacific,Paid Social,Small Business,22.9
+CUST-11747,2025-04-09,Europe,Email Referral,VIP Member,56.4
+CUST-11748,2026-11-01,North America,Paid Social,Consumer,30.56
+CUST-11749,2025-05-01,Europe,Affiliate,Consumer,61.66
+CUST-11750,2024-09-01,Asia-Pacific,Affiliate,VIP Member,43.02
+CUST-11751,2025-05-30,North America,Affiliate,Small Business,40.24
+CUST-11752,2025-10-12,Asia-Pacific,Organic Search,Consumer,35.59
+CUST-11753,2024-09-22,North America,Paid Social,Consumer,34.43
+CUST-11754,2025-03-27,Europe,Organic Search,Consumer,55.72
+CUST-11755,2024-11-24,Europe,Organic Search,VIP Member,48.55
+CUST-11756,2025-09-14,North America,Email Referral,Consumer,53.46
+CUST-11757,2026-03-29,Latin America,Paid Social,Consumer,35.48
+CUST-11758,2026-10-31,Europe,Email Referral,Consumer,27.33
+CUST-11759,2025-06-08,Latin America,Organic Search,Consumer,18.43
+CUST-11760,2026-07-30,North America,Direct,Consumer,53.61
+CUST-11761,2025-01-05,Asia-Pacific,Direct,Small Business,35.18
+CUST-11762,2026-05-18,Latin America,Paid Social,Consumer,39.97
+CUST-11763,2025-11-08,Europe,Affiliate,Consumer,37.94
+CUST-11764,2026-04-29,North America,Organic Search,Consumer,35.99
+CUST-11765,2026-04-26,Asia-Pacific,Email Referral,VIP Member,48.88
+CUST-11766,2025-10-12,Europe,Affiliate,Consumer,45.05
+CUST-11767,2025-02-12,Latin America,Affiliate,Consumer,63.57
+CUST-11768,2025-10-07,Europe,Affiliate,Consumer,21.08
+CUST-11769,2026-06-28,North America,Paid Social,Small Business,43.25
+CUST-11770,2026-11-02,North America,Affiliate,Small Business,17.23
+CUST-11771,2026-09-25,Asia-Pacific,Email Referral,Small Business,55.2
+CUST-11772,2024-12-07,Latin America,Organic Search,Consumer,45.43
+CUST-11773,2025-12-08,North America,Organic Search,VIP Member,35.85
+CUST-11774,2024-10-01,Asia-Pacific,Affiliate,VIP Member,54.91
+CUST-11775,2026-02-09,Latin America,Email Referral,Consumer,37.21
+CUST-11776,2026-11-21,North America,Paid Social,Consumer,25.62
+CUST-11777,2024-08-16,North America,Direct,Consumer,38.1
+CUST-11778,2026-01-29,Asia-Pacific,Email Referral,Consumer,17.61
+CUST-11779,2026-10-11,Europe,Paid Social,Consumer,59.79
+CUST-11780,2026-07-16,North America,Paid Social,Consumer,51.28
+CUST-11781,2025-06-11,Asia-Pacific,Email Referral,VIP Member,52.78
+CUST-11782,2024-09-30,Europe,Affiliate,Consumer,58.6
+CUST-11783,2026-09-22,Latin America,Paid Social,Consumer,54.37
+CUST-11784,2026-09-19,Asia-Pacific,Paid Social,Consumer,36.02
+CUST-11785,2025-11-22,Asia-Pacific,Email Referral,Consumer,20.05
+CUST-11786,2026-11-09,Europe,Email Referral,Consumer,33.04
+CUST-11787,2024-07-05,North America,Affiliate,Consumer,61.64
+CUST-11788,2025-12-25,Europe,Organic Search,Consumer,62.4
+CUST-11789,2024-08-03,North America,Affiliate,VIP Member,53.16
+CUST-11790,2026-10-02,Europe,Paid Social,Consumer,24.43
+CUST-11791,2026-02-19,North America,Organic Search,VIP Member,23.92
+CUST-11792,2026-09-12,Europe,Email Referral,Small Business,58.87
+CUST-11793,2025-11-08,North America,Email Referral,Consumer,21.24
+CUST-11794,2024-09-12,North America,Paid Social,Consumer,43.79
+CUST-11795,2024-07-24,North America,Affiliate,Consumer,33.29
+CUST-11796,2025-04-22,Europe,Paid Social,Small Business,29.4
+CUST-11797,2026-04-16,Asia-Pacific,Organic Search,Consumer,48.55
+CUST-11798,2024-11-10,North America,Paid Social,Consumer,62.94
+CUST-11799,2026-07-20,Asia-Pacific,Paid Social,Small Business,53.66
+CUST-11800,2025-01-27,Asia-Pacific,Email Referral,Consumer,38.79
+CUST-11801,2025-09-10,North America,Affiliate,Small Business,36.48
+CUST-11802,2024-12-26,Europe,Email Referral,Consumer,60.29
+CUST-11803,2025-08-14,Europe,Organic Search,VIP Member,43.48
+CUST-11804,2025-08-02,North America,Paid Social,Consumer,39.33
+CUST-11805,2024-07-05,Europe,Organic Search,Consumer,48.82
+CUST-11806,2025-11-12,North America,Email Referral,Small Business,26.09
+CUST-11807,2026-05-24,Asia-Pacific,Organic Search,Consumer,17.25
+CUST-11808,2026-10-02,Latin America,Paid Social,VIP Member,57.61
+CUST-11809,2025-04-18,Asia-Pacific,Affiliate,Small Business,44.97
+CUST-11810,2026-08-14,Europe,Email Referral,Consumer,22.41
+CUST-11811,2026-08-13,Europe,Organic Search,Consumer,29.2
+CUST-11812,2026-11-17,Latin America,Paid Social,VIP Member,64.49
+CUST-11813,2025-05-25,North America,Email Referral,Consumer,46.36
+CUST-11814,2026-07-19,North America,Paid Social,VIP Member,46.44
+CUST-11815,2025-11-10,Europe,Organic Search,Consumer,17.68
+CUST-11816,2024-08-21,North America,Affiliate,VIP Member,63.42
+CUST-11817,2025-02-23,North America,Paid Social,Consumer,59.53
+CUST-11818,2026-02-12,North America,Paid Social,Small Business,41.94
+CUST-11819,2024-11-19,Europe,Organic Search,Consumer,29.78
+CUST-11820,2025-07-18,North America,Paid Social,Consumer,49.6
+CUST-11821,2026-05-13,North America,Paid Social,VIP Member,56.5
+CUST-11822,2024-11-09,North America,Organic Search,VIP Member,54.09
+CUST-11823,2025-09-10,North America,Paid Social,Consumer,63.83
+CUST-11824,2025-01-06,Asia-Pacific,Paid Social,VIP Member,46.48
+CUST-11825,2025-10-16,North America,Direct,Consumer,30.38
+CUST-11826,2025-01-28,Europe,Direct,Consumer,39.39
+CUST-11827,2026-10-28,Asia-Pacific,Organic Search,Consumer,55.63
+CUST-11828,2024-09-06,North America,Organic Search,Consumer,27.53
+CUST-11829,2026-10-26,Asia-Pacific,Affiliate,Consumer,25.8
+CUST-11830,2026-05-28,Asia-Pacific,Direct,Consumer,50.97
+CUST-11831,2026-07-23,Europe,Affiliate,Consumer,36.67
+CUST-11832,2026-07-20,North America,Organic Search,Small Business,55.65
+CUST-11833,2024-12-13,North America,Organic Search,Small Business,21.33
+CUST-11834,2026-09-28,Latin America,Organic Search,Small Business,31.12
+CUST-11835,2025-12-05,Asia-Pacific,Affiliate,Consumer,27.67
+CUST-11836,2026-10-25,Latin America,Email Referral,Small Business,49.59
+CUST-11837,2026-08-12,Latin America,Paid Social,Consumer,52.73
+CUST-11838,2025-11-23,North America,Paid Social,Small Business,37.26
+CUST-11839,2025-05-26,Asia-Pacific,Organic Search,Consumer,38.38
+CUST-11840,2024-10-12,Europe,Email Referral,Consumer,20.73
+CUST-11841,2024-09-27,Asia-Pacific,Organic Search,Consumer,49.79
+CUST-11842,2025-06-08,North America,Email Referral,Small Business,64.61
+CUST-11843,2026-06-14,North America,Email Referral,VIP Member,53.67
+CUST-11844,2025-09-18,Asia-Pacific,Email Referral,Small Business,25.38
+CUST-11845,2025-08-28,Asia-Pacific,Paid Social,VIP Member,45.78
+CUST-11846,2025-02-01,Europe,Affiliate,VIP Member,29.04
+CUST-11847,2025-11-09,North America,Email Referral,Consumer,15.54
+CUST-11848,2026-01-13,North America,Organic Search,Small Business,23.17
+CUST-11849,2026-11-12,Latin America,Organic Search,Consumer,19.23
+CUST-11850,2026-04-03,Europe,Email Referral,Consumer,23.99
+CUST-11851,2025-12-17,Europe,Organic Search,Consumer,54.58
+CUST-11852,2026-09-09,Europe,Organic Search,VIP Member,28.93
+CUST-11853,2025-07-09,Europe,Organic Search,Small Business,52.61
+CUST-11854,2026-10-01,Europe,Organic Search,Consumer,62.39
+CUST-11855,2025-05-22,Europe,Paid Social,Consumer,43.29
+CUST-11856,2024-10-21,Asia-Pacific,Email Referral,Consumer,38.76
+CUST-11857,2025-07-03,Latin America,Organic Search,Small Business,52.26
+CUST-11858,2024-10-22,Latin America,Email Referral,VIP Member,18.95
+CUST-11859,2024-10-13,Europe,Organic Search,Consumer,35.84
+CUST-11860,2026-08-15,Europe,Paid Social,Consumer,39.44
+CUST-11861,2026-05-31,Asia-Pacific,Organic Search,Consumer,56.38
+CUST-11862,2025-01-11,Asia-Pacific,Affiliate,Consumer,55.53
+CUST-11863,2026-07-08,Europe,Direct,Consumer,57.26
+CUST-11864,2024-08-30,Asia-Pacific,Paid Social,Consumer,49.59
+CUST-11865,2025-03-08,Asia-Pacific,Organic Search,Consumer,41.06
+CUST-11866,2026-03-14,Europe,Organic Search,Consumer,56.22
+CUST-11867,2025-03-25,Asia-Pacific,Organic Search,VIP Member,58.54
+CUST-11868,2026-04-04,North America,Affiliate,Consumer,38.5
+CUST-11869,2026-08-09,Europe,Organic Search,Consumer,64.27
+CUST-11870,2024-08-28,Europe,Direct,Small Business,58.62
+CUST-11871,2024-07-22,North America,Email Referral,VIP Member,40.03
+CUST-11872,2026-10-06,Asia-Pacific,Paid Social,Consumer,17.53
+CUST-11873,2025-10-02,Europe,Affiliate,Consumer,25.45
+CUST-11874,2025-09-19,North America,Organic Search,Small Business,53.6
+CUST-11875,2025-08-13,Asia-Pacific,Affiliate,Consumer,19.67
+CUST-11876,2025-07-17,Asia-Pacific,Organic Search,Small Business,37.96
+CUST-11877,2026-02-28,Asia-Pacific,Affiliate,Consumer,44.85
+CUST-11878,2025-11-23,North America,Paid Social,Consumer,58.8
+CUST-11879,2024-11-21,Asia-Pacific,Organic Search,Consumer,57.2
+CUST-11880,2026-01-03,Europe,Affiliate,Small Business,52.98
+CUST-11881,2026-02-09,Europe,Organic Search,Consumer,34.79
+CUST-11882,2024-10-08,North America,Organic Search,Consumer,21.25
+CUST-11883,2025-05-28,Europe,Affiliate,Consumer,48.15
+CUST-11884,2026-05-27,Asia-Pacific,Paid Social,Small Business,23.25
+CUST-11885,2025-12-27,Europe,Direct,Consumer,42.63
+CUST-11886,2024-10-29,Europe,Email Referral,Small Business,64.01
+CUST-11887,2024-08-05,Asia-Pacific,Email Referral,Small Business,42.07
+CUST-11888,2025-11-24,Asia-Pacific,Organic Search,Consumer,46.92
+CUST-11889,2025-08-11,North America,Organic Search,VIP Member,48.56
+CUST-11890,2026-10-24,Latin America,Direct,VIP Member,56.35
+CUST-11891,2025-10-03,Asia-Pacific,Organic Search,Consumer,36.18
+CUST-11892,2026-09-28,Latin America,Paid Social,Consumer,39.37
+CUST-11893,2025-01-05,Latin America,Organic Search,Consumer,22.97
+CUST-11894,2025-07-29,Latin America,Organic Search,Consumer,45.35
+CUST-11895,2024-10-31,Asia-Pacific,Email Referral,Consumer,29.08
+CUST-11896,2025-11-18,Europe,Affiliate,VIP Member,39.89
+CUST-11897,2024-12-13,North America,Affiliate,VIP Member,53.09
+CUST-11898,2025-09-07,Europe,Affiliate,Consumer,14.9
+CUST-11899,2025-04-29,Asia-Pacific,Organic Search,Consumer,42.76
+CUST-11900,2024-12-11,Europe,Paid Social,Consumer,22.85
+CUST-11901,2024-09-24,Asia-Pacific,Organic Search,Consumer,28.25
+CUST-11902,2025-09-24,North America,Affiliate,Consumer,15.77
+CUST-11903,2026-10-12,North America,Paid Social,VIP Member,22.64
+CUST-11904,2024-12-22,Europe,Paid Social,Small Business,64.32
+CUST-11905,2025-06-22,Europe,Organic Search,Consumer,64.92
+CUST-11906,2025-01-14,North America,Affiliate,Small Business,50.71
+CUST-11907,2026-06-12,North America,Affiliate,Consumer,45.2
+CUST-11908,2025-07-01,Asia-Pacific,Affiliate,Small Business,53.63
+CUST-11909,2026-11-05,Europe,Organic Search,Consumer,59.72
+CUST-11910,2025-02-01,North America,Direct,Consumer,40.48
+CUST-11911,2024-09-10,North America,Organic Search,Consumer,15.8
+CUST-11912,2025-11-25,Europe,Paid Social,Consumer,50.18
+CUST-11913,2026-01-25,North America,Organic Search,Consumer,64.21
+CUST-11914,2026-11-19,Asia-Pacific,Organic Search,Consumer,27.16
+CUST-11915,2026-08-06,Asia-Pacific,Paid Social,Small Business,37.64
+CUST-11916,2026-08-18,North America,Organic Search,Small Business,32.42
+CUST-11917,2026-01-10,Europe,Paid Social,Consumer,33.91
+CUST-11918,2025-05-13,North America,Email Referral,Consumer,50.79
+CUST-11919,2025-07-13,North America,Affiliate,Small Business,33.3
+CUST-11920,2024-10-26,Asia-Pacific,Email Referral,Consumer,62.0
+CUST-11921,2025-07-15,Europe,Email Referral,Consumer,54.27
+CUST-11922,2025-05-17,Asia-Pacific,Organic Search,Small Business,15.41
+CUST-11923,2024-08-01,North America,Affiliate,Consumer,55.75
+CUST-11924,2024-12-27,North America,Organic Search,Small Business,53.42
+CUST-11925,2025-10-14,Europe,Organic Search,Consumer,40.34
+CUST-11926,2025-05-22,Europe,Organic Search,Consumer,39.34
+CUST-11927,2026-11-22,Latin America,Email Referral,Consumer,56.61
+CUST-11928,2025-08-26,North America,Paid Social,Consumer,35.66
+CUST-11929,2026-10-22,Asia-Pacific,Email Referral,Consumer,22.13
+CUST-11930,2026-02-02,Asia-Pacific,Paid Social,VIP Member,29.96
+CUST-11931,2024-08-05,Europe,Paid Social,VIP Member,27.53
+CUST-11932,2024-12-27,North America,Paid Social,Small Business,48.73
+CUST-11933,2026-03-14,Europe,Organic Search,Unspecified,23.12
+CUST-11934,2025-10-23,North America,Paid Social,Consumer,46.88
+CUST-11935,2025-03-23,Asia-Pacific,Email Referral,Small Business,37.76
+CUST-11936,2025-10-03,Europe,Paid Social,Small Business,56.82
+CUST-11937,2026-09-03,Latin America,Organic Search,Consumer,38.73
+CUST-11938,2025-06-08,Europe,Email Referral,Unspecified,61.42
+CUST-11939,2024-08-09,Europe,Paid Social,Consumer,59.92
+CUST-11940,2025-03-31,Asia-Pacific,Organic Search,Consumer,23.45
+CUST-11941,2026-10-02,Europe,Organic Search,VIP Member,48.99
+CUST-11942,2026-05-02,Latin America,Paid Social,Consumer,24.95
+CUST-11943,2026-07-07,North America,Paid Social,Consumer,55.99
+CUST-11944,2026-09-11,Latin America,Email Referral,Consumer,46.42
+CUST-11945,2024-10-12,Asia-Pacific,Organic Search,VIP Member,29.0
+CUST-11946,2025-03-06,Asia-Pacific,Affiliate,Consumer,26.71
+CUST-11947,2024-08-22,Europe,Organic Search,Small Business,35.91
+CUST-11948,2024-07-05,Asia-Pacific,Email Referral,Consumer,54.84
+CUST-11949,2026-07-05,North America,Affiliate,Consumer,54.6
+CUST-11950,2026-10-03,Asia-Pacific,Paid Social,Consumer,15.7
+CUST-11951,2024-11-15,North America,Organic Search,Consumer,29.42
+CUST-11952,2026-03-28,North America,Paid Social,Consumer,35.57
+CUST-11953,2025-10-14,Europe,Direct,Consumer,43.86
+CUST-11954,2024-08-30,North America,Direct,Consumer,21.63
+CUST-11955,2026-09-14,North America,Organic Search,Consumer,31.1
+CUST-11956,2026-08-06,Asia-Pacific,Affiliate,Small Business,59.17
+CUST-11957,2025-11-12,North America,Paid Social,Small Business,38.3
+CUST-11958,2026-03-15,Asia-Pacific,Organic Search,Consumer,51.95
+CUST-11959,2025-06-15,North America,Email Referral,Consumer,38.72
+CUST-11960,2026-05-29,Asia-Pacific,Paid Social,Consumer,37.71
+CUST-11961,2025-07-27,Asia-Pacific,Paid Social,Consumer,45.72
+CUST-11962,2026-11-18,Europe,Affiliate,Consumer,27.23
+CUST-11963,2024-08-25,Asia-Pacific,Paid Social,Consumer,26.74
+CUST-11964,2024-11-29,Latin America,Email Referral,Consumer,64.46
+CUST-11965,2026-10-31,Asia-Pacific,Paid Social,Consumer,58.32
+CUST-11966,2025-03-12,North America,Organic Search,VIP Member,51.63
+CUST-11967,2025-03-31,Europe,Paid Social,Consumer,20.99
+CUST-11968,2026-05-28,Asia-Pacific,Direct,Consumer,15.54
+CUST-11969,2024-12-14,North America,Paid Social,Consumer,22.95
+CUST-11970,2025-09-25,Asia-Pacific,Organic Search,Small Business,61.82
+CUST-11971,2025-03-09,North America,Email Referral,Consumer,55.63
+CUST-11972,2024-12-22,Asia-Pacific,Direct,Consumer,40.68
+CUST-11973,2026-10-27,North America,Direct,Small Business,63.41
+CUST-11974,2024-12-23,North America,Paid Social,Consumer,21.48
+CUST-11975,2024-09-21,Latin America,Paid Social,Consumer,42.52
+CUST-11976,2026-02-14,Asia-Pacific,Email Referral,Consumer,23.34
+CUST-11977,2026-08-03,Asia-Pacific,Affiliate,Small Business,29.63
+CUST-11978,2024-10-21,Latin America,Affiliate,VIP Member,61.95
+CUST-11979,2026-03-15,Europe,Affiliate,Small Business,58.28
+CUST-11980,2025-10-19,North America,Paid Social,Consumer,19.19
+CUST-11981,2026-07-01,North America,Organic Search,Consumer,26.73
+CUST-11982,2024-10-20,Europe,Paid Social,Consumer,44.32
+CUST-11983,2026-11-06,North America,Organic Search,Small Business,17.13
+CUST-11984,2025-12-27,Latin America,Organic Search,VIP Member,42.05
+CUST-11985,2026-07-12,North America,Paid Social,Small Business,43.81
+CUST-11986,2025-05-15,North America,Email Referral,Consumer,28.84
+CUST-11987,2026-10-09,North America,Affiliate,Small Business,28.95
+CUST-11988,2026-01-03,North America,Affiliate,VIP Member,25.68
+CUST-11989,2024-10-20,North America,Affiliate,Small Business,61.72
+CUST-11990,2026-09-21,Europe,Affiliate,Small Business,33.83
+CUST-11991,2026-06-01,North America,Email Referral,Consumer,43.85
+CUST-11992,2025-03-22,Europe,Organic Search,Consumer,29.38
+CUST-11993,2025-10-24,Asia-Pacific,Email Referral,Consumer,49.84
+CUST-11994,2025-06-07,Europe,Organic Search,Consumer,19.17
+CUST-11995,2025-10-22,Asia-Pacific,Organic Search,Small Business,17.65
+CUST-11996,2026-10-28,North America,Organic Search,VIP Member,51.96
+CUST-11997,2026-08-31,North America,Affiliate,Small Business,51.06
+CUST-11998,2025-01-06,North America,Affiliate,Consumer,27.52
+CUST-11999,2026-11-03,Latin America,Direct,Consumer,32.11
+CUST-12000,2025-07-21,Europe,Direct,Consumer,62.82
+CUST-12001,2026-03-13,North America,Direct,Small Business,19.32
+CUST-12002,2026-05-04,Europe,Organic Search,Small Business,23.34
+CUST-12003,2025-08-29,Asia-Pacific,Affiliate,VIP Member,35.93
+CUST-12004,2025-08-06,Europe,Affiliate,Consumer,28.39
+CUST-12005,2025-08-06,Europe,Affiliate,Consumer,47.1
+CUST-12006,2026-07-30,Asia-Pacific,Organic Search,Small Business,49.22
+CUST-12007,2025-06-05,Europe,Organic Search,Consumer,40.85
+CUST-12008,2025-03-04,Europe,Direct,VIP Member,45.17
+CUST-12009,2025-05-15,North America,Organic Search,Consumer,36.1
+CUST-12010,2024-12-19,North America,Paid Social,Consumer,52.78
+CUST-12011,2025-06-10,Latin America,Paid Social,Consumer,16.15
+CUST-12012,2024-10-09,Europe,Organic Search,VIP Member,29.96
+CUST-12013,2024-09-17,Europe,Organic Search,Consumer,48.91
+CUST-12014,2026-03-29,Europe,Direct,Small Business,30.81
+CUST-12015,2024-09-07,North America,Affiliate,Small Business,18.01
+CUST-12016,2025-11-13,Asia-Pacific,Direct,Consumer,31.6
+CUST-12017,2026-05-18,North America,Organic Search,Small Business,50.29
+CUST-12018,2026-03-30,Asia-Pacific,Organic Search,VIP Member,20.22
+CUST-12019,2025-07-28,Europe,Paid Social,Consumer,50.96
+CUST-12020,2024-12-18,North America,Paid Social,Small Business,53.55
+CUST-12021,2026-09-28,North America,Organic Search,Consumer,46.4
+CUST-12022,2026-07-05,Asia-Pacific,Affiliate,Consumer,26.46
+CUST-12023,2025-12-21,North America,Direct,Consumer,55.07
+CUST-12024,2024-09-15,North America,Paid Social,Small Business,24.94
+CUST-12025,2024-07-31,Asia-Pacific,Paid Social,Consumer,60.2
+CUST-12026,2025-04-04,North America,Paid Social,Consumer,50.04
+CUST-12027,2024-11-16,North America,Organic Search,Small Business,16.79
+CUST-12028,2026-07-28,North America,Organic Search,Consumer,54.76
+CUST-12029,2024-12-29,Asia-Pacific,Paid Social,Small Business,39.83
+CUST-12030,2025-03-06,North America,Paid Social,VIP Member,37.09
+CUST-12031,2026-11-06,North America,Paid Social,Consumer,35.45
+CUST-12032,2026-06-21,North America,Affiliate,Consumer,44.94
+CUST-12033,2025-01-09,North America,Organic Search,VIP Member,50.95
+CUST-12034,2025-06-03,North America,Organic Search,Consumer,59.69
+CUST-12035,2025-09-27,North America,Organic Search,Consumer,27.92
+CUST-12036,2026-02-05,North America,Organic Search,VIP Member,46.17
+CUST-12037,2026-10-02,Europe,Paid Social,VIP Member,49.0
+CUST-12038,2026-08-06,Asia-Pacific,Affiliate,Small Business,48.41
+CUST-12039,2026-11-07,North America,Direct,Consumer,39.14
+CUST-12040,2024-08-05,North America,Email Referral,VIP Member,33.94
+CUST-12041,2025-01-24,Latin America,Paid Social,Small Business,52.88
+CUST-12042,2025-11-08,Asia-Pacific,Organic Search,Small Business,29.3
+CUST-12043,2024-08-13,Europe,Paid Social,Small Business,24.61
+CUST-12044,2025-05-09,North America,Paid Social,Small Business,41.84
+CUST-12045,2024-11-13,Europe,Affiliate,Consumer,27.65
+CUST-12046,2026-09-29,North America,Paid Social,Consumer,15.69
+CUST-12047,2024-08-25,North America,Organic Search,Consumer,16.63
+CUST-12048,2024-11-08,North America,Organic Search,Consumer,49.45
+CUST-12049,2024-12-19,Europe,Organic Search,Consumer,63.63
+CUST-12050,2024-11-08,North America,Direct,Consumer,37.19
+CUST-12051,2025-11-13,Europe,Organic Search,Small Business,21.5
+CUST-12052,2025-05-17,North America,Organic Search,Consumer,55.72
+CUST-12053,2026-09-11,North America,Organic Search,Consumer,27.33
+CUST-12054,2025-02-15,Asia-Pacific,Affiliate,Consumer,64.78
+CUST-12055,2025-10-16,Asia-Pacific,Paid Social,Consumer,42.73
+CUST-12056,2026-02-01,North America,Email Referral,Small Business,25.86
+CUST-12057,2026-01-02,Europe,Paid Social,Consumer,39.3
+CUST-12058,2026-06-01,North America,Organic Search,Consumer,31.1
+CUST-12059,2024-12-25,North America,Affiliate,Small Business,53.75
+CUST-12060,2025-09-20,Asia-Pacific,Organic Search,Consumer,19.4
+CUST-12061,2026-06-05,North America,Organic Search,Consumer,57.71
+CUST-12062,2026-07-30,Europe,Paid Social,Small Business,53.13
+CUST-12063,2025-12-26,Europe,Organic Search,Consumer,57.93
+CUST-12064,2026-01-25,North America,Organic Search,Small Business,59.64
+CUST-12065,2026-07-31,North America,Affiliate,Small Business,25.72
+CUST-12066,2026-01-01,North America,Paid Social,VIP Member,40.57
+CUST-12067,2026-10-13,Latin America,Organic Search,Consumer,57.35
+CUST-12068,2024-10-21,Europe,Paid Social,Small Business,33.25
+CUST-12069,2025-05-03,North America,Email Referral,Small Business,17.08
+CUST-12070,2024-10-07,North America,Organic Search,Consumer,28.87
+CUST-12071,2024-09-18,Europe,Organic Search,VIP Member,26.34
+CUST-12072,2025-08-20,North America,Email Referral,Consumer,58.37
+CUST-12073,2025-01-15,Europe,Email Referral,VIP Member,37.66
+CUST-12074,2025-06-24,Asia-Pacific,Direct,Consumer,48.86
+CUST-12075,2025-07-21,Europe,Paid Social,Consumer,63.07
+CUST-12076,2025-12-29,Other,Organic Search,Consumer,29.26
+CUST-12077,2026-10-11,North America,Paid Social,VIP Member,52.82
+CUST-12078,2026-07-18,North America,Email Referral,Consumer,15.16
+CUST-12079,2025-05-29,Europe,Organic Search,Consumer,19.31
+CUST-12080,2025-04-13,Asia-Pacific,Paid Social,Consumer,22.26
+CUST-12081,2026-05-10,North America,Organic Search,Small Business,29.93
+CUST-12082,2024-10-17,Europe,Affiliate,Consumer,34.55
+CUST-12083,2025-10-19,Asia-Pacific,Affiliate,Consumer,38.33
+CUST-12084,2025-07-08,North America,Paid Social,Small Business,26.51
+CUST-12085,2024-12-08,North America,Direct,Consumer,17.38
+CUST-12086,2025-12-25,North America,Direct,Consumer,48.55
+CUST-12087,2025-04-09,Europe,Organic Search,Consumer,15.21
+CUST-12088,2024-12-11,Europe,Paid Social,VIP Member,55.28
+CUST-12089,2026-01-26,Asia-Pacific,Email Referral,Small Business,61.39
+CUST-12090,2024-12-01,Asia-Pacific,Organic Search,Consumer,50.23
+CUST-12091,2026-02-13,Asia-Pacific,Paid Social,Consumer,44.39
+CUST-12092,2024-11-20,Latin America,Organic Search,Consumer,47.51
+CUST-12093,2025-07-18,Asia-Pacific,Direct,VIP Member,47.26
+CUST-12094,2026-06-12,Asia-Pacific,Paid Social,Consumer,61.52
+CUST-12095,2025-01-18,Asia-Pacific,Affiliate,Consumer,63.18
+CUST-12096,2026-05-07,Asia-Pacific,Paid Social,VIP Member,35.76
+CUST-12097,2026-03-28,Asia-Pacific,Organic Search,Consumer,45.47
+CUST-12098,2026-09-03,Latin America,Affiliate,Consumer,54.94
+CUST-12099,2024-11-26,Europe,Organic Search,Consumer,14.05
+CUST-12100,2026-03-22,Europe,Organic Search,Consumer,40.88
+CUST-12101,2026-10-03,Europe,Paid Social,Consumer,47.3
+CUST-12102,2026-05-03,Asia-Pacific,Email Referral,VIP Member,50.58
+CUST-12103,2024-12-13,Europe,Paid Social,Consumer,32.81
+CUST-12104,2026-06-24,Asia-Pacific,Organic Search,Consumer,29.08
+CUST-12105,2024-10-03,Asia-Pacific,Paid Social,Small Business,23.29
+CUST-12106,2025-12-01,Latin America,Organic Search,Small Business,42.45
+CUST-12107,2025-09-11,North America,Organic Search,Small Business,60.88
+CUST-12108,2025-10-11,Asia-Pacific,Paid Social,Small Business,59.69
+CUST-12109,2025-10-01,Asia-Pacific,Organic Search,Consumer,32.36
+CUST-12110,2024-07-28,Latin America,Organic Search,Consumer,27.15
+CUST-12111,2025-09-21,Latin America,Email Referral,Consumer,54.23
+CUST-12112,2026-10-03,Europe,Email Referral,Consumer,50.97
+CUST-12113,2025-07-20,Europe,Organic Search,VIP Member,39.77
+CUST-12114,2025-03-01,North America,Paid Social,Small Business,33.84
+CUST-12115,2026-11-23,Latin America,Organic Search,Consumer,20.31
+CUST-12116,2024-09-26,North America,Direct,Consumer,54.04
+CUST-12117,2025-09-01,Asia-Pacific,Organic Search,VIP Member,45.49
+CUST-12118,2025-09-25,Asia-Pacific,Organic Search,Consumer,33.22
+CUST-12119,2025-08-25,Europe,Paid Social,Consumer,60.86
+CUST-12120,2026-09-20,North America,Organic Search,Consumer,47.64
+CUST-12121,2025-07-07,North America,Organic Search,Consumer,61.39
+CUST-12122,2026-11-04,Asia-Pacific,Organic Search,Consumer,38.2
+CUST-12123,2024-08-28,Europe,Email Referral,VIP Member,37.19
+CUST-12124,2026-04-07,North America,Email Referral,Consumer,61.8
+CUST-12125,2025-12-04,Asia-Pacific,Email Referral,Consumer,62.95
+CUST-12126,2025-01-28,North America,Affiliate,Small Business,63.0
+CUST-12127,2025-01-17,Asia-Pacific,Paid Social,Consumer,55.76
+CUST-12128,2026-03-26,North America,Direct,Small Business,37.58
+CUST-12129,2026-01-13,North America,Email Referral,Small Business,24.73
+CUST-12130,2025-12-20,North America,Affiliate,Consumer,33.56
+CUST-12131,2024-08-14,Europe,Email Referral,Consumer,61.85
+CUST-12132,2025-12-09,Europe,Paid Social,Small Business,32.54
+CUST-12133,2026-11-11,Asia-Pacific,Organic Search,Small Business,52.59
+CUST-12134,2024-07-16,Europe,Paid Social,Small Business,61.07
+CUST-12135,2025-08-17,North America,Organic Search,Consumer,63.49
+CUST-12136,2025-09-09,North America,Paid Social,Small Business,62.33
+CUST-12137,2026-08-29,North America,Organic Search,Small Business,42.31
+CUST-12138,2025-03-06,Latin America,Organic Search,Consumer,39.09
+CUST-12139,2025-08-23,North America,Direct,Unspecified,64.37
+CUST-12140,2026-03-24,Latin America,Email Referral,Consumer,25.13
+CUST-12141,2024-08-23,North America,Paid Social,Consumer,23.56
+CUST-12142,2026-06-05,North America,Paid Social,Small Business,63.12
+CUST-12143,2026-06-24,North America,Paid Social,Consumer,49.15
+CUST-12144,2026-03-26,North America,Direct,Consumer,41.35
+CUST-12145,2026-01-22,Asia-Pacific,Email Referral,Consumer,20.73
+CUST-12146,2026-04-19,Europe,Email Referral,VIP Member,40.18
+CUST-12147,2026-05-19,North America,Paid Social,Consumer,62.16
+CUST-12148,2026-09-03,Europe,Paid Social,Small Business,44.75
+CUST-12149,2025-07-12,Europe,Email Referral,Small Business,34.64
+CUST-12150,2025-08-06,Latin America,Direct,Consumer,42.11
+CUST-12151,2026-01-13,Latin America,Paid Social,VIP Member,59.19
+CUST-12152,2024-12-17,Asia-Pacific,Paid Social,Small Business,60.56
+CUST-12153,2026-07-24,Asia-Pacific,Paid Social,Consumer,34.4
+CUST-12154,2026-05-10,Asia-Pacific,Paid Social,VIP Member,45.01
+CUST-12155,2026-01-07,Europe,Direct,Consumer,28.24
+CUST-12156,2025-03-23,Asia-Pacific,Email Referral,Unspecified,37.01
+CUST-12157,2025-05-02,North America,Paid Social,Consumer,25.21
+CUST-12158,2025-07-18,Asia-Pacific,Paid Social,Consumer,41.11
+CUST-12159,2026-02-04,Latin America,Paid Social,Consumer,43.49
+CUST-12160,2026-05-16,North America,Organic Search,Consumer,31.23
+CUST-12161,2026-02-12,Asia-Pacific,Paid Social,Consumer,27.88
+CUST-12162,2026-09-27,Latin America,Affiliate,Consumer,21.7
+CUST-12163,2026-10-24,North America,Email Referral,Consumer,21.12
+CUST-12164,2026-03-13,Europe,Organic Search,Small Business,50.28
+CUST-12165,2025-05-23,Latin America,Email Referral,Consumer,25.3
+CUST-12166,2025-12-10,Latin America,Email Referral,Consumer,20.02
+CUST-12167,2025-07-10,North America,Organic Search,Consumer,64.94
+CUST-12168,2026-01-05,North America,Email Referral,Consumer,27.26
+CUST-12169,2026-06-15,Asia-Pacific,Email Referral,Consumer,59.7
+CUST-12170,2025-05-22,North America,Affiliate,Consumer,45.07
+CUST-12171,2025-09-19,North America,Organic Search,Consumer,50.47
+CUST-12172,2024-08-10,North America,Organic Search,VIP Member,42.61
+CUST-12173,2026-04-10,North America,Paid Social,Consumer,23.22
+CUST-12174,2025-09-05,Europe,Organic Search,Consumer,57.2
+CUST-12175,2025-08-09,Europe,Paid Social,Small Business,56.23
+CUST-12176,2025-10-12,Europe,Affiliate,Small Business,31.83
+CUST-12177,2025-01-06,Asia-Pacific,Organic Search,Unspecified,52.96
+CUST-12178,2025-12-09,Europe,Paid Social,Consumer,41.7
+CUST-12179,2026-04-17,North America,Direct,Consumer,60.36
+CUST-12180,2025-05-04,North America,Paid Social,Consumer,54.94
+CUST-12181,2024-10-24,North America,Paid Social,Consumer,16.09
+CUST-12182,2025-06-06,North America,Paid Social,Consumer,58.84
+CUST-12183,2024-12-22,North America,Organic Search,VIP Member,63.4
+CUST-12184,2025-05-26,North America,Organic Search,Small Business,51.85
+CUST-12185,2026-01-03,North America,Email Referral,Consumer,20.12
+CUST-12186,2024-10-08,Europe,Paid Social,Consumer,55.18
+CUST-12187,2026-04-19,Europe,Organic Search,Small Business,47.02
+CUST-12188,2025-01-14,Latin America,Organic Search,Consumer,31.28
+CUST-12189,2026-08-27,Asia-Pacific,Affiliate,Consumer,59.09
+CUST-12190,2026-04-06,Europe,Organic Search,Consumer,42.84
+CUST-12191,2025-02-25,North America,Affiliate,Small Business,57.5
+CUST-12192,2025-11-08,Europe,Paid Social,Consumer,48.18
+CUST-12193,2024-10-06,North America,Email Referral,Consumer,28.71
+CUST-12194,2024-09-26,Europe,Organic Search,Consumer,63.73
+CUST-12195,2026-10-20,North America,Organic Search,Consumer,43.12
+CUST-12196,2026-06-07,Europe,Paid Social,Consumer,40.35
+CUST-12197,2024-11-13,North America,Email Referral,Small Business,34.58
+CUST-12198,2025-03-06,Asia-Pacific,Organic Search,Consumer,20.95
+CUST-12199,2024-12-21,Asia-Pacific,Paid Social,Small Business,49.0
+CUST-12200,2025-06-13,Asia-Pacific,Paid Social,VIP Member,35.97
+CUST-12201,2025-03-14,Europe,Organic Search,Consumer,61.67
+CUST-12202,2025-04-15,Europe,Paid Social,Consumer,63.22
+CUST-12203,2025-10-09,North America,Organic Search,Small Business,53.15
+CUST-12204,2024-12-14,Asia-Pacific,Paid Social,Consumer,26.37
+CUST-12205,2026-08-16,Europe,Organic Search,Consumer,50.51
+CUST-12206,2026-04-02,North America,Paid Social,Consumer,15.04
+CUST-12207,2026-05-01,North America,Paid Social,VIP Member,56.15
+CUST-12208,2024-11-27,Latin America,Paid Social,Consumer,39.17
+CUST-12209,2026-03-16,Europe,Paid Social,Small Business,61.77
+CUST-12210,2026-07-06,Europe,Direct,Consumer,33.27
+CUST-12211,2024-12-02,Europe,Paid Social,Consumer,27.42
+CUST-12212,2026-04-23,Europe,Affiliate,Consumer,64.75
+CUST-12213,2025-05-11,Europe,Organic Search,Consumer,41.06
+CUST-12214,2026-05-25,North America,Paid Social,Consumer,58.02
+CUST-12215,2025-08-25,Europe,Organic Search,Consumer,60.46
+CUST-12216,2026-06-06,Asia-Pacific,Paid Social,Consumer,40.44
+CUST-12217,2024-11-07,North America,Email Referral,Consumer,37.24
+CUST-12218,2025-06-08,Asia-Pacific,Affiliate,Consumer,42.2
+CUST-12219,2025-02-26,North America,Paid Social,Consumer,57.23
+CUST-12220,2025-02-04,Asia-Pacific,Email Referral,Consumer,63.2
+CUST-12221,2025-03-29,Europe,Organic Search,VIP Member,30.74
+CUST-12222,2025-06-02,Europe,Organic Search,Consumer,51.67
+CUST-12223,2024-10-21,Europe,Affiliate,Consumer,28.55
+CUST-12224,2026-03-15,Latin America,Organic Search,Consumer,45.16
+CUST-12225,2025-10-28,Europe,Organic Search,Consumer,55.04
+CUST-12226,2026-06-30,Asia-Pacific,Direct,Small Business,59.21
+CUST-12227,2026-03-13,Asia-Pacific,Direct,Consumer,36.88
+CUST-12228,2024-11-09,North America,Email Referral,Consumer,32.86
+CUST-12229,2024-08-31,North America,Paid Social,Consumer,26.93
+CUST-12230,2025-07-08,Europe,Affiliate,Consumer,20.8
+CUST-12231,2025-08-28,North America,Organic Search,VIP Member,32.61
+CUST-12232,2025-01-28,North America,Paid Social,VIP Member,58.47
+CUST-12233,2026-05-20,North America,Paid Social,Consumer,35.36
+CUST-12234,2025-11-24,Europe,Direct,Consumer,30.18
+CUST-12235,2026-04-20,North America,Direct,Consumer,51.7
+CUST-12236,2024-10-04,Asia-Pacific,Email Referral,Consumer,24.99
+CUST-12237,2026-06-18,Europe,Organic Search,Consumer,27.07
+CUST-12238,2024-12-29,Asia-Pacific,Paid Social,Consumer,61.73
+CUST-12239,2025-07-30,North America,Organic Search,Consumer,18.16
+CUST-12240,2025-07-22,Europe,Direct,Consumer,35.15
+CUST-12241,2026-06-23,North America,Organic Search,Consumer,43.41
+CUST-12242,2025-03-01,Europe,Organic Search,VIP Member,25.74
+CUST-12243,2025-01-28,North America,Email Referral,VIP Member,28.33
+CUST-12244,2025-04-25,Latin America,Paid Social,Consumer,25.31
+CUST-12245,2025-05-14,North America,Affiliate,Small Business,31.6
+CUST-12246,2024-12-07,Europe,Organic Search,Consumer,59.82
+CUST-12247,2024-12-03,North America,Affiliate,Small Business,36.01
+CUST-12248,2025-01-20,Europe,Organic Search,Consumer,35.31
+CUST-12249,2025-08-16,Europe,Organic Search,VIP Member,33.72
+CUST-12250,2025-04-29,North America,Paid Social,Consumer,63.17
+CUST-12251,2025-06-11,North America,Organic Search,Consumer,19.98
+CUST-12252,2026-03-25,North America,Email Referral,VIP Member,58.47
+CUST-12253,2025-01-29,North America,Organic Search,Consumer,30.69
+CUST-12254,2026-09-09,Latin America,Organic Search,Consumer,62.78
+CUST-12255,2026-04-23,Europe,Email Referral,Small Business,30.08
+CUST-12256,2024-12-01,North America,Organic Search,Small Business,18.23
+CUST-12257,2025-04-03,Latin America,Email Referral,Small Business,40.52
+CUST-12258,2024-12-09,North America,Affiliate,Small Business,25.62
+CUST-12259,2025-02-26,Europe,Organic Search,Small Business,52.4
+CUST-12260,2025-05-18,Asia-Pacific,Affiliate,Consumer,47.52
+CUST-12261,2024-10-24,Latin America,Organic Search,Consumer,49.01
+CUST-12262,2024-07-13,Asia-Pacific,Paid Social,Small Business,23.87
+CUST-12263,2025-07-22,Europe,Organic Search,Small Business,50.14
+CUST-12264,2026-03-09,Latin America,Affiliate,Consumer,29.88
+CUST-12265,2025-03-24,North America,Paid Social,Consumer,64.93
+CUST-12266,2026-07-28,Latin America,Paid Social,Small Business,51.32
+CUST-12267,2025-05-21,Asia-Pacific,Direct,Consumer,44.11
+CUST-12268,2026-09-01,Latin America,Paid Social,Consumer,58.22
+CUST-12269,2025-01-24,North America,Direct,Small Business,44.05
+CUST-12270,2025-10-18,North America,Email Referral,Consumer,42.19
+CUST-12271,2026-05-03,Europe,Direct,Consumer,26.1
+CUST-12272,2024-08-21,Europe,Direct,Consumer,48.58
+CUST-12273,2026-09-27,Europe,Direct,Consumer,33.11
+CUST-12274,2025-05-18,Latin America,Organic Search,Small Business,16.2
+CUST-12275,2025-09-12,Europe,Affiliate,Consumer,55.62
+CUST-12276,2026-01-05,North America,Affiliate,Consumer,16.65
+CUST-12277,2026-01-17,Europe,Email Referral,Consumer,48.29
+CUST-12278,2024-07-21,North America,Organic Search,Consumer,21.99
+CUST-12279,2026-08-03,Other,Direct,Consumer,36.06
+CUST-12280,2025-12-31,North America,Organic Search,Consumer,57.81
+CUST-12281,2026-11-26,Asia-Pacific,Paid Social,Consumer,18.82
+CUST-12282,2025-08-19,Asia-Pacific,Paid Social,Consumer,48.02
+CUST-12283,2025-12-22,Europe,Organic Search,Consumer,45.24
+CUST-12284,2025-07-24,North America,Email Referral,Consumer,58.24
+CUST-12285,2026-08-23,Europe,Organic Search,Consumer,22.81
+CUST-12286,2026-07-03,Asia-Pacific,Email Referral,Consumer,54.79
+CUST-12287,2026-09-08,Asia-Pacific,Affiliate,Consumer,36.96
+CUST-12288,2025-09-17,Europe,Paid Social,Consumer,35.86
+CUST-12289,2026-05-28,Asia-Pacific,Email Referral,Consumer,32.45
+CUST-12290,2025-05-12,Europe,Organic Search,Small Business,33.66
+CUST-12291,2025-08-10,Europe,Affiliate,Consumer,40.52
+CUST-12292,2026-04-30,Asia-Pacific,Direct,Small Business,19.45
+CUST-12293,2024-09-10,North America,Organic Search,Small Business,35.68
+CUST-12294,2026-03-18,North America,Email Referral,Consumer,47.25
+CUST-12295,2024-07-14,North America,Paid Social,Consumer,39.41
+CUST-12296,2025-11-23,Europe,Paid Social,Consumer,22.46
+CUST-12297,2025-08-24,Europe,Email Referral,Consumer,32.52
+CUST-12298,2025-08-17,Europe,Paid Social,Consumer,36.59
+CUST-12299,2025-09-08,Europe,Email Referral,Consumer,48.11
+CUST-12300,2025-09-06,North America,Organic Search,Small Business,59.94
+CUST-12301,2025-06-24,Asia-Pacific,Paid Social,Consumer,42.07
+CUST-12302,2025-08-02,North America,Affiliate,Small Business,48.49
+CUST-12303,2025-11-12,Latin America,Organic Search,Small Business,17.94
+CUST-12304,2026-05-03,North America,Email Referral,Consumer,62.68
+CUST-12305,2025-10-29,Europe,Organic Search,VIP Member,30.08
+CUST-12306,2026-01-17,Europe,Affiliate,VIP Member,32.07
+CUST-12307,2026-07-07,Asia-Pacific,Paid Social,Consumer,25.36
+CUST-12308,2026-11-18,North America,Paid Social,Consumer,18.32
+CUST-12309,2024-10-04,Latin America,Organic Search,Consumer,54.29
+CUST-12310,2026-03-20,Europe,Paid Social,Consumer,26.26
+CUST-12311,2025-01-15,Europe,Direct,Consumer,28.42
+CUST-12312,2024-12-21,Europe,Paid Social,Consumer,23.27
+CUST-12313,2026-05-29,North America,Paid Social,Consumer,63.72
+CUST-12314,2024-08-30,Europe,Affiliate,Small Business,53.83
+CUST-12315,2026-07-17,North America,Paid Social,Consumer,61.42
+CUST-12316,2026-05-10,North America,Paid Social,Consumer,57.95
+CUST-12317,2026-11-23,Europe,Paid Social,Consumer,60.22
+CUST-12318,2026-02-08,Europe,Organic Search,Small Business,38.43
+CUST-12319,2026-08-08,North America,Email Referral,Consumer,22.7
+CUST-12320,2024-10-13,North America,Affiliate,Consumer,30.67
+CUST-12321,2026-08-23,North America,Direct,Small Business,28.92
+CUST-12322,2024-11-19,North America,Direct,Consumer,50.57
+CUST-12323,2025-04-03,Europe,Paid Social,Small Business,15.31
+CUST-12324,2024-10-21,North America,Organic Search,Consumer,21.24
+CUST-12325,2025-06-19,Asia-Pacific,Email Referral,Consumer,48.83
+CUST-12326,2026-04-21,North America,Direct,Small Business,20.3
+CUST-12327,2025-02-21,North America,Email Referral,Small Business,16.46
+CUST-12328,2026-06-24,Asia-Pacific,Paid Social,Small Business,19.57
+CUST-12329,2025-12-16,North America,Email Referral,Consumer,49.22
+CUST-12330,2026-01-05,Europe,Affiliate,Small Business,21.11
+CUST-12331,2026-10-05,Latin America,Direct,Consumer,21.46
+CUST-12332,2025-07-16,Latin America,Affiliate,Small Business,25.75
+CUST-12333,2025-04-30,Asia-Pacific,Paid Social,Small Business,52.3
+CUST-12334,2026-11-23,North America,Organic Search,Consumer,24.22
+CUST-12335,2025-11-03,Europe,Paid Social,Consumer,15.8
+CUST-12336,2025-12-23,Latin America,Paid Social,Consumer,60.2
+CUST-12337,2025-03-18,Latin America,Direct,Consumer,58.69
+CUST-12338,2025-01-06,North America,Paid Social,Consumer,23.43
+CUST-12339,2024-11-27,North America,Paid Social,Consumer,27.53
+CUST-12340,2025-01-13,North America,Paid Social,Consumer,23.62
+CUST-12341,2024-12-19,North America,Email Referral,Consumer,50.7
+CUST-12342,2026-04-19,Asia-Pacific,Paid Social,Consumer,26.75
+CUST-12343,2024-08-20,North America,Organic Search,Small Business,61.5
+CUST-12344,2026-01-05,North America,Affiliate,Consumer,56.21
+CUST-12345,2026-10-14,North America,Paid Social,Consumer,44.01
+CUST-12346,2026-05-05,Europe,Paid Social,Small Business,14.46
+CUST-12347,2025-06-20,North America,Organic Search,VIP Member,59.07
+CUST-12348,2024-08-22,Europe,Paid Social,Consumer,51.12
+CUST-12349,2026-07-05,North America,Email Referral,Consumer,54.18
+CUST-12350,2024-07-03,Latin America,Direct,Consumer,17.66
+CUST-12351,2026-02-20,North America,Organic Search,VIP Member,50.14
+CUST-12352,2026-02-11,Europe,Direct,Small Business,55.03
+CUST-12353,2024-12-16,North America,Email Referral,Small Business,62.79
+CUST-12354,2026-04-13,North America,Organic Search,Small Business,43.6
+CUST-12355,2024-12-02,North America,Organic Search,Consumer,39.91
+CUST-12356,2025-01-15,North America,Organic Search,Consumer,35.7
+CUST-12357,2026-06-15,North America,Affiliate,Small Business,49.77
+CUST-12358,2026-11-09,Europe,Organic Search,Small Business,60.96
+CUST-12359,2025-02-18,Europe,Paid Social,Consumer,44.59
+CUST-12360,2026-09-19,North America,Email Referral,Consumer,25.59
+CUST-12361,2026-09-12,Europe,Affiliate,Consumer,14.9
+CUST-12362,2026-05-09,Europe,Email Referral,VIP Member,45.57
+CUST-12363,2024-11-01,North America,Affiliate,Consumer,58.09
+CUST-12364,2025-03-21,North America,Organic Search,Small Business,17.36
+CUST-12365,2026-02-17,North America,Affiliate,Consumer,34.28
+CUST-12366,2026-11-27,North America,Organic Search,Consumer,61.94
+CUST-12367,2026-06-17,Europe,Organic Search,Small Business,39.59
+CUST-12368,2025-07-05,Latin America,Direct,Consumer,25.25
+CUST-12369,2025-01-24,Latin America,Organic Search,Small Business,32.04
+CUST-12370,2026-10-24,Latin America,Organic Search,VIP Member,34.82
+CUST-12371,2025-03-01,Europe,Email Referral,Small Business,19.98
+CUST-12372,2025-04-28,North America,Paid Social,Consumer,47.7
+CUST-12373,2026-10-27,North America,Organic Search,Small Business,44.2
+CUST-12374,2025-11-07,North America,Email Referral,Consumer,47.03
+CUST-12375,2025-02-18,North America,Affiliate,Consumer,45.15
+CUST-12376,2024-07-05,North America,Affiliate,Consumer,14.85
+CUST-12377,2025-07-14,Europe,Organic Search,Consumer,22.9
+CUST-12378,2026-11-15,North America,Paid Social,Consumer,22.44
+CUST-12379,2025-07-16,North America,Affiliate,Consumer,19.0
+CUST-12380,2026-03-08,Asia-Pacific,Organic Search,Consumer,51.51
+CUST-12381,2025-02-08,North America,Organic Search,Consumer,20.13
+CUST-12382,2026-05-14,Asia-Pacific,Organic Search,Consumer,48.08
+CUST-12383,2026-05-14,North America,Paid Social,Consumer,23.1
+CUST-12384,2025-12-18,Europe,Organic Search,Small Business,20.03
+CUST-12385,2026-05-11,North America,Email Referral,Consumer,22.29
+CUST-12386,2025-11-22,Europe,Direct,Consumer,39.93
+CUST-12387,2025-05-29,North America,Organic Search,Small Business,46.92
+CUST-12388,2026-04-11,North America,Email Referral,VIP Member,55.41
+CUST-12389,2026-07-05,Europe,Organic Search,VIP Member,20.56
+CUST-12390,2026-07-11,North America,Organic Search,Small Business,45.43
+CUST-12391,2025-01-04,North America,Affiliate,VIP Member,53.47
+CUST-12392,2026-02-16,Latin America,Paid Social,Consumer,29.93
+CUST-12393,2024-07-04,North America,Direct,VIP Member,18.07
+CUST-12394,2025-11-16,Europe,Paid Social,VIP Member,21.95
+CUST-12395,2025-11-15,Europe,Organic Search,Consumer,18.67
+CUST-12396,2025-05-16,North America,Paid Social,Small Business,59.25
+CUST-12397,2026-11-22,Europe,Organic Search,Small Business,33.21
+CUST-12398,2026-08-17,North America,Affiliate,Small Business,40.69
+CUST-12399,2024-08-04,Asia-Pacific,Email Referral,VIP Member,53.2

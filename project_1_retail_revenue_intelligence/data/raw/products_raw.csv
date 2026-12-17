@@ -1,0 +1,121 @@
+product_id,product_name,category,sub_category,unit_cost,list_price,supplier_lead_days,is_active
+SKU-1001,Audio Series 1,Electronics,Audio,136.5,209.58,14,1
+SKU-1002,Wearables Series 2,Electronics,Wearables,51.56,80.32,14,1
+SKU-1003,Wearables Series 3,Electronics,Wearables,63.64,93.04,14,1
+SKU-1004,Smart Home Series 4,Electronics,Smart Home,262.41,392.54,9,0
+SKU-1005,Wearables Series 5,electronics  ,Wearables,87.97,130.21,9,0
+SKU-1006,Audio Series 6,Electronics,Audio,237.9,355.36,5,1
+SKU-1007,Wearables Series 7,Electronics,Wearables,265.26,409.01,8,1
+SKU-1008,Peripherals Series 8,Electronics,Peripherals,80.55,117.99,10,1
+SKU-1009,Wearables Series 9,Electronics,Wearables,198.88,301.14,5,1
+SKU-1010,Peripherals Series 10,Electronics,Peripherals,115.41,167.18,4,1
+SKU-1011,Peripherals Series 11,Electronics,Peripherals,63.91,93.72,5,1
+SKU-1012,Audio Series 12,Electronics,Audio,202.89,296.18,5,0
+SKU-1013,Wearables Series 13,Electronics,Wearables,105.95,162.14,13,1
+SKU-1014,Peripherals Series 14,Electronics,Peripherals,132.63,190.3,6,1
+SKU-1015,Wearables Series 15,Electronics,Wearables,86.31,119.97,5,1
+SKU-1016,Peripherals Series 16,Electronics,Peripherals,195.31,294.32,7,1
+SKU-1017,Wearables Series 17,Electronics,Wearables,183.07,258.28,9,1
+SKU-1018,Audio Series 18,Electronics,Audio,201.73,295.65,15,1
+SKU-1019,Audio Series 19,Electronics,Audio,191.24,283.02,14,1
+SKU-1020,Wearables Series 20,Electronics,Wearables,114.07,158.98,8,1
+SKU-1021,Peripherals Series 21,Electronics,Peripherals,129.17,198.2,6,1
+SKU-1022,Audio Series 22,Electronics,Audio,46.63,66.86,16,1
+SKU-1023,Smart Home Series 23,Electronics,Smart Home,166.88,253.89,12,0
+SKU-1024,Wearables Series 24,Electronics,Wearables,129.27,197.4,7,1
+SKU-1025,Lighting Series 25,Home & Living,Lighting,22.82,41.66,3,1
+SKU-1026,Lighting Series 26,Home & Living,Lighting,31.25,54.84,17,1
+SKU-1027,Lighting Series 27,home & living  ,Lighting,62.58,107.54,13,1
+SKU-1028,Lighting Series 28,Home & Living,Lighting,82.67,141.6,17,1
+SKU-1029,Lighting Series 29,Home & Living,Lighting,107.39,202.95,4,1
+SKU-1030,Bedding Series 30,Home & Living,Bedding,38.81,74.19,6,1
+SKU-1031,Lighting Series 31,Home & Living,Lighting,64.1,108.13,13,1
+SKU-1032,Kitchen Series 32,Home & Living,Kitchen,110.28,191.98,13,1
+SKU-1033,Bedding Series 33,Home & Living,Bedding,79.6,132.16,7,1
+SKU-1034,Decor Series 34,Home & Living,Decor,90.61,165.33,12,1
+SKU-1035,Lighting Series 35,Home & Living,Lighting,73.85,133.06,12,1
+SKU-1036,Kitchen Series 36,Home & Living,Kitchen,62.77,101.92,5,1
+SKU-1037,Kitchen Series 37,Home & Living,Kitchen,31.54,51.74,7,1
+SKU-1038,Bedding Series 38,Home & Living,Bedding,29.83,56.56,17,1
+SKU-1039,Lighting Series 39,Home & Living,Lighting,82.97,134.32,8,1
+SKU-1040,Decor Series 40,Home & Living,Decor,61.88,114.23,3,1
+SKU-1041,Lighting Series 41,Home & Living,Lighting,60.93,115.78,10,1
+SKU-1042,Bedding Series 42,Home & Living,Bedding,66.81,112.6,17,1
+SKU-1043,Bedding Series 43,Home & Living,Bedding,65.61,106.2,10,1
+SKU-1044,Decor Series 44,Home & Living,Decor,115.61,190.79,7,1
+SKU-1045,Lighting Series 45,home & living  ,Lighting,88.4,149.36,4,1
+SKU-1046,Bedding Series 46,Home & Living,Bedding,86.62,159.49,7,1
+SKU-1047,Bedding Series 47,Home & Living,Bedding,41.65,67.59,16,1
+SKU-1048,Bedding Series 48,home & living  ,Bedding,50.28,93.62,9,0
+SKU-1049,Footwear Series 49,Apparel,Footwear,58.19,119.96,7,1
+SKU-1050,Essentials Series 50,Apparel,Essentials,18.5,45.39,5,1
+SKU-1051,Essentials Series 51,Apparel,Essentials,25.88,64.56,3,1
+SKU-1052,Footwear Series 52,Apparel,Footwear,40.53,98.1,6,0
+SKU-1053,Activewear Series 53,Apparel,Activewear,22.14,51.8,10,1
+SKU-1054,Essentials Series 54,Apparel,Essentials,29.49,57.98,14,1
+SKU-1055,Outerwear Series 55,Apparel,Outerwear,58.07,118.24,6,1
+SKU-1056,Activewear Series 56,apparel  ,Activewear,53.64,106.93,14,1
+SKU-1057,Outerwear Series 57,Apparel,Outerwear,55.39,111.58,11,1
+SKU-1058,Outerwear Series 58,Apparel,Outerwear,40.81,101.18,10,1
+SKU-1059,Outerwear Series 59,Apparel,Outerwear,9.6,19.49,5,1
+SKU-1060,Activewear Series 60,Apparel,Activewear,45.74,90.51,7,1
+SKU-1061,Footwear Series 61,Apparel,Footwear,39.77,80.18,13,0
+SKU-1062,Footwear Series 62,Apparel,Footwear,40.78,94.55,15,1
+SKU-1063,Outerwear Series 63,Apparel,Outerwear,55.38,117.25,4,0
+SKU-1064,Outerwear Series 64,Apparel,Outerwear,30.96,70.28,7,0
+SKU-1065,Essentials Series 65,apparel  ,Essentials,60.47,116.95,7,1
+SKU-1066,Essentials Series 66,Apparel,Essentials,43.55,85.84,13,1
+SKU-1067,Essentials Series 67,Apparel,Essentials,54.44,121.39,9,1
+SKU-1068,Footwear Series 68,Apparel,Footwear,48.28,104.07,12,1
+SKU-1069,Footwear Series 69,Apparel,Footwear,12.48,29.68,3,1
+SKU-1070,Footwear Series 70,Apparel,Footwear,19.57,42.89,14,1
+SKU-1071,Footwear Series 71,Apparel,Footwear,38.83,82.53,16,1
+SKU-1072,Outerwear Series 72,Apparel,Outerwear,28.08,63.57,17,0
+SKU-1073,Haircare Series 73,Beauty & Personal Care,Haircare,12.61,30.09,9,0
+SKU-1074,Fragrance Series 74,Beauty & Personal Care,Fragrance,31.24,71.61,16,1
+SKU-1075,Haircare Series 75,Beauty & Personal Care,Haircare,7.77,22.67,11,1
+SKU-1076,Haircare Series 76,Beauty & Personal Care,Haircare,7.43,22.5,11,1
+SKU-1077,Skincare Series 77,Beauty & Personal Care,Skincare,10.1,23.21,7,1
+SKU-1078,Skincare Series 78,Beauty & Personal Care,Skincare,6.85,16.04,15,1
+SKU-1079,Haircare Series 79,Beauty & Personal Care,Haircare,24.6,61.69,11,0
+SKU-1080,Haircare Series 80,Beauty & Personal Care,Haircare,16.42,48.83,14,0
+SKU-1081,Fragrance Series 81,Beauty & Personal Care,Fragrance,10.59,25.25,3,1
+SKU-1082,Skincare Series 82,Beauty & Personal Care,Skincare,21.26,53.7,7,1
+SKU-1083,Skincare Series 83,Beauty & Personal Care,Skincare,21.94,50.23,8,1
+SKU-1084,Tools Series 84,Beauty & Personal Care,Tools,5.21,15.79,13,1
+SKU-1085,Tools Series 85,Beauty & Personal Care,Tools,25.13,77.89,15,1
+SKU-1086,Tools Series 86,Beauty & Personal Care,Tools,25.25,68.9,12,1
+SKU-1087,Fragrance Series 87,Beauty & Personal Care,Fragrance,19.59,51.13,5,0
+SKU-1088,Tools Series 88,Beauty & Personal Care,Tools,18.31,45.78,13,1
+SKU-1089,Skincare Series 89,Beauty & Personal Care,Skincare,8.61,22.2,6,1
+SKU-1090,Haircare Series 90,Beauty & Personal Care,Haircare,11.66,28.98,10,1
+SKU-1091,Fragrance Series 91,Beauty & Personal Care,Fragrance,14.33,39.7,7,1
+SKU-1092,Haircare Series 92,Beauty & Personal Care,Haircare,26.89,81.27,15,1
+SKU-1093,Tools Series 93,Beauty & Personal Care,Tools,17.35,51.09,7,1
+SKU-1094,Fragrance Series 94,Beauty & Personal Care,Fragrance,26.93,70.72,14,1
+SKU-1095,Skincare Series 95,Beauty & Personal Care,Skincare,27.82,65.65,7,1
+SKU-1096,Fragrance Series 96,Beauty & Personal Care,Fragrance,32.39,74.83,17,1
+SKU-1097,Travel Gear Series 97,Accessories,Travel Gear,27.86,57.17,4,1
+SKU-1098,Tech Cases Series 98,Accessories,Tech Cases,6.74,18.93,5,0
+SKU-1099,Watches Series 99,Accessories,Watches,23.18,60.87,11,0
+SKU-1100,Tech Cases Series 0,Accessories,Tech Cases,10.89,26.47,3,1
+SKU-1101,Travel Gear Series 1,Accessories,Travel Gear,8.77,21.13,12,1
+SKU-1102,Travel Gear Series 2,Accessories,Travel Gear,16.99,40.29,13,1
+SKU-1103,Tech Cases Series 3,Accessories,Tech Cases,17.22,41.99,14,1
+SKU-1104,Tech Cases Series 4,Accessories,Tech Cases,8.58,17.78,13,1
+SKU-1105,Watches Series 5,Accessories,Watches,14.28,37.21,12,1
+SKU-1106,Travel Gear Series 6,Accessories,Travel Gear,11.57,31.69,15,1
+SKU-1107,Travel Gear Series 7,Accessories,Travel Gear,15.25,33.67,7,1
+SKU-1108,Bags Series 8,Accessories,Bags,7.05,19.61,11,1
+SKU-1109,Travel Gear Series 9,Accessories,Travel Gear,23.95,57.43,8,0
+SKU-1110,Tech Cases Series 10,Accessories,Tech Cases,25.99,60.72,5,1
+SKU-1111,Travel Gear Series 11,Accessories,Travel Gear,20.24,56.65,17,1
+SKU-1112,Bags Series 12,Accessories,Bags,26.4,65.28,4,1
+SKU-1113,Watches Series 13,Accessories,Watches,27.2,54.6,11,1
+SKU-1114,Watches Series 14,Accessories,Watches,29.01,63.65,17,1
+SKU-1115,Watches Series 15,Accessories,Watches,10.73,29.63,9,1
+SKU-1116,Tech Cases Series 16,Accessories,Tech Cases,6.02,17.19,3,0
+SKU-1117,Travel Gear Series 17,Accessories,Travel Gear,31.17,64.4,7,1
+SKU-1118,Tech Cases Series 18,Accessories,Tech Cases,21.44,53.27,12,1
+SKU-1119,Travel Gear Series 19,Accessories,Travel Gear,5.51,11.88,16,1
+SKU-1120,Bags Series 20,Accessories,Bags,28.45,60.49,3,0

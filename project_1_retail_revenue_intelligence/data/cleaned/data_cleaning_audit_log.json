@@ -1,0 +1,30 @@
+{
+  "products": {
+    "raw_rows": 120,
+    "cleaned_rows": 120,
+    "category_standardized": 5
+  },
+  "customers": {
+    "raw_rows": 2428,
+    "duplicate_ids_removed": 28,
+    "region_standardizations": 70,
+    "missing_segments_imputed": 20,
+    "cleaned_rows": 2400
+  },
+  "orders": {
+    "raw_rows": 12575,
+    "duplicate_orders_removed": 75,
+    "currency_strings_parsed": 180,
+    "invalid_dates_found": 0,
+    "quarantined_rows_total": 122,
+    "quarantine_breakdown": {
+      "Missing customer_id": 65,
+      "Non-positive quantity": 35,
+      "Non-positive unit_price": 22,
+      "Unparseable order_date": 0
+    },
+    "delivery_outliers_winsorized": 18,
+    "orphan_customer_fks": 0,
+    "cleaned_rows": 12378
+  }
+}

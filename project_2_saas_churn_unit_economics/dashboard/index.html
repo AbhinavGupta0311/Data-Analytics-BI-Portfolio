@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudPulse SaaS — Churn, MRR Waterfall & Unit Economics BI Dashboard</title>
+  <style>
+    :root {
+      --bg: #090d1a; --panel: #111827; --panel2: #1e293b; --border: #334155;
+      --text: #f8fafc; --muted: #94a3b8; --indigo: #6366f1; --teal: #14b8a6;
+      --rose: #f43f5e; --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 20px 24px 40px; }
+    .topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 18px; }
+    .brand h1 { font-size: 1.38rem; font-weight: 700; }
+    .brand p { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
+    .slicers { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+    .sg { display: flex; flex-direction: column; gap: 4px; }
+    .sg label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    select, button { background: var(--panel2); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 7px 12px; font-size: 0.84rem; cursor: pointer; }
+    button.btn { background: var(--indigo); border-color: var(--indigo); font-weight: 600; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-bottom: 18px; }
+    .kpi { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; border-top: 3px solid var(--indigo); }
+    .kpi.teal { border-top-color: var(--teal); }
+    .kpi.rose { border-top-color: var(--rose); }
+    .kpi.amber { border-top-color: var(--amber); }
+    .kpi .lbl { font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .kpi .val { font-size: 1.5rem; font-weight: 700; margin: 6px 0 4px; }
+    .kpi .sub { font-size: 0.78rem; color: var(--muted); }
+    .grid2 { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-bottom: 16px; }
+    @media (max-width: 1050px) { .grid2 { grid-template-columns: 1fr; } }
+    .panel { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    .ph { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+    .pt { font-size: 0.98rem; font-weight: 600; }
+    .ps { font-size: 0.78rem; color: var(--muted); }
+    svg { width: 100%; height: auto; display: block; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.81rem; }
+    th, td { padding: 8px 9px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-size: 0.73rem; text-transform: uppercase; }
+    td.num, th.num { text-align: right; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.71rem; font-weight: 600; }
+    .pill.crit { background: rgba(244,63,94,0.2); color: #fb7185; }
+    .pill.high { background: rgba(245,158,11,0.2); color: #fbbf24; }
+    .pill.ok { background: rgba(20,184,166,0.2); color: #2dd4bf; }
+    .hm-cell { text-align: center; font-size: 0.73rem; font-weight: 600; border-radius: 4px; padding: 4px 3px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">
+      <h1>CloudPulse B2B SaaS — Churn, MRR Waterfall & Unit Economics Dashboard</h1>
+      <p>2,200 B2B Accounts | Monthly Billing, Product Usage Telemetry & Support SLA Analytics (2025–2026)</p>
+    </div>
+    <div class="slicers">
+      <div class="sg"><label>Plan Tier</label><select id="fTier"><option value="ALL">All Tiers</option></select></div>
+      <div class="sg"><label>Industry</label><select id="fInd"><option value="ALL">All Industries</option></select></div>
+      <div class="sg"><label>Onboarding</label><select id="fOnb"><option value="ALL">All</option><option value="1">Completed</option><option value="0">Incomplete</option></select></div>
+      <button class="btn" onclick="resetAll()">Reset</button>
+    </div>
+  </div>
+
+  <div class="kpi-grid" id="kpis"></div>
+
+  <div class="grid2">
+    <div class="panel">
+      <div class="ph"><div class="pt">Company MRR Waterfall & Ending ARR ($M)</div><div class="ps">Indigo = New | Teal = Expansion | Rose = Churn | Line = ARR</div></div>
+      <svg id="wfSvg" viewBox="0 0 760 275"></svg>
+    </div>
+    <div class="panel">
+      <div class="ph"><div class="pt">Unit Economics by Plan Tier</div><div class="ps">LTV (82% GM), CAC, Payback & NRR</div></div>
+      <div id="ueWrap"></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="panel">
+      <div class="ph"><div class="pt">Active High-Risk Accounts Watchlist (Filtered)</div><div class="ps">Sorted by Churn Risk Score & At-Risk ARR</div></div>
+      <div style="max-height:330px; overflow-y:auto;">
+        <table>
+          <thead><tr><th>Account</th><th>Tier</th><th>Industry</th><th class="num">At-Risk ARR</th><th class="num">Seat Util</th><th class="num">SLA</th><th>Risk</th></tr></thead>
+          <tbody id="watchBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="ph"><div class="pt">2025 SaaS Account Logo Retention Heatmap (%)</div><div class="ps">M+1 to M+11 Cohort Survival</div></div>
+      <div style="overflow-x:auto;" id="cohWrap"></div>
+    </div>
+  </div>
+
+<script>
+const DATA = {"accounts": [{"plan_tier": "Enterprise", "industry": "E-Commerce", "onboarding_completed": 0, "accounts": 9, "churned": 5, "active_mrr": 3913.8, "avg_cac": 2773.5178, "avg_util": 0.3788, "sla_breaches": 8}, {"plan_tier": "Enterprise", "industry": "E-Commerce", "onboarding_completed": 1, "accounts": 57, "churned": 8, "active_mrr": 55587.69, "avg_cac": 2392.5188, "avg_util": 0.7593, "sla_breaches": 30}, {"plan_tier": "Enterprise", "industry": "EdTech", "onboarding_completed": 0, "accounts": 5, "churned": 2, "active_mrr": 2834.55, "avg_cac": 2534.964, "avg_util": 0.3589, "sla_breaches": 2}, {"plan_tier": "Enterprise", "industry": "EdTech", "onboarding_completed": 1, "accounts": 56, "churned": 7, "active_mrr": 50616.12, "avg_cac": 2352.7668, "avg_util": 0.753, "sla_breaches": 24}, {"plan_tier": "Enterprise", "industry": "FinTech", "onboarding_completed": 0, "accounts": 7, "churned": 5, "active_mrr": 1488.73, "avg_cac": 2789.3743, "avg_util": 0.2788, "sla_breaches": 4}, {"plan_tier": "Enterprise", "industry": "FinTech", "onboarding_completed": 1, "accounts": 51, "churned": 13, "active_mrr": 42960.03, "avg_cac": 2382.541, "avg_util": 0.752, "sla_breaches": 23}, {"plan_tier": "Enterprise", "industry": "HealthTech", "onboarding_completed": 0, "accounts": 6, "churned": 5, "active_mrr": 1153.0, "avg_cac": 2374.92, "avg_util": 0.2762, "sla_breaches": 0}, {"plan_tier": "Enterprise", "industry": "HealthTech", "onboarding_completed": 1, "accounts": 55, "churned": 12, "active_mrr": 50874.25, "avg_cac": 2455.6175, "avg_util": 0.74, "sla_breaches": 19}, {"plan_tier": "Enterprise", "industry": "Logistics", "onboarding_completed": 0, "accounts": 4, "churned": 2, "active_mrr": 2062.87, "avg_cac": 2208.645, "avg_util": 0.3691, "sla_breaches": 2}, {"plan_tier": "Enterprise", "industry": "Logistics", "onboarding_completed": 1, "accounts": 45, "churned": 5, "active_mrr": 44707.51, "avg_cac": 2264.9587, "avg_util": 0.7135, "sla_breaches": 19}, {"plan_tier": "Growth", "industry": "E-Commerce", "onboarding_completed": 0, "accounts": 57, "churned": 38, "active_mrr": 4359.79, "avg_cac": 630.1402, "avg_util": 0.3474, "sla_breaches": 25}, {"plan_tier": "Growth", "industry": "E-Commerce", "onboarding_completed": 1, "accounts": 113, "churned": 51, "active_mrr": 16643.16, "avg_cac": 602.2569, "avg_util": 0.7598, "sla_breaches": 50}, {"plan_tier": "Growth", "industry": "EdTech", "onboarding_completed": 0, "accounts": 46, "churned": 32, "active_mrr": 3288.35, "avg_cac": 595.1828, "avg_util": 0.3399, "sla_breaches": 15}, {"plan_tier": "Growth", "industry": "EdTech", "onboarding_completed": 1, "accounts": 128, "churned": 53, "active_mrr": 18448.73, "avg_cac": 650.5117, "avg_util": 0.7364, "sla_breaches": 60}, {"plan_tier": "Growth", "industry": "FinTech", "onboarding_completed": 0, "accounts": 43, "churned": 30, "active_mrr": 2838.42, "avg_cac": 637.2972, "avg_util": 0.3741, "sla_breaches": 23}, {"plan_tier": "Growth", "industry": "FinTech", "onboarding_completed": 1, "accounts": 116, "churned": 46, "active_mrr": 16894.77, "avg_cac": 650.3522, "avg_util": 0.7483, "sla_breaches": 54}, {"plan_tier": "Growth", "industry": "HealthTech", "onboarding_completed": 0, "accounts": 58, "churned": 42, "active_mrr": 3660.95, "avg_cac": 579.6274, "avg_util": 0.345, "sla_breaches": 34}, {"plan_tier": "Growth", "industry": "HealthTech", "onboarding_completed": 1, "accounts": 104, "churned": 43, "active_mrr": 14717.88, "avg_cac": 640.9649, "avg_util": 0.745, "sla_breaches": 44}, {"plan_tier": "Growth", "industry": "Logistics", "onboarding_completed": 0, "accounts": 39, "churned": 33, "active_mrr": 1347.48, "avg_cac": 646.6421, "avg_util": 0.3456, "sla_breaches": 14}, {"plan_tier": "Growth", "industry": "Logistics", "onboarding_completed": 1, "accounts": 101, "churned": 50, "active_mrr": 12062.57, "avg_cac": 607.3246, "avg_util": 0.7478, "sla_breaches": 44}, {"plan_tier": "Starter", "industry": "E-Commerce", "onboarding_completed": 0, "accounts": 66, "churned": 50, "active_mrr": 832.86, "avg_cac": 167.8353, "avg_util": 0.3938, "sla_breaches": 50}, {"plan_tier": "Starter", "industry": "E-Commerce", "onboarding_completed": 1, "accounts": 171, "churned": 63, "active_mrr": 6809.82, "avg_cac": 164.2498, "avg_util": 0.7455, "sla_breaches": 78}, {"plan_tier": "Starter", "industry": "EdTech", "onboarding_completed": 0, "accounts": 47, "churned": 38, "active_mrr": 468.17, "avg_cac": 173.456, "avg_util": 0.4206, "sla_breaches": 18}, {"plan_tier": "Starter", "industry": "EdTech", "onboarding_completed": 1, "accounts": 169, "churned": 62, "active_mrr": 6959.31, "avg_cac": 168.2864, "avg_util": 0.7506, "sla_breaches": 78}, {"plan_tier": "Starter", "industry": "FinTech", "onboarding_completed": 0, "accounts": 46, "churned": 36, "active_mrr": 575.47, "avg_cac": 158.2117, "avg_util": 0.3889, "sla_breaches": 28}, {"plan_tier": "Starter", "industry": "FinTech", "onboarding_completed": 1, "accounts": 154, "churned": 58, "active_mrr": 6104.38, "avg_cac": 167.9282, "avg_util": 0.7395, "sla_breaches": 65}, {"plan_tier": "Starter", "industry": "HealthTech", "onboarding_completed": 0, "accounts": 63, "churned": 41, "active_mrr": 1193.31, "avg_cac": 171.7022, "avg_util": 0.4144, "sla_breaches": 24}, {"plan_tier": "Starter", "industry": "HealthTech", "onboarding_completed": 1, "accounts": 175, "churned": 64, "active_mrr": 6890.65, "avg_cac": 158.2066, "avg_util": 0.7485, "sla_breaches": 78}, {"plan_tier": "Starter", "industry": "Logistics", "onboarding_completed": 0, "accounts": 56, "churned": 51, "active_mrr": 245.12, "avg_cac": 165.2693, "avg_util": 0.3779, "sla_breaches": 36}, {"plan_tier": "Starter", "industry": "Logistics", "onboarding_completed": 1, "accounts": 153, "churned": 55, "active_mrr": 6428.09, "avg_cac": 161.5239, "avg_util": 0.7235, "sla_breaches": 83}], "waterfall": [{"billing_month": "2025-01", "new_mrr": 100683.0, "expansion_mrr": 0.0, "contraction_mrr": 0.0, "churned_mrr": 0.0, "net_new_mrr": 100683.0, "ending_mrr": 100683.0, "ending_arr": 1208196.0, "active_accounts": 441, "churned_accounts": 0}, {"billing_month": "2025-02", "new_mrr": 17107.0, "expansion_mrr": 665.86, "contraction_mrr": -1678.42, "churned_mrr": -3400.0, "net_new_mrr": 12694.44, "ending_mrr": 113151.44, "ending_arr": 1357817.28, "active_accounts": 500, "churned_accounts": 25}, {"billing_month": "2025-03", "new_mrr": 24028.0, "expansion_mrr": 2295.32, "contraction_mrr": -1413.5, "churned_mrr": -2591.0, "net_new_mrr": 22318.82, "ending_mrr": 135696.26, "ending_arr": 1628355.12, "active_accounts": 584, "churned_accounts": 20}, {"billing_month": "2025-04", "new_mrr": 23180.0, "expansion_mrr": 1545.31, "contraction_mrr": -1325.8, "churned_mrr": -4396.4, "net_new_mrr": 19003.11, "ending_mrr": 154186.37, "ending_arr": 1850236.44, "active_accounts": 646, "churned_accounts": 27}, {"billing_month": "2025-05", "new_mrr": 20768.0, "expansion_mrr": 2225.15, "contraction_mrr": -1410.05, "churned_mrr": -7400.42, "net_new_mrr": 14182.68, "ending_mrr": 168641.05, "ending_arr": 2023692.6, "active_accounts": 690, "churned_accounts": 44}, {"billing_month": "2025-06", "new_mrr": 20582.0, "expansion_mrr": 2736.6, "contraction_mrr": -2553.17, "churned_mrr": -9637.92, "net_new_mrr": 11127.51, "ending_mrr": 179954.56, "ending_arr": 2159454.72, "active_accounts": 725, "churned_accounts": 39}, {"billing_month": "2025-07", "new_mrr": 21866.0, "expansion_mrr": 3104.08, "contraction_mrr": -2048.1, "churned_mrr": -7268.25, "net_new_mrr": 15653.73, "ending_mrr": 195602.29, "ending_arr": 2347227.48, "active_accounts": 772, "churned_accounts": 39}, {"billing_month": "2025-08", "new_mrr": 25941.0, "expansion_mrr": 3690.39, "contraction_mrr": -2277.94, "churned_mrr": -8551.96, "net_new_mrr": 18801.49, "ending_mrr": 214464.78, "ending_arr": 2573577.36, "active_accounts": 827, "churned_accounts": 54}, {"billing_month": "2025-09", "new_mrr": 25873.0, "expansion_mrr": 3926.73, "contraction_mrr": -1700.78, "churned_mrr": -5098.62, "net_new_mrr": 23000.33, "ending_mrr": 237157.11, "ending_arr": 2845885.32, "active_accounts": 879, "churned_accounts": 40}, {"billing_month": "2025-10", "new_mrr": 23110.0, "expansion_mrr": 2879.37, "contraction_mrr": -3737.92, "churned_mrr": -5453.22, "net_new_mrr": 16798.23, "ending_mrr": 254318.81, "ending_arr": 3051825.72, "active_accounts": 944, "churned_accounts": 34}, {"billing_month": "2025-11", "new_mrr": 22736.0, "expansion_mrr": 3032.98, "contraction_mrr": -4350.51, "churned_mrr": -8420.26, "net_new_mrr": 12998.21, "ending_mrr": 267317.02, "ending_arr": 3207804.24, "active_accounts": 994, "churned_accounts": 45}, {"billing_month": "2025-12", "new_mrr": 22888.0, "expansion_mrr": 2962.77, "contraction_mrr": -2264.92, "churned_mrr": -12836.71, "net_new_mrr": 10749.14, "ending_mrr": 278066.16, "ending_arr": 3336793.92, "active_accounts": 1033, "churned_accounts": 46}, {"billing_month": "2026-01", "new_mrr": 21610.0, "expansion_mrr": 3832.94, "contraction_mrr": -3308.7, "churned_mrr": -10830.81, "net_new_mrr": 11303.43, "ending_mrr": 289369.59, "ending_arr": 3472435.08, "active_accounts": 1057, "churned_accounts": 55}, {"billing_month": "2026-02", "new_mrr": 22800.0, "expansion_mrr": 3650.9, "contraction_mrr": -2893.28, "churned_mrr": -9178.69, "net_new_mrr": 14378.93, "ending_mrr": 303748.52, "ending_arr": 3644982.24, "active_accounts": 1077, "churned_accounts": 55}, {"billing_month": "2026-03", "new_mrr": 28192.0, "expansion_mrr": 2769.17, "contraction_mrr": -3725.59, "churned_mrr": -12242.25, "net_new_mrr": 14993.33, "ending_mrr": 318021.85, "ending_arr": 3816262.2, "active_accounts": 1106, "churned_accounts": 62}, {"billing_month": "2026-04", "new_mrr": 26067.0, "expansion_mrr": 5135.49, "contraction_mrr": -4221.42, "churned_mrr": -10377.79, "net_new_mrr": 16603.28, "ending_mrr": 335360.13, "ending_arr": 4024321.56, "active_accounts": 1144, "churned_accounts": 55}, {"billing_month": "2026-05", "new_mrr": 35263.0, "expansion_mrr": 5256.14, "contraction_mrr": -5242.55, "churned_mrr": -10252.59, "net_new_mrr": 25024.0, "ending_mrr": 359182.71, "ending_arr": 4310192.52, "active_accounts": 1213, "churned_accounts": 51}, {"billing_month": "2026-06", "new_mrr": 21127.0, "expansion_mrr": 6052.98, "contraction_mrr": -3688.33, "churned_mrr": -8275.33, "net_new_mrr": 15216.32, "ending_mrr": 374892.38, "ending_arr": 4498708.56, "active_accounts": 1237, "churned_accounts": 53}, {"billing_month": "2026-07", "new_mrr": 28847.0, "expansion_mrr": 4701.95, "contraction_mrr": -3588.1, "churned_mrr": -10366.06, "net_new_mrr": 19594.79, "ending_mrr": 394177.01, "ending_arr": 4730124.12, "active_accounts": 1278, "churned_accounts": 46}, {"billing_month": "2026-08", "new_mrr": 27206.0, "expansion_mrr": 5079.8, "contraction_mrr": -4832.33, "churned_mrr": -12120.21, "net_new_mrr": 15333.26, "ending_mrr": 409820.43, "ending_arr": 4917845.16, "active_accounts": 1313, "churned_accounts": 65}, {"billing_month": "2026-09", "new_mrr": 7081.0, "expansion_mrr": 5867.54, "contraction_mrr": -3138.75, "churned_mrr": -14310.14, "net_new_mrr": -4500.35, "ending_mrr": 405320.08, "ending_arr": 4863840.96, "active_accounts": 1291, "churned_accounts": 53}, {"billing_month": "2026-10", "new_mrr": 0.0, "expansion_mrr": 5366.08, "contraction_mrr": -5437.65, "churned_mrr": -9199.07, "net_new_mrr": -9270.64, "ending_mrr": 395760.94, "ending_arr": 4749131.28, "active_accounts": 1246, "churned_accounts": 44}, {"billing_month": "2026-11", "new_mrr": 0.0, "expansion_mrr": 7348.95, "contraction_mrr": -5441.23, "churned_mrr": -12034.33, "net_new_mrr": -10126.61, "ending_mrr": 385849.38, "ending_arr": 4630192.56, "active_accounts": 1198, "churned_accounts": 48}], "unit_econ": [{"plan_tier": "Enterprise", "total_accounts": 295, "arpu_mrr": 1078.04, "avg_cac": 2396.16, "monthly_logo_churn_pct": 1.77, "net_revenue_retention_pct": 98.46, "implied_ltv_usd": 49945.59, "ltv_to_cac_ratio": 20.84, "cac_payback_months": 2.7}, {"plan_tier": "Growth", "total_accounts": 805, "arpu_mrr": 240.62, "avg_cac": 626.46, "monthly_logo_churn_pct": 5.43, "net_revenue_retention_pct": 94.19, "implied_ltv_usd": 3636.99, "ltv_to_cac_ratio": 5.81, "cac_payback_months": 3.2}, {"plan_tier": "Starter", "total_accounts": 1100, "arpu_mrr": 60.6, "avg_cac": 164.88, "monthly_logo_churn_pct": 4.36, "net_revenue_retention_pct": 95.54, "implied_ltv_usd": 1139.08, "ltv_to_cac_ratio": 6.91, "cac_payback_months": 3.3}], "watchlist": [{"account_id": "ACC-32151", "company_name": "ClientCorp 32151", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 262.79, "at_risk_arr": 3153.48, "onboarding_completed": 0, "avg_seat_utilization": 0.2417, "sla_breaches": 3, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-30105", "company_name": "ClientCorp 30105", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 206.85, "at_risk_arr": 2482.2, "onboarding_completed": 0, "avg_seat_utilization": 0.3304, "sla_breaches": 2, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-31026", "company_name": "ClientCorp 31026", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 74.92, "at_risk_arr": 899.04, "onboarding_completed": 0, "avg_seat_utilization": 0.3036, "sla_breaches": 2, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-31237", "company_name": "ClientCorp 31237", "plan_tier": "Starter", "industry": "FinTech", "latest_mrr": 56.79, "at_risk_arr": 681.48, "onboarding_completed": 0, "avg_seat_utilization": 0.3281, "sla_breaches": 2, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-30043", "company_name": "ClientCorp 30043", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 43.68, "at_risk_arr": 524.16, "onboarding_completed": 0, "avg_seat_utilization": 0.2333, "sla_breaches": 2, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-31746", "company_name": "ClientCorp 31746", "plan_tier": "Starter", "industry": "FinTech", "latest_mrr": 29.0, "at_risk_arr": 348.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3485, "sla_breaches": 5, "churn_risk_score": 100, "risk_tier": "Critical"}, {"account_id": "ACC-32082", "company_name": "ClientCorp 32082", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 313.03, "at_risk_arr": 3756.36, "onboarding_completed": 0, "avg_seat_utilization": 0.2895, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-32040", "company_name": "ClientCorp 32040", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 306.13, "at_risk_arr": 3673.56, "onboarding_completed": 0, "avg_seat_utilization": 0.3233, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31305", "company_name": "ClientCorp 31305", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 256.0, "at_risk_arr": 3072.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2983, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31950", "company_name": "ClientCorp 31950", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 250.0, "at_risk_arr": 3000.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3193, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31937", "company_name": "ClientCorp 31937", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 226.0, "at_risk_arr": 2712.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2592, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31130", "company_name": "ClientCorp 31130", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 219.6, "at_risk_arr": 2635.2, "onboarding_completed": 0, "avg_seat_utilization": 0.2333, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31475", "company_name": "ClientCorp 31475", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 193.16, "at_risk_arr": 2317.92, "onboarding_completed": 0, "avg_seat_utilization": 0.3086, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-30517", "company_name": "ClientCorp 30517", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 167.5, "at_risk_arr": 2010.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2411, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31496", "company_name": "ClientCorp 31496", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 64.0, "at_risk_arr": 768.0, "onboarding_completed": 0, "avg_seat_utilization": 0.24, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-30957", "company_name": "ClientCorp 30957", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 46.94, "at_risk_arr": 563.28, "onboarding_completed": 0, "avg_seat_utilization": 0.28, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-30471", "company_name": "ClientCorp 30471", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 40.85, "at_risk_arr": 490.2, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31323", "company_name": "ClientCorp 31323", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 37.73, "at_risk_arr": 452.76, "onboarding_completed": 0, "avg_seat_utilization": 0.3182, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31025", "company_name": "ClientCorp 31025", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 34.56, "at_risk_arr": 414.72, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 1, "churn_risk_score": 85, "risk_tier": "Critical"}, {"account_id": "ACC-31517", "company_name": "ClientCorp 31517", "plan_tier": "Enterprise", "industry": "E-Commerce", "latest_mrr": 924.94, "at_risk_arr": 11099.28, "onboarding_completed": 0, "avg_seat_utilization": 0.4885, "sla_breaches": 3, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-30729", "company_name": "ClientCorp 30729", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 250.0, "at_risk_arr": 3000.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3824, "sla_breaches": 2, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-31987", "company_name": "ClientCorp 31987", "plan_tier": "Growth", "industry": "Logistics", "latest_mrr": 250.0, "at_risk_arr": 3000.0, "onboarding_completed": 0, "avg_seat_utilization": 0.4235, "sla_breaches": 2, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-30461", "company_name": "ClientCorp 30461", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 232.0, "at_risk_arr": 2784.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3838, "sla_breaches": 2, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-30904", "company_name": "ClientCorp 30904", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 201.74, "at_risk_arr": 2420.88, "onboarding_completed": 0, "avg_seat_utilization": 0.4694, "sla_breaches": 3, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-32124", "company_name": "ClientCorp 32124", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 180.88, "at_risk_arr": 2170.56, "onboarding_completed": 0, "avg_seat_utilization": 0.3666, "sla_breaches": 3, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-30326", "company_name": "ClientCorp 30326", "plan_tier": "Starter", "industry": "FinTech", "latest_mrr": 50.09, "at_risk_arr": 601.08, "onboarding_completed": 0, "avg_seat_utilization": 0.4857, "sla_breaches": 4, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-31107", "company_name": "ClientCorp 31107", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 38.25, "at_risk_arr": 459.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3947, "sla_breaches": 2, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-30090", "company_name": "ClientCorp 30090", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 37.88, "at_risk_arr": 454.56, "onboarding_completed": 0, "avg_seat_utilization": 0.4423, "sla_breaches": 2, "churn_risk_score": 80, "risk_tier": "Critical"}, {"account_id": "ACC-31213", "company_name": "ClientCorp 31213", "plan_tier": "Enterprise", "industry": "HealthTech", "latest_mrr": 1153.0, "at_risk_arr": 13836.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2881, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31057", "company_name": "ClientCorp 31057", "plan_tier": "Enterprise", "industry": "Logistics", "latest_mrr": 1123.0, "at_risk_arr": 13476.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2407, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30168", "company_name": "ClientCorp 30168", "plan_tier": "Enterprise", "industry": "EdTech", "latest_mrr": 1117.0, "at_risk_arr": 13404.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3019, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30150", "company_name": "ClientCorp 30150", "plan_tier": "Enterprise", "industry": "FinTech", "latest_mrr": 956.89, "at_risk_arr": 11482.68, "onboarding_completed": 0, "avg_seat_utilization": 0.2164, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30408", "company_name": "ClientCorp 30408", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 275.84, "at_risk_arr": 3310.08, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31366", "company_name": "ClientCorp 31366", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 259.3, "at_risk_arr": 3111.6, "onboarding_completed": 0, "avg_seat_utilization": 0.2857, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31161", "company_name": "ClientCorp 31161", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 253.0, "at_risk_arr": 3036.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3472, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31861", "company_name": "ClientCorp 31861", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 250.0, "at_risk_arr": 3000.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3072, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31248", "company_name": "ClientCorp 31248", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 232.0, "at_risk_arr": 2784.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2954, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30253", "company_name": "ClientCorp 30253", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 229.0, "at_risk_arr": 2748.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2273, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31692", "company_name": "ClientCorp 31692", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 229.0, "at_risk_arr": 2748.0, "onboarding_completed": 0, "avg_seat_utilization": 0.325, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30124", "company_name": "ClientCorp 30124", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 223.0, "at_risk_arr": 2676.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30885", "company_name": "ClientCorp 30885", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 223.0, "at_risk_arr": 2676.0, "onboarding_completed": 0, "avg_seat_utilization": 0.25, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-32188", "company_name": "ClientCorp 32188", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 218.05, "at_risk_arr": 2616.6, "onboarding_completed": 0, "avg_seat_utilization": 0.2222, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31757", "company_name": "ClientCorp 31757", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 202.94, "at_risk_arr": 2435.28, "onboarding_completed": 0, "avg_seat_utilization": 0.2381, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30910", "company_name": "ClientCorp 30910", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 200.9, "at_risk_arr": 2410.8, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31379", "company_name": "ClientCorp 31379", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 192.42, "at_risk_arr": 2309.04, "onboarding_completed": 0, "avg_seat_utilization": 0.25, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30875", "company_name": "ClientCorp 30875", "plan_tier": "Growth", "industry": "Logistics", "latest_mrr": 190.35, "at_risk_arr": 2284.2, "onboarding_completed": 0, "avg_seat_utilization": 0.1572, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30686", "company_name": "ClientCorp 30686", "plan_tier": "Growth", "industry": "EdTech", "latest_mrr": 186.28, "at_risk_arr": 2235.36, "onboarding_completed": 0, "avg_seat_utilization": 0.3385, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30323", "company_name": "ClientCorp 30323", "plan_tier": "Growth", "industry": "E-Commerce", "latest_mrr": 185.7, "at_risk_arr": 2228.4, "onboarding_completed": 0, "avg_seat_utilization": 0.2857, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31595", "company_name": "ClientCorp 31595", "plan_tier": "Growth", "industry": "FinTech", "latest_mrr": 169.56, "at_risk_arr": 2034.72, "onboarding_completed": 0, "avg_seat_utilization": 0.2656, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30840", "company_name": "ClientCorp 30840", "plan_tier": "Growth", "industry": "HealthTech", "latest_mrr": 164.75, "at_risk_arr": 1977.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2449, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30077", "company_name": "ClientCorp 30077", "plan_tier": "Starter", "industry": "FinTech", "latest_mrr": 64.0, "at_risk_arr": 768.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31088", "company_name": "ClientCorp 31088", "plan_tier": "Starter", "industry": "FinTech", "latest_mrr": 64.0, "at_risk_arr": 768.0, "onboarding_completed": 0, "avg_seat_utilization": 0.2333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31210", "company_name": "ClientCorp 31210", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 58.0, "at_risk_arr": 696.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30066", "company_name": "ClientCorp 30066", "plan_tier": "Starter", "industry": "HealthTech", "latest_mrr": 55.37, "at_risk_arr": 664.44, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31960", "company_name": "ClientCorp 31960", "plan_tier": "Starter", "industry": "EdTech", "latest_mrr": 53.53, "at_risk_arr": 642.36, "onboarding_completed": 0, "avg_seat_utilization": 0.2, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31234", "company_name": "ClientCorp 31234", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 52.48, "at_risk_arr": 629.76, "onboarding_completed": 0, "avg_seat_utilization": 0.25, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30357", "company_name": "ClientCorp 30357", "plan_tier": "Starter", "industry": "E-Commerce", "latest_mrr": 49.09, "at_risk_arr": 589.08, "onboarding_completed": 0, "avg_seat_utilization": 0.2667, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-31314", "company_name": "ClientCorp 31314", "plan_tier": "Starter", "industry": "Logistics", "latest_mrr": 32.84, "at_risk_arr": 394.08, "onboarding_completed": 0, "avg_seat_utilization": 0.3333, "sla_breaches": 0, "churn_risk_score": 70, "risk_tier": "Critical"}, {"account_id": "ACC-30926", "company_name": "ClientCorp 30926", "plan_tier": "Enterprise", "industry": "E-Commerce", "latest_mrr": 979.0, "at_risk_arr": 11748.0, "onboarding_completed": 0, "avg_seat_utilization": 0.3533, "sla_breaches": 1, "churn_risk_score": 65, "risk_tier": "Critical"}, {"account_id": "ACC-32146", "company_name": "ClientCorp 32146", "plan_tier": "Enterprise", "industry": "Logistics", "latest_mrr": 939.87, "at_risk_arr": 11278.44, "onboarding_completed": 0, "avg_seat_utilization": 0.4837, "sla_breaches": 1, "churn_risk_score": 65, "risk_tier": "Critical"}], "cohorts": {"months": ["2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12"], "cols": ["M+0", "M+1", "M+2", "M+3", "M+4", "M+5", "M+6", "M+7", "M+8", "M+9", "M+10", "M+11"], "values": [[100.0, 94.1, 90.0, 85.3, 80.5, 75.3, 71.2, 66.7, 63.5, 61.0, 58.5, 57.4], [100.0, 98.8, 94.1, 85.9, 87.1, 84.7, 76.5, 72.9, 71.8, 69.4, 67.1, 63.5], [100.0, 95.2, 88.4, 82.5, 76.7, 72.8, 70.9, 69.9, 65.0, 62.1, 61.2, 57.3], [100.0, 92.4, 87.0, 84.8, 81.5, 77.2, 71.7, 69.6, 66.3, 66.3, 60.9, 59.8], [100.0, 93.0, 84.9, 76.7, 72.1, 70.9, 69.8, 68.6, 66.3, 64.0, 64.0, 62.8], [100.0, 94.6, 87.8, 85.1, 81.1, 74.3, 67.6, 64.9, 59.5, 52.7, 51.4, 48.6], [100.0, 91.9, 87.2, 82.6, 81.4, 76.7, 72.1, 66.3, 60.5, 57.0, 55.8, 52.3], [100.0, 91.7, 87.0, 81.5, 77.8, 72.2, 68.5, 66.7, 65.7, 63.9, 60.2, 58.3], [100.0, 98.9, 91.5, 84.0, 77.7, 75.5, 73.4, 71.3, 67.0, 67.0, 64.9, 56.4], [100.0, 94.8, 87.6, 84.5, 79.4, 74.2, 70.1, 67.0, 62.9, 59.8, 56.7, 53.6], [100.0, 94.7, 88.4, 83.2, 76.8, 71.6, 69.5, 67.4, 62.1, 61.0, 57.9, 54.7], [100.0, 89.4, 87.1, 85.9, 78.8, 72.9, 71.8, 70.6, 64.7, 61.2, 60.0, 58.8]]}};
+const fmtUSD = v => "$" + Math.round(v).toLocaleString("en-US");
+
+function init() {
+  const uniq = k => [...new Set(DATA.accounts.map(x => x[k]))].sort();
+  uniq("plan_tier").forEach(v => document.getElementById("fTier").insertAdjacentHTML("beforeend", `<option value="${v}">${v}</option>`));
+  uniq("industry").forEach(v => document.getElementById("fInd").insertAdjacentHTML("beforeend", `<option value="${v}">${v}</option>`));
+  ["fTier", "fInd", "fOnb"].forEach(id => document.getElementById(id).addEventListener("change", render));
+}
+
+function resetAll() {
+  ["fTier", "fInd", "fOnb"].forEach(id => document.getElementById(id).value = "ALL");
+  render();
+}
+
+function render() {
+  const tier = document.getElementById("fTier").value;
+  const ind = document.getElementById("fInd").value;
+  const onb = document.getElementById("fOnb").value;
+
+  const rows = DATA.accounts.filter(d =>
+    (tier === "ALL" || d.plan_tier === tier) &&
+    (ind === "ALL" || d.industry === ind) &&
+    (onb === "ALL" || String(d.onboarding_completed) === onb)
+  );
+
+  const sum = k => rows.reduce((a, b) => a + b[k], 0);
+  const totAcc = sum("accounts");
+  const churned = sum("churned");
+  const activeAcc = totAcc - churned;
+  const mrr = sum("active_mrr");
+  const arr = mrr * 12;
+  const churnRate = totAcc > 0 ? (churned / totAcc * 100) : 0;
+  const avgUtil = totAcc > 0 ? (rows.reduce((a, b) => a + b.avg_util * b.accounts, 0) / totAcc * 100) : 0;
+  const slaBreaches = sum("sla_breaches");
+
+  const filtWatch = DATA.watchlist.filter(w =>
+    (tier === "ALL" || w.plan_tier === tier) &&
+    (ind === "ALL" || w.industry === ind) &&
+    (onb === "ALL" || String(w.onboarding_completed) === onb)
+  );
+  const atRiskArr = filtWatch.filter(w => w.risk_tier === "Critical" || w.risk_tier === "High").reduce((a, b) => a + b.at_risk_arr, 0);
+
+  document.getElementById("kpis").innerHTML = `
+    <div class="kpi"><div class="lbl">Active MRR (Filtered)</div><div class="val">${fmtUSD(mrr)}</div><div class="sub">ARR: ${fmtUSD(arr)}</div></div>
+    <div class="kpi teal"><div class="lbl">Active Accounts</div><div class="val">${activeAcc.toLocaleString()}</div><div class="sub">${totAcc.toLocaleString()} total cohort</div></div>
+    <div class="kpi rose"><div class="lbl">Cumulative Churn</div><div class="val">${churnRate.toFixed(1)}%</div><div class="sub">${churned.toLocaleString()} churned logos</div></div>
+    <div class="kpi amber"><div class="lbl">Avg Seat Utilization</div><div class="val">${avgUtil.toFixed(1)}%</div><div class="sub">${slaBreaches.toLocaleString()} total SLA breaches</div></div>
+    <div class="kpi rose"><div class="lbl">Top Watchlist At-Risk ARR</div><div class="val">${fmtUSD(atRiskArr)}</div><div class="sub">${filtWatch.filter(w => w.risk_tier === "Critical" || w.risk_tier === "High").length} Critical/High accounts</div></div>
+  `;
+
+  document.getElementById("watchBody").innerHTML = filtWatch.slice(0, 30).map(w => `
+    <tr>
+      <td><strong>${w.account_id}</strong></td>
+      <td>${w.plan_tier}</td>
+      <td>${w.industry}</td>
+      <td class="num">${fmtUSD(w.at_risk_arr)}</td>
+      <td class="num">${(w.avg_seat_utilization * 100).toFixed(0)}%</td>
+      <td class="num">${w.sla_breaches}</td>
+      <td><span class="pill ${w.risk_tier === 'Critical' ? 'crit' : (w.risk_tier === 'High' ? 'high' : 'ok')}">${w.risk_tier} (${w.churn_risk_score})</span></td>
+    </tr>
+  `).join("");
+}
+
+function renderStatic() {
+  // Waterfall SVG
+  const wf = DATA.waterfall;
+  const svg = document.getElementById("wfSvg");
+  const W = 760, H = 275, pL = 58, pR = 54, pT = 20, pB = 45;
+  const pW = W - pL - pR, pH = H - pT - pB;
+  const maxPos = Math.max(...wf.map(d => d.new_mrr + d.expansion_mrr)) * 1.15;
+  const maxNeg = Math.min(...wf.map(d => d.churned_mrr + d.contraction_mrr)) * 1.15;
+  const zeroY = pT + (maxPos / (maxPos - maxNeg)) * pH;
+  const scaleY = v => zeroY - (v / (maxPos - maxNeg)) * pH;
+  const maxARR = Math.max(...wf.map(d => d.ending_arr)) * 1.1;
+  const step = pW / wf.length, bw = Math.max(8, step * 0.54);
+
+  let out = `<line x1="${pL}" y1="${zeroY}" x2="${W-pR}" y2="${zeroY}" stroke="#64748b" stroke-width="1.2"/>`;
+  let arrPts = [];
+  wf.forEach((d, i) => {
+    const cx = pL + i * step + step / 2;
+    const yNew = scaleY(d.new_mrr);
+    out += `<rect x="${cx-bw/2}" y="${yNew}" width="${bw}" height="${zeroY-yNew}" fill="#6366f1" opacity="0.88"><title>${d.billing_month} New: ${fmtUSD(d.new_mrr)} | Exp: ${fmtUSD(d.expansion_mrr)} | Churn: ${fmtUSD(d.churned_mrr)} | ARR: ${fmtUSD(d.ending_arr)}</title></rect>`;
+    const yExp = scaleY(d.new_mrr + d.expansion_mrr);
+    out += `<rect x="${cx-bw/2}" y="${yExp}" width="${bw}" height="${yNew-yExp}" fill="#14b8a6" opacity="0.9"/>`;
+    const yCh = scaleY(d.churned_mrr);
+    out += `<rect x="${cx-bw/2}" y="${zeroY}" width="${bw}" height="${yCh-zeroY}" fill="#f43f5e" opacity="0.9"/>`;
+
+    const yArr = pT + pH - (d.ending_arr / maxARR) * pH;
+    arrPts.push(`${cx},${yArr}`);
+    if (i % 2 === 0) out += `<text x="${cx}" y="${H-16}" text-anchor="middle" fill="#94a3b8" font-size="9.5" transform="rotate(-30 ${cx},${H-16})">${d.billing_month.slice(2)}</text>`;
+  });
+  out += `<polyline fill="none" stroke="#f59e0b" stroke-width="2.4" points="${arrPts.join(' ')}"/>`;
+  out += `<text x="${W-pR+6}" y="${pT+10}" fill="#f59e0b" font-size="10">$${(maxARR/1e6).toFixed(1)}M ARR</text>`;
+  svg.innerHTML = out;
+
+  document.getElementById("ueWrap").innerHTML = `
+    <table>
+      <thead><tr><th>Plan Tier</th><th class="num">ARPU</th><th class="num">CAC</th><th class="num">Churn %</th><th class="num">NRR %</th><th class="num">LTV</th><th class="num">LTV:CAC</th><th class="num">Payback</th></tr></thead>
+      <tbody>
+        ${DATA.unit_econ.map(u => `<tr>
+          <td><strong>${u.plan_tier}</strong></td>
+          <td class="num">${fmtUSD(u.arpu_mrr)}</td>
+          <td class="num">${fmtUSD(u.avg_cac)}</td>
+          <td class="num">${u.monthly_logo_churn_pct.toFixed(2)}%</td>
+          <td class="num"><span class="pill ${u.net_revenue_retention_pct >= 100 ? 'ok' : 'crit'}">${u.net_revenue_retention_pct.toFixed(2)}%</span></td>
+          <td class="num">${fmtUSD(u.implied_ltv_usd)}</td>
+          <td class="num"><strong>${u.ltv_to_cac_ratio.toFixed(1)}x</strong></td>
+          <td class="num">${u.cac_payback_months.toFixed(1)}m</td>
+        </tr>`).join("")}
+      </tbody>
+    </table>
+  `;
+
+  const c = DATA.cohorts;
+  let ch = `<table><thead><tr><th>Cohort</th>${c.cols.map(x => `<th class="num">${x}</th>`).join("")}</tr></thead><tbody>`;
+  c.months.forEach((m, i) => {
+    ch += `<tr><td><strong>${m}</strong></td>`;
+    c.values[i].forEach(v => {
+      if (v <= 0) { ch += `<td class="num" style="color:#475569">-</td>`; return; }
+      const alpha = Math.min(0.88, Math.max(0.15, v / 100));
+      ch += `<td><div class="hm-cell" style="background:rgba(99,102,241,${alpha})">${v.toFixed(0)}%</div></td>`;
+    });
+    ch += `</tr>`;
+  });
+  ch += `</tbody></table>`;
+  document.getElementById("cohWrap").innerHTML = ch;
+}
+
+init();
+renderStatic();
+render();
+</script>
+</body>
+</html>

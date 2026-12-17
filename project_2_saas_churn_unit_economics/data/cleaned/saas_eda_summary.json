@@ -1,0 +1,48 @@
+{
+  "sql_quality_checks_passed": 6,
+  "total_accounts": 2200,
+  "active_accounts_latest": 1198,
+  "ending_mrr_latest": 385849.38,
+  "ending_arr_latest": 4630192.56,
+  "arr_growth_multiple": 3.83,
+  "overall_cumulative_churned_accounts": 1000,
+  "retained_avg_seat_utilization_pct": 70.2,
+  "churned_avg_seat_utilization_pct": 59.1,
+  "critical_high_risk_active_accounts": 142,
+  "at_risk_arr_critical_high": 363154.44,
+  "unit_economics_by_tier": [
+    {
+      "plan_tier": "Enterprise",
+      "total_accounts": 295,
+      "arpu_mrr": 1078.04,
+      "avg_cac": 2396.16,
+      "monthly_logo_churn_pct": 1.77,
+      "net_revenue_retention_pct": 98.46,
+      "implied_ltv_usd": 49945.59,
+      "ltv_to_cac_ratio": 20.84,
+      "cac_payback_months": 2.7
+    },
+    {
+      "plan_tier": "Growth",
+      "total_accounts": 805,
+      "arpu_mrr": 240.62,
+      "avg_cac": 626.46,
+      "monthly_logo_churn_pct": 5.43,
+      "net_revenue_retention_pct": 94.19,
+      "implied_ltv_usd": 3636.99,
+      "ltv_to_cac_ratio": 5.81,
+      "cac_payback_months": 3.2
+    },
+    {
+      "plan_tier": "Starter",
+      "total_accounts": 1100,
+      "arpu_mrr": 60.6,
+      "avg_cac": 164.88,
+      "monthly_logo_churn_pct": 4.36,
+      "net_revenue_retention_pct": 95.54,
+      "implied_ltv_usd": 1139.08,
+      "ltv_to_cac_ratio": 6.91,
+      "cac_payback_months": 3.3
+    }
+  ]
+}
